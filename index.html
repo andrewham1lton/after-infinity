@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eighth Day Apps</title>
-<meta name="description" content="Small, useful iPhone apps from Eighth Day Apps.">
+<title>After Infinity: apps for iPhone</title>
+<meta name="description" content="Small, useful iPhone apps from After Infinity.">
 <meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16151A" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23F4A01C'/%3E%3Ctext x='32' y='46' font-family='Helvetica,Arial' font-weight='900' font-size='40' text-anchor='middle' fill='%2316151A'%3E8%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="icon.png">
 <style>
   :root { --paper: #FAF6EE; --card: #FFFFFF; --ink: #16151A; --soft: #6B6672; --line: #E9E2D5; --amber: #F4A01C; --amber-ink: #16151A; }
   @media (prefers-color-scheme: dark) { :root { --paper: #16151A; --card: #201E26; --ink: #F6F2EA; --soft: #A7A1B0; --line: #2E2B36; } }
@@ -16,8 +16,9 @@
   body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
   main { max-width: 620px; margin: 0 auto; padding: 44px 20px 56px; }
   header { display: flex; align-items: center; gap: 14px; }
-  .mark { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--amber); color: var(--amber-ink); display: grid; place-items: center; font: 900 31px/1 "SF Pro Rounded", -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: -1px; }
-  h1 { margin: 0; font-size: 25px; line-height: 1.1; letter-spacing: -0.4px; font-weight: 800; }
+  /* The mark is the logo's own drawing, used as a mask so it takes the page's ink in light and dark. */
+  .mark { flex: none; width: 86px; height: 48px; background: var(--ink); -webkit-mask: url(mark.png) center / contain no-repeat; mask: url(mark.png) center / contain no-repeat; }
+  h1 { margin: 0; font: 700 27px/1.1 "SF Pro Rounded", ui-rounded, -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.2px; }
   .lede { margin: 22px 0 30px; font-size: 19px; color: var(--soft); max-width: 30em; }
   .lede strong { color: var(--ink); font-weight: 600; }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
@@ -47,8 +48,8 @@
 <body>
 <main>
   <header>
-    <div class="mark" aria-hidden="true">8</div>
-    <h1>Eighth Day Apps</h1>
+    <div class="mark" role="img" aria-label="After Infinity"></div>
+    <h1>after infinity</h1>
   </header>
   <p class="lede"><strong>Small, useful apps for iPhone.</strong> Each one does a single job properly. 4 on the App Store today.</p>
   <ul>
@@ -101,7 +102,7 @@
         </a>
       </li>
   </ul>
-  <footer><span>© 2026 Eighth Day Apps</span><span>Made for iPhone</span></footer>
+  <footer><span>© 2026 After Infinity</span><span>Made for iPhone</span></footer>
 </main>
 <script>
   // Tell Apple which platform sent the visitor: ?src=tiktok becomes a campaign token on every store link.
