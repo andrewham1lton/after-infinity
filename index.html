@@ -35,13 +35,9 @@
   main { max-width: 1240px; margin: 0 auto; padding: clamp(28px, 6vw, 76px) var(--gutter) 56px; }
 
   .lockup { position: relative; }
-  .mark { width: var(--mark-w); height: var(--mark-h); background: var(--ink); -webkit-mask: url(mark.png) left center / contain no-repeat; mask: url(mark.png) left center / contain no-repeat; animation: reveal 0.75s cubic-bezier(0.7, 0, 0.2, 1) both; }
-  .run { position: absolute; top: 0; left: calc(var(--mark-w) - 2px); width: 100vw; height: var(--mark-h); }
-  .run i { position: absolute; left: 0; right: 0; background: var(--ink); transform-origin: left center; animation: run 0.95s cubic-bezier(0.2, 0.7, 0.1, 1) 0.6s both; }
-  .run i:first-child { top: 32.96%; height: 15.04%; }
-  .run i:last-child { top: 56.32%; height: 14.88%; }
+  .lockup::before { content: ""; position: absolute; top: 0; left: 0; width: 100vw; height: var(--mark-h); background: var(--ink); -webkit-mask: url(mark-line-large.png) left center / auto 100% no-repeat; mask: url(mark-line-large.png) left center / auto 100% no-repeat; animation: reveal 1.5s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+  .mark { width: var(--mark-w); height: var(--mark-h); }
   @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-  @keyframes run { from { transform: scaleX(0); } }
   h1 { margin: calc(var(--mark-h) * 0.064) 0 0; width: calc(var(--mark-w) * 1.1436); aspect-ratio: 1330 / 205; background: var(--ink); -webkit-mask: url(wordmark.png) left center / contain no-repeat; mask: url(wordmark.png) left center / contain no-repeat; }
   h1 span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
@@ -89,7 +85,7 @@
     .shots img + img { margin-top: 22px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .mark, .run i { animation: none; }
+    .lockup::before { animation: none; }
     .js .line, .js .held img, .get svg { transition: none; }
   }
 </style>
@@ -98,7 +94,6 @@
 <main>
   <header class="lockup">
     <div class="mark" aria-hidden="true"></div>
-    <div class="run" aria-hidden="true"><i></i><i></i></div>
     <h1><span>After Infinity</span></h1>
   </header>
   <p class="statement">Small, useful apps for iPhone.</p>
