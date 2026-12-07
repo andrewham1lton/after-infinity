@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajuda e suporte: Dough Math</title>
+<meta name="description" content="Dough Math: Precificação">
+<link rel="canonical" href="https://afterinfinityapps.com/dough-math/pt-br/support.html">
+<link rel="alternate" hreflang="en" href="https://afterinfinityapps.com/dough-math/support.html">
+<link rel="alternate" hreflang="es-MX" href="https://afterinfinityapps.com/dough-math/es-mx/support.html">
+<link rel="alternate" hreflang="ko" href="https://afterinfinityapps.com/dough-math/ko/support.html">
+<link rel="alternate" hreflang="ja" href="https://afterinfinityapps.com/dough-math/ja/support.html">
+<link rel="alternate" hreflang="pt-BR" href="https://afterinfinityapps.com/dough-math/pt-br/support.html">
+<link rel="alternate" hreflang="it" href="https://afterinfinityapps.com/dough-math/it/support.html">
+<link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/dough-math/support.html">
+<meta name="apple-itunes-app" content="app-id=6837884777">
+<meta name="theme-color" content="#0C0C0D">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../icon.png">
+<link rel="apple-touch-icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/26/dd/bf26dd8e-252c-d289-5de8-07b8f6221db8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400..600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #0C0C0D; --ink: #F4F1EA; --mute: #9C9990; --rule: #2B2B2D; --ember: #FF4A1C;
+    --gutter: clamp(20px, 5vw, 64px);
+    --mark-h: clamp(44px, 6vw, 64px);
+    --mark-w: calc(var(--mark-h) * 1.8608);
+    --icon: clamp(104px, 15vw, 176px);
+    --loop: calc(var(--icon) * 1.76);
+    --shot: clamp(190px, 21vw, 272px);
+    --type: "Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+    --track: 1;
+    --tall: 1;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.5 var(--type); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  main { max-width: 1240px; margin: 0 auto; padding: clamp(24px, 4vw, 48px) var(--gutter) 56px; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+  .lockup { position: relative; height: var(--mark-h); }
+  .lockup::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 100vw; background: var(--ink); -webkit-mask: url(../../mark-line.png) left center / auto 100% no-repeat; mask: url(../../mark-line.png) left center / auto 100% no-repeat; animation: reveal 1.25s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+  .mark { position: relative; display: block; width: var(--mark-w); height: var(--mark-h); }
+  .mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+  .more { display: flex; flex-wrap: wrap; gap: 10px clamp(22px, 3vw, 40px); margin: clamp(48px, 7vw, 96px) 0 0; padding: 0; list-style: none; font-size: 1.08rem; }
+  .more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--mute); }
+  .more a:hover { text-decoration-color: var(--ink); }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
+  .langs a { color: var(--mute); text-decoration: none; }
+  .langs a:hover { color: var(--ink); }
+  .langs [aria-current] { color: var(--ink); }
+  footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
+  .langs + footer { margin-top: 18px; }
+  @media (prefers-reduced-motion: reduce) {
+    .lockup::before { animation: none; }
+  }
+
+  .top { padding: clamp(48px, 8vw, 112px) 0 0; }
+  .app-link { display: inline-flex; align-items: center; gap: 14px; font-size: clamp(1.15rem, 1.9vw, 1.4rem); color: var(--mute); text-decoration: none; }
+  .app-link img { width: 52px; height: 52px; border-radius: 22.5%; }
+  .app-link:hover { color: var(--ink); }
+  h1 { margin: clamp(18px, 2.4vw, 28px) 0 0; font-size: clamp(2.6rem, 7vw, 5.6rem); font-weight: 500; line-height: calc(1 * var(--tall)); letter-spacing: calc(-0.035em * var(--track)); text-wrap: balance; }
+  .topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 80px); margin: clamp(48px, 7vw, 96px) 0 0; max-width: 1080px; }
+  .topic h2 { margin: 0 0 10px; font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 500; line-height: calc(1.2 * var(--tall)); letter-spacing: calc(-0.012em * var(--track)); }
+  .topic p { margin: 0.6em 0 0; font-size: clamp(1.04rem, 1.35vw, 1.15rem); line-height: calc(1.6 * var(--tall)); color: var(--mute); text-wrap: pretty; }
+  .topic h2 + p { margin-top: 0; }
+  .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
+  .note { color: var(--mute); }
+  @media (max-width: 700px) {
+    .topics { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="lockup" dir="ltr">
+    <a class="mark" href="../../"><span>Todos os apps da After Infinity</span></a>
+  </header>
+
+  <section class="top">
+    <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/26/dd/bf26dd8e-252c-d289-5de8-07b8f6221db8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Dough Math</a>
+    <h1>Ajuda e suporte</h1>
+  </section>
+
+  <div class="topics">
+    <section class="topic">
+      <h2>Despensa</h2>
+      <p>Adicione algo que você usa para assar, do jeito que você compra. Todas as receitas são calculadas com estes preços.</p>
+    </section>
+    <section class="topic">
+      <h2>Gramas por xícara</h2>
+      <p>Só é preciso quando uma receita mede isto em xícaras ou colheres.</p>
+      <p>Não há valor padrão para este nome. Digite os gramas por xícara, ou deixe em branco e meça pelo peso.</p>
+    </section>
+    <section class="topic">
+      <h2>Valor por hora</h2>
+      <p>O custo de mão de obra de cada receita usa este valor.</p>
+    </section>
+    <section class="topic">
+      <h2>Custos indiretos</h2>
+      <p>Somado a cada receita, como uma porcentagem dos ingredientes e da mão de obra.</p>
+    </section>
+    <section class="topic">
+      <h2>Margem desejada</h2>
+      <p>Receitas novas começam com esta margem. Cada receita pode ter a sua.</p>
+    </section>
+    <section class="topic">
+      <h2>Escanear cupom fiscal</h2>
+      <p>Dough Math lê o cupom fiscal com a câmera para atualizar os preços da sua despensa. A foto é lida neste iPhone e não fica salva.</p>
+      <p>Atualizar preços pelo cupom fiscal faz parte do Dough Math Pro.</p>
+    </section>
+    <section class="topic">
+      <h2>Colar preços</h2>
+      <p>Linhas com nome, tamanho, unidade e preço.</p>
+    </section>
+    <section class="topic">
+      <h2>Compartilhar orçamento</h2>
+      <p>Adicione um pedido para calcular o preço com suas receitas e enviar um orçamento ao cliente.</p>
+    </section>
+    <section class="topic">
+      <h2>Restaurar compras</h2>
+      <p>Esta Conta Apple não comprou o Dough Math Pro. Se você comprou com outra conta, entre com ela e restaure de novo.</p>
+    </section>
+    <section class="topic">
+      <h2>Gerenciar assinatura</h2>
+      <p>Renova automaticamente, a menos que você cancele pelo menos 24 horas antes de uma data de renovação, em Ajustes › seu nome › Assinaturas.</p>
+    </section>
+    <section class="topic">
+      <h2>Enviar diagnóstico</h2>
+      <p>Só erros, com a data e a versão do app. Nada de clientes, pedidos ou receitas.</p>
+    </section>
+    <section class="topic">
+      <h2>Contato</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+
+  <ul class="more">
+    <li><a href="./">Dough Math</a></li>
+    <li><a href="../privacy.html" hreflang="en">Política de privacidade</a> <span class="note">(em inglês)</span></li>
+    <li><a href="../../">Todos os apps da After Infinity</a></li>
+  </ul>
+  <nav class="langs" aria-label="Idioma"><a href="https://afterinfinityapps.com/dough-math/support.html" lang="en" hreflang="en">English</a><a href="https://afterinfinityapps.com/dough-math/es-mx/support.html" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="https://afterinfinityapps.com/dough-math/ko/support.html" lang="ko" hreflang="ko">한국어</a><a href="https://afterinfinityapps.com/dough-math/ja/support.html" lang="ja" hreflang="ja">日本語</a><span lang="pt-BR" aria-current="page">Português (Brasil)</span><a href="https://afterinfinityapps.com/dough-math/it/support.html" lang="it" hreflang="it">Italiano</a></nav>
+  <footer>© 2026 After Infinity LLC</footer>
+</main>
+</body>
+</html>

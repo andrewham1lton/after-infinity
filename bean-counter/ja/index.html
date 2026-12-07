@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bean Counter: 数取りカウンター</title>
+<meta name="description" content="数えた数を、決してなくさないカウンター。広告なし、登録なし、サブスクなし。カウンターはいくつでも無料で作れます。">
+<link rel="canonical" href="https://afterinfinityapps.com/bean-counter/ja/">
+<link rel="alternate" hreflang="en" href="https://afterinfinityapps.com/bean-counter/">
+<link rel="alternate" hreflang="th" href="https://afterinfinityapps.com/bean-counter/th/">
+<link rel="alternate" hreflang="vi" href="https://afterinfinityapps.com/bean-counter/vi/">
+<link rel="alternate" hreflang="ar" href="https://afterinfinityapps.com/bean-counter/ar/">
+<link rel="alternate" hreflang="zh-Hans" href="https://afterinfinityapps.com/bean-counter/zh-hans/">
+<link rel="alternate" hreflang="ja" href="https://afterinfinityapps.com/bean-counter/ja/">
+<link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/bean-counter/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://afterinfinityapps.com/bean-counter/ja/">
+<meta property="og:title" content="Bean Counter: 数取りカウンター">
+<meta property="og:description" content="数えた数を、決してなくさないカウンター。広告なし、登録なし、サブスクなし。カウンターはいくつでも無料で作れます。">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/2c/32b82cff-6fcd-f909-bde3-d8628b5737bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6817199466">
+<meta name="theme-color" content="#0C0C0D">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../icon.png">
+<link rel="apple-touch-icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/2c/32b82cff-6fcd-f909-bde3-d8628b5737bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400..600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bean Counter: 数取りカウンター","operatingSystem":"iOS 18.0 or later","applicationCategory":"Utilities","softwareVersion":"1.3","image":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/2c/32b82cff-6fcd-f909-bde3-d8628b5737bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg","url":"https://afterinfinityapps.com/bean-counter/ja/","downloadUrl":"https://apps.apple.com/jp/app/id6817199466","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}}</script>
+<style>
+  :root {
+    --paper: #0C0C0D; --ink: #F4F1EA; --mute: #9C9990; --rule: #2B2B2D; --ember: #FF4A1C;
+    --gutter: clamp(20px, 5vw, 64px);
+    --mark-h: clamp(44px, 6vw, 64px);
+    --mark-w: calc(var(--mark-h) * 1.8608);
+    --icon: clamp(104px, 15vw, 176px);
+    --loop: calc(var(--icon) * 1.76);
+    --shot: clamp(190px, 21vw, 272px);
+    --type: "Jost", "Noto Sans JP", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+    --track: 0;
+    --tall: 1.14;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.5 var(--type); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  main { max-width: 1240px; margin: 0 auto; padding: clamp(24px, 4vw, 48px) var(--gutter) 56px; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+  .lockup { position: relative; height: var(--mark-h); }
+  .lockup::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 100vw; background: var(--ink); -webkit-mask: url(../../mark-line.png) left center / auto 100% no-repeat; mask: url(../../mark-line.png) left center / auto 100% no-repeat; animation: reveal 1.25s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+  .mark { position: relative; display: block; width: var(--mark-w); height: var(--mark-h); }
+  .mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+  .more { display: flex; flex-wrap: wrap; gap: 10px clamp(22px, 3vw, 40px); margin: clamp(48px, 7vw, 96px) 0 0; padding: 0; list-style: none; font-size: 1.08rem; }
+  .more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--mute); }
+  .more a:hover { text-decoration-color: var(--ink); }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
+  .langs a { color: var(--mute); text-decoration: none; }
+  .langs a:hover { color: var(--ink); }
+  .langs [aria-current] { color: var(--ink); }
+  footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
+  .langs + footer { margin-top: 18px; }
+  @media (prefers-reduced-motion: reduce) {
+    .lockup::before { animation: none; }
+  }
+
+  .app { position: relative; display: grid; grid-template-columns: var(--loop) minmax(0, 1fr); align-items: center; column-gap: clamp(24px, 4.4vw, 64px); padding: clamp(56px, 9vw, 128px) 0 clamp(48px, 7vw, 96px); }
+  .lasso { position: absolute; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); overflow: visible; pointer-events: none; }
+  .line { fill: none; stroke: var(--ink); stroke-linecap: butt; }
+  .spark { fill: var(--ember); opacity: 0; }
+  .held { display: grid; place-items: center; width: var(--loop); height: var(--loop); }
+  .held img { display: block; width: var(--icon); height: var(--icon); border-radius: 22.5%; }
+  h1 { margin: 0; font-size: clamp(3rem, 8.6vw, 6.8rem); font-weight: 500; line-height: calc(0.98 * var(--tall)); letter-spacing: calc(-0.035em * var(--track)); text-wrap: balance; }
+  .kind { margin: clamp(10px, 1.4vw, 18px) 0 0; font-size: clamp(1.3rem, 2.6vw, 2.1rem); line-height: calc(1.15 * var(--tall)); color: var(--mute); }
+  .get { display: inline-flex; align-items: center; gap: 10px; margin-top: clamp(22px, 3vw, 36px); padding-block: 15px; padding-inline: 22px 18px; background: var(--ink); color: var(--paper); font-size: 1.08rem; font-weight: 500; letter-spacing: calc(0.005em * var(--track)); white-space: nowrap; text-decoration: none; }
+  .get svg { width: 18px; height: 18px; transition: transform 0.18s ease; }
+  .get:hover svg { transform: translateX(5px); }
+  [dir="rtl"] .get svg { transform: scaleX(-1); }
+  [dir="rtl"] .get:hover svg { transform: translateX(-5px) scaleX(-1); }
+
+  .reel { display: flex; gap: clamp(12px, 1.6vw, 20px); align-items: flex-start; margin-block: 0; margin-inline: 0 calc(50% - 50vw); padding-block: 0 22px; padding-inline: 0 var(--gutter); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+  .reel img { flex: none; display: block; width: var(--shot); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); scroll-snap-align: start; }
+  .reel img:nth-child(even) { margin-top: clamp(20px, 3vw, 40px); }
+
+  .about { margin: clamp(56px, 8vw, 112px) 0 0; }
+  .about p { margin: 1.1em 0 0; max-width: 36em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); line-height: calc(1.6 * var(--tall)); color: var(--mute); text-wrap: pretty; }
+  .about .lead { margin: 0; max-width: 23em; font-size: clamp(1.45rem, 2.7vw, 2.15rem); line-height: calc(1.22 * var(--tall)); letter-spacing: calc(-0.012em * var(--track)); color: var(--ink); text-wrap: balance; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3.4vw, 44px) clamp(24px, 4vw, 64px); margin: clamp(56px, 8vw, 112px) 0 0; max-width: 980px; }
+  .facts div { min-width: 0; }
+  .facts dt { font-size: 1rem; color: var(--mute); }
+  .facts dd { margin: 2px 0 0; font-size: clamp(1.25rem, 2.1vw, 1.6rem); font-weight: 500; line-height: calc(1.2 * var(--tall)); letter-spacing: calc(-0.015em * var(--track)); }
+
+  .guides { margin: clamp(56px, 8vw, 112px) 0 0; scroll-margin-top: 24px; }
+  .guides h2 { margin: 0; font-size: clamp(1.3rem, 2.6vw, 2.1rem); font-weight: 400; line-height: 1.15; color: var(--mute); }
+  .guides ul { list-style: none; margin: clamp(16px, 2vw, 26px) 0 0; padding: 0; max-width: 980px; columns: 2; column-gap: clamp(24px, 4vw, 64px); font-size: clamp(1.12rem, 1.7vw, 1.3rem); line-height: 1.3; }
+  .guides li { break-inside: avoid; padding: 7px 0; }
+  .guides a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--mute); }
+  .guides a:hover { text-decoration-color: var(--ink); }
+  .note { color: var(--mute); }
+
+  .js .line { stroke-dashoffset: var(--length); transition: stroke-dashoffset 1.3s cubic-bezier(0.65, 0, 0.2, 1) 0.5s; }
+  .js .on .line { stroke-dashoffset: 0; }
+  .js .held img { opacity: 0; transform: scale(0.8); transition: opacity 0.4s ease 1.12s, transform 0.55s cubic-bezier(0.2, 0.9, 0.2, 1.15) 1.12s; }
+  .js .on .held img { opacity: 1; transform: none; }
+
+  @media (max-width: 700px) {
+    .app { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding-top: 44px; }
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .guides ul { columns: 1; }
+    .reel { margin-inline-end: calc(var(--gutter) * -1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .js .line, .js .held img, .get svg { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="lockup" dir="ltr">
+    <a class="mark" href="../../"><span>After Infinityのすべてのアプリ</span></a>
+  </header>
+
+  <section class="app">
+    <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
+    <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/2c/32b82cff-6fcd-f909-bde3-d8628b5737bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="176" height="176"></span>
+    <div>
+      <h1>Bean Counter</h1>
+      <p class="kind">数取りカウンター</p>
+      <a class="get" href="https://apps.apple.com/jp/app/id6817199466" data-store>App Storeで入手<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+    </div>
+  </section>
+
+  <div class="reel" tabindex="0" role="group" aria-label="Bean Counterのスクリーンショット"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/1c/88/251c886f-0882-af9b-47c5-99973bdb349d/1-home.png/600x1300bb.jpg" alt="Bean Counter: 1" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/b0/a0/bab0a0b0-c059-aae4-ee5f-9e0623da9f4d/2-beads.png/600x1300bb.jpg" alt="Bean Counter: 2" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/98/5c/38985c50-8bd8-1d30-667a-aa4c33342299/3-widgets.png/600x1300bb.jpg" alt="Bean Counter: 3" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/5f/e5/0e5fe55b-c393-fbeb-1e6c-e70cf57c3aee/4-photo.png/600x1300bb.jpg" alt="Bean Counter: 4" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/a3/13/74a313b3-fde7-cfb3-9861-9c3480316e21/5-history.png/600x1300bb.jpg" alt="Bean Counter: 5" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/f4/16/3df416c6-925e-e958-2088-49bd9b7cc803/6-watch.png/600x1300bb.jpg" alt="Bean Counter: 6" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/00/99/b6009988-33d2-c827-6cf7-4c8c01a0bfbe/7-themes.png/600x1300bb.jpg" alt="Bean Counter: 7" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/9d/09/369d0955-fcf8-6d2e-1af5-e21f0600f85d/8-insights.png/600x1300bb.jpg" alt="Bean Counter: 8" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/d1/95/3dd19545-cef5-82aa-f8f5-df9a00f69b7a/9-pro.png/600x1300bb.jpg" alt="Bean Counter: 9" width="300" height="652" loading="lazy"></div>
+
+  <section class="about" aria-label="Bean Counterについて">
+
+    <p class="lead">数えた数を、決してなくさないカウンター。広告なし、登録なし、サブスクなし。カウンターはいくつでも無料で作れます。</p>
+    <p>編み物の段数、筋トレの回数、プールの往復、棚卸しの在庫、入口を通った人数、色違い厳選のリセット回数。大きなボタンをタップするだけです。Bean Counterはタップした瞬間にすべてを保存し、決めた数に届くと振動で知らせ、あとから見返して直せる履歴を残します。</p>
+  </section>
+
+  <dl class="facts">
+    <div><dt>価格</dt><dd>無料</dd></div>
+    <div><dt>対応機種</dt><dd>iPhone、iOS 18.0以降</dd></div>
+    <div><dt>サイズ</dt><dd><bdi>70 MB</bdi></dd></div>
+    <div><dt>言語</dt><dd>43</dd></div>
+    <div><dt>バージョン</dt><dd>1.3（2026年11月29日）</dd></div>
+    <div><dt>年齢制限</dt><dd>4+</dd></div>
+  </dl>
+
+
+  <ul class="more">
+    <li><a href="../privacy.html" hreflang="en">プライバシーポリシー</a> <span class="note">（英語）</span></li>
+    <li><a href="support.html">ヘルプとサポート</a></li>
+    <li><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></li>
+    <li><a href="../../">After Infinityのすべてのアプリ</a></li>
+  </ul>
+  <nav class="langs" aria-label="言語"><a href="https://afterinfinityapps.com/bean-counter/" lang="en" hreflang="en">English</a><a href="https://afterinfinityapps.com/bean-counter/th/" lang="th" hreflang="th">ไทย</a><a href="https://afterinfinityapps.com/bean-counter/vi/" lang="vi" hreflang="vi">Tiếng Việt</a><a href="https://afterinfinityapps.com/bean-counter/ar/" lang="ar" hreflang="ar">العربية</a><a href="https://afterinfinityapps.com/bean-counter/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><span lang="ja" aria-current="page">日本語</span></nav>
+  <footer>© 2026 After Infinity LLC</footer>
+</main>
+<script>
+  const store = document.querySelector("a[data-store]");
+  const source = new URLSearchParams(location.search).get("src");
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,30}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home-ja";
+  store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+
+  const app = document.querySelector(".app");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fromRight = document.documentElement.dir === "rtl";
+
+  function loopAround() {
+    const svg = app.querySelector(".lasso"), line = svg.querySelector(".line"), icon = app.querySelector(".held img");
+    const band = svg.getBoundingClientRect(), box = app.querySelector(".held").getBoundingClientRect();
+    const size = icon.offsetWidth, weight = size * 0.085, radius = size * 0.78, half = weight * 0.775, fillet = weight * 1.7;
+    const y = box.top + box.height / 2 - band.top;
+    const centre = box.left + box.width / 2 - band.left;
+    const cx = fromRight ? band.width - centre : centre;
+    const fx = cx - Math.sqrt((radius + fillet) ** 2 - (half + fillet) ** 2);
+    const join = (side) => {
+      const dx = fx - cx, dy = side * (half + fillet), reach = Math.hypot(dx, dy);
+      return [cx + (dx / reach) * radius, y + (dy / reach) * radius];
+    };
+    const [inX, inY] = join(-1), [outX, outY] = join(1), edge = -weight * 3;
+    const x = (value) => (fromRight ? band.width - value : value).toFixed(1);
+    const bend = fromRight ? 1 : 0, around = fromRight ? 0 : 1;
+    line.setAttribute("d", [
+      "M", x(edge), y - half, "L", x(fx), y - half,
+      "A", fillet, fillet, 0, 0, bend, x(inX), inY.toFixed(1),
+      "A", radius, radius, 0, 1, around, x(outX), outY.toFixed(1),
+      "A", fillet, fillet, 0, 0, bend, x(fx), y + half,
+      "L", x(edge), y + half,
+    ].join(" "));
+    line.style.strokeWidth = weight;
+    const length = line.getTotalLength();
+    line.style.strokeDasharray = length;
+    line.style.setProperty("--length", length);
+    svg.querySelector(".spark").setAttribute("r", weight * 0.3);
+  }
+
+  function sendSpark() {
+    if (still || app.dataset.running) return;
+    const line = app.querySelector(".line"), spark = app.querySelector(".spark"), length = line.getTotalLength(), began = performance.now();
+    app.dataset.running = "1";
+    spark.style.opacity = 1;
+    requestAnimationFrame(function step(now) {
+      const t = Math.min(1, (now - began) / 1500), eased = t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2, point = line.getPointAtLength(length * eased);
+      spark.setAttribute("cx", point.x);
+      spark.setAttribute("cy", point.y);
+      if (t < 1) return requestAnimationFrame(step);
+      spark.style.opacity = 0;
+      delete app.dataset.running;
+    });
+  }
+
+  loopAround();
+  document.documentElement.classList.add("js");
+  new ResizeObserver(() => requestAnimationFrame(loopAround)).observe(document.body);
+  requestAnimationFrame(() => requestAnimationFrame(() => app.classList.add("on")));
+  setTimeout(sendSpark, 1900);
+  app.querySelector(".held").addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse") sendSpark(); });
+</script>
+</body>
+</html>
