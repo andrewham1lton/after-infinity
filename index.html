@@ -52,18 +52,22 @@
   .lasso { position: absolute; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); overflow: visible; pointer-events: none; }
   .line { fill: none; stroke: var(--ink); stroke-linecap: butt; }
   .spark { fill: var(--ember); opacity: 0; }
-  .app a { position: relative; display: grid; grid-template-columns: var(--loop) minmax(0, 1fr) auto; grid-template-areas: "held title shots" "held about shots"; align-items: center; column-gap: clamp(22px, 3.6vw, 52px); row-gap: 18px; padding: clamp(52px, 8vw, 112px) 0; color: inherit; text-decoration: none; }
-  .app:nth-child(odd) a { grid-template-columns: auto minmax(0, 1fr) var(--loop); grid-template-areas: "shots title held" "shots about held"; }
+  .row { position: relative; display: grid; grid-template-columns: var(--loop) minmax(0, 1fr) auto; grid-template-areas: "held title shots" "held about shots"; align-items: center; column-gap: clamp(22px, 3.6vw, 52px); row-gap: 18px; padding: clamp(52px, 8vw, 112px) 0; }
+  .app:nth-child(odd) .row { grid-template-columns: auto minmax(0, 1fr) var(--loop); grid-template-areas: "shots title held" "shots about held"; }
   .held { grid-area: held; display: grid; place-items: center; width: var(--loop); height: var(--loop); }
   .held img { display: block; width: var(--icon); height: var(--icon); border-radius: 22.5%; }
   .title { grid-area: title; align-self: end; }
   .about { grid-area: about; align-self: start; }
   h2 { margin: 0; font-size: clamp(2.2rem, 4.4vw, 3.2rem); font-weight: 500; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
   .kind { margin: 10px 0 0; font-size: clamp(1.15rem, 1.9vw, 1.5rem); line-height: 1.2; color: var(--mute); }
-  .get { display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; padding: 13px 16px 13px 20px; background: var(--ink); color: var(--paper); font-size: 1.02rem; font-weight: 500; letter-spacing: 0.005em; white-space: nowrap; }
+  .page { color: inherit; text-decoration: none; }
+  .page::after { content: ""; position: absolute; inset: 0; }
+  .get { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; padding: 13px 16px 13px 20px; background: var(--ink); color: var(--paper); font-size: 1.02rem; font-weight: 500; letter-spacing: 0.005em; white-space: nowrap; text-decoration: none; }
   .get svg { width: 18px; height: 18px; transition: transform 0.18s ease; }
-  .app a:hover .get svg { transform: translateX(5px); }
-  .app a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+  .get:hover svg { transform: translateX(5px); }
+  .page:focus-visible { outline: none; }
+  .page:focus-visible::after { outline: 3px solid var(--ink); outline-offset: 4px; }
+  .get:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
   .shots { grid-area: shots; display: flex; gap: 14px; align-items: flex-start; }
   .shots img { display: block; width: clamp(120px, 13.5vw, 184px); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); }
   .shots img + img { margin-top: clamp(18px, 2.6vw, 34px); }
@@ -76,9 +80,9 @@
   footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
 
   @media (max-width: 860px) {
-    .app a, .app:nth-child(odd) a { align-items: center; padding: 40px 0; row-gap: 22px; }
-    .app a { grid-template-columns: var(--loop) minmax(0, 1fr); grid-template-areas: "held title" "about about" "shots shots"; }
-    .app:nth-child(odd) a { grid-template-columns: minmax(0, 1fr) var(--loop); grid-template-areas: "title held" "about about" "shots shots"; }
+    .row, .app:nth-child(odd) .row { align-items: center; padding: 40px 0; row-gap: 22px; }
+    .row { grid-template-columns: var(--loop) minmax(0, 1fr); grid-template-areas: "held title" "about about" "shots shots"; }
+    .app:nth-child(odd) .row { grid-template-columns: minmax(0, 1fr) var(--loop); grid-template-areas: "title held" "about about" "shots shots"; }
     .title { align-self: center; }
     .shots { gap: 12px; }
     .shots img { width: min(calc(50% - 6px), 190px); }
@@ -101,94 +105,97 @@
   <ul>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/dough-math-bakery-pricing/id6837884777" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/26/dd/bf26dd8e-252c-d289-5de8-07b8f6221db8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="eager"></span>
           <div class="title">
-            <h2>Dough Math</h2>
+            <h2><a class="page" href="dough-math/">Dough Math</a></h2>
             <p class="kind">Bakery Pricing</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/dough-math-bakery-pricing/id6837884777" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a0/0a/a8a00a6e-a324-d3ac-05fe-f22d93f9ed5a/1320x2868-01-recipe.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/7d/f1/d17df11a-e125-1188-8eba-ff432cf1bb8f/1320x2868-02-pantry.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/lowlight-migraine-log/id6837884798" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/b1/72dcb142-a9f7-3459-f39e-6e45c0480eb4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
-            <h2>LowLight</h2>
+            <h2><a class="page" href="lowlight/">LowLight</a></h2>
             <p class="kind">Migraine Log</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/lowlight-migraine-log/id6837884798" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/56/a8/b756a860-73bb-4624-19a5-d492af2afd6c/1320x2868-01-home.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/1c/ea/6b1ceab3-31fd-5282-6ae5-4e99d650b1f3/1320x2868-02-log.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/quiet-hours-sleep-focus/id6826893743" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/25/88/4d2588be-0fec-a5ef-7f16-6010d92e747c/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
-            <h2>Quiet Hours</h2>
+            <h2><a class="page" href="quiet-hours/">Quiet Hours</a></h2>
             <p class="kind">Sleep &amp; Focus</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/quiet-hours-sleep-focus/id6826893743" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/1a/0a/5d1a0a13-8c14-b973-433e-1b358c56319a/36801AD8-871C-4AC5-9F44-CD9381A43F12.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/c6/78/92c67891-037b-80df-bf35-8ddbcc044765/DDC0AED8-C7F3-48B9-B430-05D116B164EE.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/simmer-down-paced-breathing/id6835202432" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/67/10/9e671046-d543-2ca9-066c-b8e206c4a6a6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
-            <h2>Simmer Down</h2>
+            <h2><a class="page" href="simmer-down/">Simmer Down</a></h2>
             <p class="kind">Paced Breathing</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/simmer-down-paced-breathing/id6835202432" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/05/2e/94052e42-0e24-d4a3-8ab6-afd717ab8275/1320x2868-01-session.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/ac/0b/aaac0b63-90f9-88d7-8c86-6999117d69d2/1320x2868-02-summary.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/2c/32b82cff-6fcd-f909-bde3-d8628b5737bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
-            <h2>Bean Counter</h2>
+            <h2><a class="page" href="bean-counter/">Bean Counter</a></h2>
             <p class="kind">Tally Clicker</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/cb/b6/4ccbb61e-9829-ac84-39a2-6c1f68c288e4/1-home.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/3d/f6/8e3df618-17fd-564e-7b48-3877c4400ff6/2-cycles.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <a href="https://apps.apple.com/us/app/mild-vandalism-coloring-book/id6816164870" data-store>
+        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/7d/41/7a7d41ee-63ad-70c3-a927-2a7f4ff09c90/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
-            <h2>Mild Vandalism</h2>
+            <h2><a class="page" href="mild-vandalism/">Mild Vandalism</a></h2>
             <p class="kind">Coloring Book</p>
           </div>
           <div class="about">
-            <span class="get">Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></span>
+            <a class="get" href="https://apps.apple.com/us/app/mild-vandalism-coloring-book/id6816164870" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/e1/d6/d6e1d632-eef1-0862-1e5d-bc03742850d6/01-worlds.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/86/98/52869856-c2d3-f761-90fc-6dc612e7bfa6/02-color.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </a>
+        </div>
       </li>
   </ul>
   <footer>© 2026 After Infinity LLC</footer>
 </main>
 <script>
   const source = new URLSearchParams(location.search).get("src");
-  if (source && /^[a-z0-9-]{2,20}$/.test(source)) for (const link of document.querySelectorAll("a[data-store]")) link.href += "?ct=" + source + "-bio";
+  if (source && /^[a-z0-9-]{2,20}$/.test(source)) {
+    for (const link of document.querySelectorAll("a[data-store]")) link.href += "?ct=" + source + "-bio";
+    for (const link of document.querySelectorAll("a.page")) link.href += "?src=" + source;
+  }
 
   const apps = [...document.querySelectorAll(".app")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
