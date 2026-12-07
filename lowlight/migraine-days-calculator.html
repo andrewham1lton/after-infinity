@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migraine days per month calculator</title>
+<meta name="description" content="Count your migraine days in a month from the dates of your attacks, and average them over several months. A free calculator that runs in your browser.">
+<link rel="canonical" href="https://afterinfinityapps.com/lowlight/migraine-days-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Migraine days per month calculator">
+<meta property="og:description" content="Count your migraine days in a month from the dates of your attacks, and average them over several months. A free calculator that runs in your browser.">
+<meta property="og:url" content="https://afterinfinityapps.com/lowlight/migraine-days-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><a href="./">LowLight</a></header>
+  <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <h1>Counting migraine days per month</h1>
+  <p>A migraine day is a calendar day with a migraine on it. Counting days rather than attacks gives a truer picture of a month: one attack that lasts three days takes three days out of it.</p>
+
+  <h2>Count one month</h2>
+  <form id="month" autocomplete="off">
+    <label for="dates">Dates in the month with a migraine, separated by commas or spaces</label>
+    <input id="dates" type="text" inputmode="numeric" placeholder="3, 4, 11, 18, 19, 27" style="max-width: 100%">
+    <label for="length">Days in the month</label>
+    <select id="length">
+      <option value="28">28</option>
+      <option value="29">29</option>
+      <option value="30" selected>30</option>
+      <option value="31">31</option>
+    </select>
+  </form>
+  <p class="answer" id="monthAnswer" aria-live="polite">Enter dates to count.</p>
+  <p class="quiet">Each date counts once, however many attacks it had. Dates outside the month are left out.</p>
+
+  <h2>Average several months</h2>
+  <form id="average" autocomplete="off">
+    <label for="counts">Migraine days in each month, separated by commas or spaces</label>
+    <input id="counts" type="text" inputmode="numeric" placeholder="6, 8, 5" style="max-width: 100%">
+  </form>
+  <p class="answer" id="averageAnswer" aria-live="polite">Enter two or more months.</p>
+  <p class="quiet">Nothing you type leaves this page.</p>
+
+  <h2>Which days count</h2>
+  <p>There are two common ways to count, and they give different totals when attacks run past midnight:</p>
+  <ul>
+    <li><strong>The day it started.</strong> Each attack counts once, on its start date. Simple to keep on paper. LowLight counts this way.</li>
+    <li><strong>Every day it touched.</strong> An attack from Friday evening to Sunday morning counts as three days. This shows more of the time lost.</li>
+  </ul>
+  <p>Either is fine. Pick one, use it every month, and say which one you used when you share the numbers.</p>
+
+  <h2>Days you took something</h2>
+  <p>Count these the same way: different dates on which you took anything for an attack. Many people keep this count beside their migraine days, and it is worth having on your <a href="migraine-diary-summary.html">one-page summary</a>.</p>
+  <script>
+    (function () {
+      function numbers(text) {
+        return (text.match(/\d+/g) || []).map(Number);
+      }
+      function countMonth() {
+        var length = Number(document.getElementById("length").value);
+        var seen = {};
+        numbers(document.getElementById("dates").value).forEach(function (day) {
+          if (day >= 1 && day <= length) { seen[day] = true; }
+        });
+        var days = Object.keys(seen).length;
+        var text = document.getElementById("dates").value.trim() === ""
+          ? "Enter dates to count."
+          : days + (days === 1 ? " migraine day, " : " migraine days, ") + (length - days) + " without, out of " + length + ".";
+        document.getElementById("monthAnswer").textContent = text;
+      }
+      function averageMonths() {
+        var counts = numbers(document.getElementById("counts").value);
+        var out = "Enter two or more months.";
+        if (counts.length >= 2) {
+          var total = counts.reduce(function (sum, value) { return sum + value; }, 0);
+          out = (Math.round(total / counts.length * 10) / 10) + " migraine days a month, on average over " + counts.length + " months.";
+        }
+        document.getElementById("averageAnswer").textContent = out;
+      }
+      document.getElementById("dates").addEventListener("input", countMonth);
+      document.getElementById("length").addEventListener("change", countMonth);
+      document.getElementById("counts").addEventListener("input", averageMonths);
+      ["month", "average"].forEach(function (id) {
+        document.getElementById(id).addEventListener("submit", function (event) { event.preventDefault(); });
+      });
+    })();
+  </script>
+
+  <p>LowLight counts your migraine days for you, by the day each attack started, along with attacks, the days you took something, average length and average severity.</p>
+  <p class="store" data-ct="site-days-calc">Coming to the App Store</p>
+  <p class="quiet">LowLight is a personal diary. Check with your doctor about your care.</p>
+</main>
+</body>
+</html>

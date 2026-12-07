@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hPa to inHg converter for barometric pressure (and back)</title>
+<meta name="description" content="Convert barometric pressure between hectopascals (hPa or millibars) and inches of mercury (inHg), for a reading or a change, with a table of common values.">
+<link rel="canonical" href="https://afterinfinityapps.com/lowlight/hpa-inhg-converter.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="hPa to inHg converter for barometric pressure (and back)">
+<meta property="og:description" content="Convert barometric pressure between hectopascals (hPa or millibars) and inches of mercury (inHg), for a reading or a change, with a table of common values.">
+<meta property="og:url" content="https://afterinfinityapps.com/lowlight/hpa-inhg-converter.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><a href="./">LowLight</a></header>
+  <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <h1>hPa and inHg converter</h1>
+  <p>Type a pressure in either box and the other fills in. It works for a reading (1013 hPa) and for a change (a fall of 5 hPa). It runs on this page alone; nothing you type is sent anywhere.</p>
+
+  <form id="converter" autocomplete="off">
+    <label for="hpa">Hectopascals (hPa or mbar)</label>
+    <input id="hpa" type="number" inputmode="decimal" step="any" value="1013.25">
+    <label for="inhg">Inches of mercury (inHg)</label>
+    <input id="inhg" type="number" inputmode="decimal" step="any" value="29.92">
+  </form>
+  <p class="quiet">1 inHg = 33.8639 hPa. 1 hPa = 0.02953 inHg. Readings are rounded to 0.01 inHg and 0.1 hPa.</p>
+
+  <h2>Common readings</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="num">hPa</th><th class="num">inHg</th><th class="num">mmHg</th></tr></thead>
+    <tbody>
+      <tr><td class="num">980</td><td class="num">28.94</td><td class="num">735.1</td></tr>
+      <tr><td class="num">990</td><td class="num">29.23</td><td class="num">742.6</td></tr>
+      <tr><td class="num">1000</td><td class="num">29.53</td><td class="num">750.1</td></tr>
+      <tr><td class="num">1005</td><td class="num">29.68</td><td class="num">753.8</td></tr>
+      <tr><td class="num">1010</td><td class="num">29.83</td><td class="num">757.6</td></tr>
+      <tr><td class="num">1013.25</td><td class="num">29.92</td><td class="num">760.0</td></tr>
+      <tr><td class="num">1015</td><td class="num">29.97</td><td class="num">761.3</td></tr>
+      <tr><td class="num">1020</td><td class="num">30.12</td><td class="num">765.1</td></tr>
+      <tr><td class="num">1025</td><td class="num">30.27</td><td class="num">768.8</td></tr>
+      <tr><td class="num">1030</td><td class="num">30.42</td><td class="num">772.6</td></tr>
+      <tr><td class="num">1040</td><td class="num">30.71</td><td class="num">780.1</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>1013.25 hPa is the standard sea-level pressure. Most everyday weather sits within a few tens of hPa of it.</p>
+
+  <h2>Common changes</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="num">Change in hPa</th><th class="num">Change in inHg</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="num">0.03</td></tr>
+      <tr><td class="num">3</td><td class="num">0.09</td></tr>
+      <tr><td class="num">5</td><td class="num">0.15</td></tr>
+      <tr><td class="num">6</td><td class="num">0.18</td></tr>
+      <tr><td class="num">10</td><td class="num">0.30</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>A change converts with the same factor as a reading, so a 24-hour fall of 5 hPa is a fall of about 0.15 inHg. What those sizes usually mean is on <a href="barometric-pressure-change.html">what a 24-hour pressure change means</a>.</p>
+
+  <h2>Other units you may see</h2>
+  <ul>
+    <li><strong>Millibars (mb, mbar)</strong>: the same number as hPa. 1013 mb is 1013 hPa.</li>
+    <li><strong>Kilopascals (kPa)</strong>: divide hPa by 10. 1013 hPa is 101.3 kPa, as Canadian forecasts show it.</li>
+    <li><strong>Millimetres of mercury (mmHg)</strong>: multiply hPa by 0.75. 1013.25 hPa is 760 mmHg, used in some countries' forecasts.</li>
+  </ul>
+  <script>
+    (function () {
+      var hpaPerInch = 33.8639;
+      var hpa = document.getElementById("hpa");
+      var inhg = document.getElementById("inhg");
+      function shown(value, places) {
+        return isFinite(value) ? String(Math.round(value * Math.pow(10, places)) / Math.pow(10, places)) : "";
+      }
+      hpa.addEventListener("input", function () {
+        inhg.value = hpa.value === "" ? "" : shown(parseFloat(hpa.value) / hpaPerInch, 2);
+      });
+      inhg.addEventListener("input", function () {
+        hpa.value = inhg.value === "" ? "" : shown(parseFloat(inhg.value) * hpaPerInch, 1);
+      });
+      document.getElementById("converter").addEventListener("submit", function (event) { event.preventDefault(); });
+    })();
+  </script>
+
+  <p>LowLight shows every reading in hPa or inHg, following your iPhone's region until you choose one in Settings, and notes the pressure on each migraine you log.</p>
+  <p class="store" data-ct="site-converter">Coming to the App Store</p>
+  <p class="quiet">LowLight is a personal diary. Check with your doctor about your care.</p>
+</main>
+</body>
+</html>

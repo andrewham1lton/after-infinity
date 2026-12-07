@@ -66,9 +66,13 @@
   .facts dt { font-size: 1rem; color: var(--mute); }
   .facts dd { margin: 2px 0 0; font-size: clamp(1.25rem, 2.1vw, 1.6rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.015em; }
 
+  .guides { margin: clamp(56px, 8vw, 112px) 0 0; scroll-margin-top: 24px; }
+  .guides h2 { margin: 0; font-size: clamp(1.3rem, 2.6vw, 2.1rem); font-weight: 400; line-height: 1.15; color: var(--mute); }
+  .guides ul { list-style: none; margin: clamp(16px, 2vw, 26px) 0 0; padding: 0; max-width: 980px; columns: 2; column-gap: clamp(24px, 4vw, 64px); font-size: clamp(1.12rem, 1.7vw, 1.3rem); line-height: 1.3; }
+  .guides li { break-inside: avoid; padding: 7px 0; }
+  .guides a, .more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--mute); }
+  .guides a:hover, .more a:hover { text-decoration-color: var(--ink); }
   .more { display: flex; flex-wrap: wrap; gap: 10px clamp(22px, 3vw, 40px); margin: clamp(48px, 7vw, 96px) 0 0; padding: 0; list-style: none; font-size: 1.08rem; }
-  .more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: var(--mute); }
-  .more a:hover { text-decoration-color: var(--ink); }
   footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
 
   .js .line { stroke-dashoffset: var(--length); transition: stroke-dashoffset 1.3s cubic-bezier(0.65, 0, 0.2, 1) 0.5s; }
@@ -79,6 +83,7 @@
   @media (max-width: 700px) {
     .app { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding-top: 44px; }
     .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .guides ul { columns: 1; }
     .reel { margin-right: calc(var(--gutter) * -1); }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -114,9 +119,26 @@
     <div><dt>Age rating</dt><dd>4+</dd></div>
   </dl>
 
+
+  <section class="guides" id="guides">
+    <h2>Guides</h2>
+    <ul>
+      <li><a href="breathing-timer.html">A free breathing timer</a></li>
+      <li><a href="resonance-breathing.html">What resonance breathing is</a></li>
+      <li><a href="coherence-vs-box-breathing.html">Coherence breathing or box breathing</a></li>
+      <li><a href="heart-rate-and-breathing.html">Why your heart rate rises when you breathe in</a></li>
+      <li><a href="find-your-breathing-pace.html">How to find your own breathing pace</a></li>
+      <li><a href="longer-exhale-breathing.html">Breathing out longer than you breathe in</a></li>
+      <li><a href="phone-camera-pulse.html">How a phone camera reads your pulse</a></li>
+      <li><a href="two-minute-reset.html">A two-minute breathing reset</a></li>
+      <li><a href="breathing-at-your-desk.html">Breathing practice at your desk</a></li>
+      <li><a href="evening-wind-down-breathing.html">An evening wind-down breathing routine</a></li>
+    </ul>
+  </section>
+
   <ul class="more">
-    <li><a href="https://andrewham1lton.github.io/simmer-down/privacy.html">Privacy policy</a></li>
-    <li><a href="https://andrewham1lton.github.io/simmer-down/support.html">Help and support</a></li>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="support.html">Help and support</a></li>
     <li><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></li>
     <li><a href="../">All After Infinity apps</a></li>
   </ul>
@@ -127,8 +149,8 @@
   const source = new URLSearchParams(location.search).get("src");
   let from = "";
   try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
-  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,30}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "";
-  if (campaign) store.href += "?pt=128607626&ct=" + campaign + "&mt=8";
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,30}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
+  store.href += "?pt=128607626&ct=" + campaign + "&mt=8";
 
   const app = document.querySelector(".app");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
