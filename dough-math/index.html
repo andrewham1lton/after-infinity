@@ -61,6 +61,10 @@
   .reel img { flex: none; display: block; width: var(--shot); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); scroll-snap-align: start; }
   .reel img:nth-child(even) { margin-top: clamp(20px, 3vw, 40px); }
 
+  .about { margin: clamp(56px, 8vw, 112px) 0 0; }
+  .about p { margin: 1.1em 0 0; max-width: 36em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); line-height: 1.6; color: var(--mute); text-wrap: pretty; }
+  .about .lead { margin: 0; max-width: 23em; font-size: clamp(1.45rem, 2.7vw, 2.15rem); line-height: 1.22; letter-spacing: -0.012em; color: var(--ink); text-wrap: balance; }
+
   .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3.4vw, 44px) clamp(24px, 4vw, 64px); margin: clamp(56px, 8vw, 112px) 0 0; max-width: 980px; }
   .facts div { min-width: 0; }
   .facts dt { font-size: 1rem; color: var(--mute); }
@@ -109,6 +113,12 @@
   </section>
 
   <div class="reel" tabindex="0" role="group" aria-label="Dough Math screenshots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a0/0a/a8a00a6e-a324-d3ac-05fe-f22d93f9ed5a/1320x2868-01-recipe.png/600x1300bb.jpg" alt="Dough Math: recipe" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/7d/f1/d17df11a-e125-1188-8eba-ff432cf1bb8f/1320x2868-02-pantry.png/600x1300bb.jpg" alt="Dough Math: pantry" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/64/be/e364be74-96fe-e81d-f733-6b00b85d7635/1320x2868-03-recipes.png/600x1300bb.jpg" alt="Dough Math: recipes" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/83/fa/5183fa60-870f-e762-f7b7-4795254e9d56/1320x2868-04-orders.png/600x1300bb.jpg" alt="Dough Math: orders" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/27/76/31277631-dc9f-cfc7-00d0-227cf00cc985/1320x2868-05-shopping-list.png/600x1300bb.jpg" alt="Dough Math: shopping list" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/23/e5/0423e5b3-e9a6-8d21-2f79-ed382de00360/1320x2868-06-quote.png/600x1300bb.jpg" alt="Dough Math: quote" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/c9/aa/28c9aa29-80a3-2153-cfec-b5b83031c05e/1320x2868-07-costing-sheet.png/600x1300bb.jpg" alt="Dough Math: costing sheet" width="300" height="652" loading="lazy"></div>
+
+  <section class="about" aria-label="About Dough Math">
+
+    <p class="lead">Buy flour by the bag, bake by the cup, and know what every batch costs.</p>
+    <p>Dough Math is recipe costing for home and cottage bakers. Enter each pantry item once, the way you bought it: a 5 lb bag of flour for $5.49, a pound of butter, a dozen eggs. Write your recipes in cups, grams, teaspoons or ounces. Dough Math converts between them with baking densities built in, and shows each recipe's batch cost and a suggested price at the margin you choose.</p>
+  </section>
 
   <dl class="facts">
     <div><dt>Price</dt><dd>Free to download</dd></div>

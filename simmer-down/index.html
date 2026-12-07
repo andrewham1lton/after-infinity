@@ -61,6 +61,10 @@
   .reel img { flex: none; display: block; width: var(--shot); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); scroll-snap-align: start; }
   .reel img:nth-child(even) { margin-top: clamp(20px, 3vw, 40px); }
 
+  .about { margin: clamp(56px, 8vw, 112px) 0 0; }
+  .about p { margin: 1.1em 0 0; max-width: 36em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); line-height: 1.6; color: var(--mute); text-wrap: pretty; }
+  .about .lead { margin: 0; max-width: 23em; font-size: clamp(1.45rem, 2.7vw, 2.15rem); line-height: 1.22; letter-spacing: -0.012em; color: var(--ink); text-wrap: balance; }
+
   .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3.4vw, 44px) clamp(24px, 4vw, 64px); margin: clamp(56px, 8vw, 112px) 0 0; max-width: 980px; }
   .facts div { min-width: 0; }
   .facts dt { font-size: 1rem; color: var(--mute); }
@@ -109,6 +113,12 @@
   </section>
 
   <div class="reel" tabindex="0" role="group" aria-label="Simmer Down screenshots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/05/2e/94052e42-0e24-d4a3-8ab6-afd717ab8275/1320x2868-01-session.png/600x1300bb.jpg" alt="Simmer Down: session" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/ac/0b/aaac0b63-90f9-88d7-8c86-6999117d69d2/1320x2868-02-summary.png/600x1300bb.jpg" alt="Simmer Down: summary" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/ea/cb/32eacbf3-0eed-c59e-ab2c-0b46c340cffa/1320x2868-03-placement.png/600x1300bb.jpg" alt="Simmer Down: placement" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/84/d6/8d84d607-4c2d-7d4a-526a-a05e736076e2/1320x2868-04-history.png/600x1300bb.jpg" alt="Simmer Down: history" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/64/e1/c064e1a0-bdd5-18eb-f002-83fac305afdb/1320x2868-05-welcome.png/600x1300bb.jpg" alt="Simmer Down: welcome" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/d5/e6/f9d5e63d-d129-4de2-7411-e6a3a37dd7d3/1320x2868-06-home.png/600x1300bb.jpg" alt="Simmer Down: home" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/3a/fb/143afb6c-153c-4fd4-850e-ca94fcf9955e/1320x2868-07-wind-down.png/600x1300bb.jpg" alt="Simmer Down: wind down" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/91/75/2b9175b1-67ad-5623-d35e-bd7ee6c7e0f0/1320x2868-08-week.png/600x1300bb.jpg" alt="Simmer Down: week" width="300" height="652" loading="lazy"></div>
+
+  <section class="about" aria-label="About Simmer Down">
+
+    <p class="lead">A few slow minutes for your morning, your midday and your bedtime.</p>
+    <p>Simmer Down is a calm breathing practice with live heart-rhythm feedback. Rest a fingertip over your iPhone's rear camera, follow the slow breathing guide, and watch your heart rate rise as you breathe in and ease as you breathe out. Or put the phone down and breathe hands-free, led by gentle taps. No strap, no watch, nothing else to buy or wear.</p>
+  </section>
 
   <dl class="facts">
     <div><dt>Price</dt><dd>Free to download</dd></div>

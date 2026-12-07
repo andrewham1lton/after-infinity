@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Free concrete calculator: bags and cubic yards for a slab</title>
+<meta name="description" content="Work out the concrete for a slab as you type: cubic yards with the waste allowance, bags of 80, 60, 50 or 40 lb, ready-mix to the quarter yard, and truckloads. Metric too. Free, in your browser.">
+<link rel="canonical" href="https://afterinfinityapps.com/screed/concrete-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6840224205">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screed">
+<meta property="og:title" content="Free concrete calculator: bags and cubic yards for a slab">
+<meta property="og:description" content="Work out the concrete for a slab as you type: cubic yards with the waste allowance, bags of 80, 60, 50 or 40 lb, ready-mix to the quarter yard, and truckloads. Metric too. Free, in your browser.">
+<meta property="og:url" content="https://afterinfinityapps.com/screed/concrete-calculator.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<nav><a class="name" href="./">Screed</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<main>
+  <h1 class="pagetitle">Concrete calculator</h1>
+  <div class="band" aria-live="polite" aria-atomic="true">
+    <p class="figure"><span id="big">62</span></p>
+    <p class="lab"><span id="big-unit">bags of 80 lb</span></p>
+    <p><span id="volume">1.36 cubic yards, 10% waste included</span></p>
+  </div>
+  <section>
+    <h2>The slab</h2>
+    <form class="card calc" id="calc" novalidate>
+      <fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="imperial" checked> Feet and inches</label><label><input type="radio" name="units" value="metric"> Metric</label></fieldset>
+      <p class="field"><label for="length" id="l-length">Length, ft</label><input id="length" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-length"></p>
+      <p class="hint" id="h-length">Along the longest side.</p>
+      <p class="field"><label for="width" id="l-width">Width, ft</label><input id="width" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-width"></p>
+      <p class="hint" id="h-width">Across it.</p>
+      <p class="field"><label for="thickness" id="l-thickness">Thickness, in</label><input id="thickness" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="4" aria-describedby="h-thickness"></p>
+      <p class="hint" id="h-thickness">How deep the concrete is.</p>
+      <p class="field"><label for="waste" id="l-waste">Waste allowance, %</label><input id="waste" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-waste"></p>
+      <p class="hint" id="h-waste">For spillage, uneven ground and forms that bow.</p>
+    </form>
+  </section>
+  <section>
+    <h2>Every way to buy it</h2>
+    <div class="card rows" id="ways">
+      <p class="row" id="w-a"><span id="n-a">80 lb bags</span><span class="fig" id="o-a">62</span></p>
+      <p class="row" id="w-b"><span id="n-b">60 lb bags</span><span class="fig" id="o-b">82</span></p>
+      <p class="row" id="w-c"><span id="n-c">50 lb bags</span><span class="fig" id="o-c">98</span></p>
+      <p class="row" id="w-d"><span id="n-d">40 lb bags</span><span class="fig" id="o-d">123</span></p>
+      <p class="row" id="w-rm"><span id="n-rm">Ready-mix</span><span class="fig" id="o-rm">1.5 yd</span></p>
+      <p class="row" id="w-tr"><span id="n-tr">Truckloads of 10 yd</span><span class="fig" id="o-tr">1</span></p>
+    </div>
+    <noscript><p class="foot">The live figures need JavaScript. The figures shown are for the example slab, and the formula below works on paper.</p></noscript>
+  </section>
+  <section>
+    <h2>How it is worked out</h2>
+    <div class="card"><ul><li>Volume = length × width × thickness ÷ 12, in cubic feet.</li><li>Add the waste allowance: × (1 + waste ÷ 100).</li><li>Bags = volume ÷ what one bag makes, rounded up to a whole bag: 0.60 cu ft for 80 lb, 0.45 for 60 lb, 0.375 for 50 lb, 0.30 for 40 lb.</li><li>Ready-mix = volume ÷ 27, rounded up to the quarter yard. A truck holds 10 yards.</li></ul><p>In metric the volume is in cubic metres, a 25 kg bag makes about 11.8 litres and a 20 kg bag about 9.4, ready-mix rounds up to the quarter cubic metre, and a truck holds 8 m³.</p><p>The example is 10 × 10 × 4 ÷ 12 = 33.33 cubic feet, 36.67 with 10% waste, which is 1.36 cubic yards: 62 bags of 80 lb, or 1.5 yards of ready-mix.</p></div>
+  </section>
+  <section>
+    <h2>More than a rectangle</h2>
+    <div class="card"><p>For an L shape or a round end, add the areas first: <a href="odd-shaped-slab.html">working out an odd shape</a>. For footings, posts and steps, see <a href="concrete-for-footings-and-post-holes.html">footings and post holes</a> and <a href="concrete-for-steps.html">concrete for steps</a>.</p></div>
+  </section>
+  <section>
+    <h2>What this page does with your figures</h2>
+    <div class="card"><p>Nothing. They are worked out in your browser. The page sends nothing, stores nothing, sets no cookies and needs no account.</p></div>
+  </section>
+  <section>
+    <h2>Where Screed fits</h2>
+    <div class="card fits">
+      <p>Screed is this calculator and twelve more on an iPhone or iPad, offline: footings, columns, steps, curbs and walls, gravel, stone, sand, mulch and topsoil, pavers with their base, and a rebar grid. Odd shapes are built from sections, and the last 10 results wait under Recent. All free, with no limit, no account and no ads.</p>
+      <p>Screed Pro turns the numbers into a job: saved pours and materials, your supplier's prices, and a quote PDF with your logo.</p>
+      <p><a class="store" href="https://apps.apple.com/app/apple-store/id6840224205?pt=128607626&amp;ct=site-concrete-calculator&amp;mt=8">Get Screed on the App Store</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Estimates, with the waste allowance shown. Check measurements before you order.</p>
+  <p><a href="./">Screed</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  <p>Apple, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</footer>
+</div>
+<script>
+(function () {
+  "use strict";
+  // Screed's rounding (ScreedCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
+  // at nine places so a figure that is whole by hand (27 / 0.60 = 45) is not pushed to the next step.
+  function up(value, step) {
+    if (!(value > 0)) { return 0; }
+    var steps = Math.round(value / step * 1e9) / 1e9;
+    return Math.ceil(steps) * step;
+  }
+  function num(text) {
+    var clean = String(text).replace(/[,\s]/g, "");
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(clean)) { return null; }
+    return parseFloat(clean);
+  }
+  function fmt(value, places) {
+    return value.toLocaleString("en-US", { maximumFractionDigits: places, minimumFractionDigits: 0 });
+  }
+  function show(id, text) { document.getElementById(id).textContent = text; }
+
+  var form = document.getElementById("calc");
+  var ids = ["length", "width", "thickness", "waste"];
+  var hints = {};
+  ids.forEach(function (id) { hints[id] = document.getElementById("h-" + id).textContent; });
+  var units = "imperial";
+  var labels = {
+    imperial: { length: "Length, ft", width: "Width, ft", thickness: "Thickness, in" },
+    metric: { length: "Length, m", width: "Width, m", thickness: "Thickness, cm" }
+  };
+  var bags = {
+    imperial: [["80 lb bags", 0.60, 80, "lb"], ["60 lb bags", 0.45, 60, "lb"], ["50 lb bags", 0.375, 50, "lb"], ["40 lb bags", 0.30, 40, "lb"]],
+    metric: [["25 kg bags", 0.0118, 25, "kg"], ["20 kg bags", 0.0094, 20, "kg"]]
+  };
+  function update() {
+    var v = {}, bad = false;
+    ids.forEach(function (id) {
+      var n = num(document.getElementById(id).value);
+      var ok = n !== null && (id === "waste" || n > 0);
+      document.getElementById("h-" + id).textContent = ok ? hints[id] : "Type a number, such as " + (id === "waste" ? "10" : "4") + ".";
+      document.getElementById("h-" + id).className = ok ? "hint" : "hint wrong";
+      bad = bad || !ok;
+      v[id] = n;
+    });
+    var imperial = units === "imperial";
+    var list = bags[units];
+    var keys = ["a", "b", "c", "d"];
+    keys.forEach(function (k, i) {
+      document.getElementById("w-" + k).hidden = i >= list.length;
+      if (i < list.length) { show("n-" + k, list[i][0]); }
+    });
+    show("n-tr", imperial ? "Truckloads of 10 yd" : "Truckloads of 8 m³");
+    if (bad) {
+      show("big", "–"); show("big-unit", "Enter the sizes");
+      show("volume", " ");
+      keys.concat(["rm", "tr"]).forEach(function (k) { show("o-" + k, "–"); });
+      return;
+    }
+    var solid = imperial ? v.length * v.width * v.thickness / 12 : v.length * v.width * v.thickness / 100;
+    var withWaste = solid * (100 + v.waste) / 100;
+    var volume = imperial ? withWaste / 27 : withWaste;
+    var readyMix = up(volume, 0.25);
+    var trucks = up(readyMix / (imperial ? 10 : 8), 1);
+    list.forEach(function (bag, i) { show("o-" + keys[i], fmt(up(withWaste / bag[1], 1), 0)); });
+    show("o-rm", fmt(readyMix, 2) + (imperial ? " yd" : " m³"));
+    show("o-tr", fmt(trucks, 0));
+    show("big", fmt(up(withWaste / list[0][1], 1), 0));
+    show("big-unit", imperial ? "bags of 80 lb" : "bags of 25 kg");
+    show("volume", fmt(volume, 2) + (imperial ? " cubic yard" : " cubic metre") + (fmt(volume, 2) === "1" ? "" : "s") + ", " + fmt(v.waste, 1) + "% waste included");
+  }
+  form.addEventListener("input", update);
+  form.addEventListener("change", function (event) {
+    if (event.target.name !== "units" || event.target.value === units) { return; }
+    var toMetric = event.target.value === "metric";
+    ["length", "width", "thickness"].forEach(function (id) {
+      var input = document.getElementById(id), n = num(input.value);
+      var factor = id === "thickness" ? 2.54 : 0.3048;
+      if (n !== null) { input.value = fmt(toMetric ? n * factor : n / factor, 2).replace(/,/g, ""); }
+      document.getElementById("l-" + id).textContent = labels[event.target.value][id];
+    });
+    units = event.target.value;
+    update();
+  });
+  update();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* Screed's public pages. Colours are design/design-tokens.json's; type is the system font, so the pages call no other host. */
+:root {
+  --vest: #D8F01A;
+  --tape: #BCC4C6;
+  --ink: #121410;
+  --canvas: #F2F2F7;
+  --cell: #FFFFFF;
+  --label: #000000;
+  --label-2: #6C6C70;
+  --separator: #C6C6C8;
+  --tint: #121410;
+  --sys: system-ui, -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --edge: 16px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #000000;
+    --cell: #1C1C1E;
+    --label: #FFFFFF;
+    --label-2: #AEAEB2;
+    --separator: #38383A;
+    --tint: #D8F01A;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--label);
+  font: 400 17px/1.45 var(--sys);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+.page { max-width: 680px; margin: 0 auto; padding: 12px 0 48px; }
+nav { display: flex; gap: 20px; align-items: baseline; padding: 8px calc(var(--edge) + 4px) 4px; font-size: 17px; }
+nav a { color: var(--tint); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .name { font-weight: 700; margin-right: auto; color: var(--label); }
+nav a[aria-current="page"] { font-weight: 600; }
+a { color: var(--tint); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--tint); outline-offset: 2px; border-radius: 4px; }
+
+/* The band: one patch of vest with its tape hem, holding the one thing the page is for. */
+.band {
+  position: relative;
+  overflow: hidden;
+  margin: 12px var(--edge) 0;
+  padding: 16px 20px 38px;
+  border-radius: 26px;
+  background: var(--vest);
+  color: var(--ink);
+}
+.band::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 20px; background: var(--tape); }
+.band h1 {
+  margin: 0;
+  font: 700 56px/.95 var(--sys);
+  font-stretch: condensed;
+  letter-spacing: -1px;
+}
+.band p { margin: 8px 0 0; font: 400 15px/1.35 var(--sys); }
+.band .lab { font-weight: 600; font-size: 17px; }
+
+/* Inset grouped sections, as iOS draws them. */
+section { margin: 28px var(--edge) 0; }
+h2 {
+  margin: 0 0 6px;
+  padding: 0 20px;
+  font: 600 13px/1.3 var(--sys);
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  color: var(--label-2);
+}
+.card { background: var(--cell); border-radius: 26px; padding: 14px 20px; }
+.card p, .card ul { margin: 0 0 10px; }
+.card > :last-child { margin-bottom: 0; }
+.card ul { padding-left: 20px; }
+.card li { margin-bottom: 4px; }
+.card + .card { margin-top: 10px; }
+.card h3 { margin: 0 0 4px; font: 600 17px/1.35 var(--sys); }
+.foot { margin: 6px 0 0; padding: 0 20px; font-size: 13px; color: var(--label-2); }
+.dated { margin: 28px calc(var(--edge) + 20px) 0; font-size: 13px; color: var(--label-2); }
+@media (max-width: 380px) {
+  nav { gap: 14px; font-size: 15px; }
+  .band h1 { font-size: 48px; }
+}
+.band a { color: var(--ink); }
+
+/* Guides (AB#3184): figure rows, the calculators' fields, the store link and the footer. */
+.band h1.title { font-size: 44px; line-height: 1; }
+.band .figure { margin: 0; font: 700 80px/.95 var(--sys); font-stretch: condensed; font-variant-numeric: tabular-nums; letter-spacing: -1px; }
+.pagetitle { margin: 4px calc(var(--edge) + 4px) 0; font: 700 34px/1.15 var(--sys); }
+.rows { padding-top: 4px; padding-bottom: 4px; }
+.rows .row { display: flex; align-items: baseline; gap: 12px; margin: 0; padding: 10px 0; border-bottom: .5px solid var(--separator); }
+.rows .row:last-child { border-bottom: 0; }
+.rows .row > :first-child { flex: 1; }
+.rows .row.head { font-size: 13px; color: var(--label-2); text-transform: uppercase; letter-spacing: .02em; }
+.rows .row.head .fig { font: 600 13px/1.3 var(--sys); }
+.fig { font-weight: 700; font-stretch: condensed; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.rows .row .fig + .fig { min-width: 64px; }
+.note { display: block; font-size: 13px; color: var(--label-2); }
+.card .guides { list-style: none; padding: 0; }
+.card .guides li { margin-bottom: 10px; }
+.store { font-weight: 600; }
+.calc .field { display: flex; align-items: center; gap: 12px; margin: 0; padding: 8px 0 2px; }
+.calc label { flex: 1; }
+.calc input[type="text"], .calc select {
+  width: 9em; padding: 8px 12px; border: 0; border-radius: 10px;
+  background: var(--canvas); color: var(--label);
+  font: 700 19px/1.2 var(--sys); font-stretch: condensed; font-variant-numeric: tabular-nums; text-align: right;
+}
+.calc select { font: 400 17px/1.2 var(--sys); text-align: left; }
+.calc input[type="text"]:focus { outline: 0; background: var(--ink); color: var(--vest); }
+@media (prefers-color-scheme: dark) { .calc input[type="text"]:focus { background: var(--cell); color: var(--vest); outline: 2px solid var(--vest); } }
+.calc .hint { margin: 0 0 8px; font-size: 13px; color: var(--label-2); border-bottom: .5px solid var(--separator); padding-bottom: 8px; }
+.calc .hint:last-child { border-bottom: 0; }
+.calc .hint.wrong { color: var(--label); font-weight: 600; }
+.units { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 4px; padding: 0 0 10px; border: 0; border-bottom: .5px solid var(--separator); }
+.units legend { padding: 0 0 6px; font-size: 13px; color: var(--label-2); }
+.units label { flex: none; }
+footer { margin: 32px calc(var(--edge) + 20px) 0; font-size: 13px; color: var(--label-2); }
+footer p { margin: 0 0 6px; }

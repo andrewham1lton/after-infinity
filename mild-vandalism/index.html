@@ -61,6 +61,10 @@
   .reel img { flex: none; display: block; width: var(--shot); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); scroll-snap-align: start; }
   .reel img:nth-child(even) { margin-top: clamp(20px, 3vw, 40px); }
 
+  .about { margin: clamp(56px, 8vw, 112px) 0 0; }
+  .about p { margin: 1.1em 0 0; max-width: 36em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); line-height: 1.6; color: var(--mute); text-wrap: pretty; }
+  .about .lead { margin: 0; max-width: 23em; font-size: clamp(1.45rem, 2.7vw, 2.15rem); line-height: 1.22; letter-spacing: -0.012em; color: var(--ink); text-wrap: balance; }
+
   .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3.4vw, 44px) clamp(24px, 4vw, 64px); margin: clamp(56px, 8vw, 112px) 0 0; max-width: 980px; }
   .facts div { min-width: 0; }
   .facts dt { font-size: 1rem; color: var(--mute); }
@@ -109,6 +113,12 @@
   </section>
 
   <div class="reel" tabindex="0" role="group" aria-label="Mild Vandalism screenshots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/e1/d6/d6e1d632-eef1-0862-1e5d-bc03742850d6/01-worlds.png/600x1300bb.jpg" alt="Mild Vandalism: screen 1" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/86/98/52869856-c2d3-f761-90fc-6dc612e7bfa6/02-color.png/600x1300bb.jpg" alt="Mild Vandalism: screen 2" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/9a/a8/7d9aa859-c7a6-1608-5d91-7e9365f2d562/03-gallery.png/600x1300bb.jpg" alt="Mild Vandalism: screen 3" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/02/af/d002afcf-8602-ada5-2daa-1c9972886972/04-offline.png/600x1300bb.jpg" alt="Mild Vandalism: screen 4" width="300" height="652" loading="eager"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/b1/b1/16b1b188-9d33-f604-be02-6af52599df7f/05-find.png/600x1300bb.jpg" alt="Mild Vandalism: screen 5" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/b1/e8/70b1e8f5-7665-b60d-d58a-d555360a053f/06-replay.png/600x1300bb.jpg" alt="Mild Vandalism: screen 6" width="300" height="652" loading="lazy"></div>
+
+  <section class="about" aria-label="About Mild Vandalism">
+
+    <p class="lead">A teapot with a dragon problem. A tiny world worth a closer look. A cat with absolutely no regrets.</p>
+    <p>Mild Vandalism is color by number for people who like their quiet time with a little character. Explore 160 illustrations across eight included collections: cozy scenes, curious creatures, flowers, patterns, feline mischief, quiet trips into space and little winter worlds.</p>
+  </section>
 
   <dl class="facts">
     <div><dt>Price</dt><dd>Free to download</dd></div>

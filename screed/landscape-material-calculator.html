@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Free gravel, mulch and topsoil calculator: tons, yards and bags</title>
+<meta name="description" content="Work out gravel, crushed stone, sand, mulch or topsoil for an area as you type: tons, cubic yards, bags and truckloads, with the waste allowance. Metric too. Free, in your browser.">
+<link rel="canonical" href="https://afterinfinityapps.com/screed/landscape-material-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6840224205">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screed">
+<meta property="og:title" content="Free gravel, mulch and topsoil calculator: tons, yards and bags">
+<meta property="og:description" content="Work out gravel, crushed stone, sand, mulch or topsoil for an area as you type: tons, cubic yards, bags and truckloads, with the waste allowance. Metric too. Free, in your browser.">
+<meta property="og:url" content="https://afterinfinityapps.com/screed/landscape-material-calculator.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<nav><a class="name" href="./">Screed</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<main>
+  <h1 class="pagetitle">Gravel, mulch and topsoil calculator</h1>
+  <div class="band" aria-live="polite" aria-atomic="true">
+    <p class="figure"><span id="big">3</span></p>
+    <p class="lab"><span id="big-unit">tons of gravel</span></p>
+    <p><span id="volume">2.04 cubic yards, 10% waste included</span></p>
+  </div>
+  <section>
+    <h2>The area</h2>
+    <form class="card calc" id="calc" novalidate>
+      <fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="imperial" checked> Feet and inches</label><label><input type="radio" name="units" value="metric"> Metric</label></fieldset>
+      <p class="field"><label for="material">Material</label><select id="material"><option value="gravel" selected>Gravel</option><option value="stone">Crushed stone</option><option value="sand">Sand</option><option value="mulch">Mulch</option><option value="topsoil">Topsoil</option></select></p>
+      <p class="hint" id="h-material">Typical weights: gravel 1.42 tons a cubic yard, crushed stone and sand 1.35, topsoil 1.1. Mulch is sold by volume.</p>
+      <p class="field"><label for="length" id="l-length">Length, ft</label><input id="length" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="20" aria-describedby="h-length"></p>
+      <p class="hint" id="h-length">Along the longest side.</p>
+      <p class="field"><label for="width" id="l-width">Width, ft</label><input id="width" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-width"></p>
+      <p class="hint" id="h-width">Across it.</p>
+      <p class="field"><label for="depth" id="l-depth">Depth, in</label><input id="depth" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="3" aria-describedby="h-depth"></p>
+      <p class="hint" id="h-depth">How deep it is spread.</p>
+      <p class="field"><label for="waste" id="l-waste">Waste allowance, %</label><input id="waste" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-waste"></p>
+      <p class="hint" id="h-waste">For settling and uneven ground.</p>
+    </form>
+  </section>
+  <section>
+    <h2>Every way to buy it</h2>
+    <div class="card rows">
+      <p class="row" id="w-t"><span id="n-t">Tons</span><span class="fig" id="o-t">3</span></p>
+      <p class="row" id="w-v"><span id="n-v">Cubic yards</span><span class="fig" id="o-v">2.5</span></p>
+      <p class="row" id="w-b"><span id="n-b">Bags of 0.5 cu ft</span><span class="fig" id="o-b">110</span></p>
+      <p class="row" id="w-tr"><span id="n-tr">Truckloads of 10 yd</span><span class="fig" id="o-tr">1</span></p>
+    </div>
+    <noscript><p class="foot">The live figures need JavaScript. The figures shown are for the example path, and the formula below works on paper.</p></noscript>
+  </section>
+  <section>
+    <h2>How it is worked out</h2>
+    <div class="card"><ul><li>Volume = length × width × depth ÷ 12, in cubic feet, plus the waste allowance.</li><li>Cubic yards = volume ÷ 27, rounded up to the half yard.</li><li>Tons = cubic yards × the material's weight a yard, rounded up to the half ton.</li><li>Bags = volume ÷ the bag's size, rounded up: 0.5 cu ft for gravel, stone and sand, 2 cu ft for mulch, 0.75 cu ft for topsoil.</li><li>Truckloads hold 10 cubic yards.</li></ul><p>In metric the volume is in cubic metres and rounds up to the half, tonnes round up to the half, bags are 25 kg of gravel, stone or sand or 50 litres of mulch or topsoil, and a truck holds 8 m³.</p><p>The example is 20 × 10 × 3 ÷ 12 = 50 cubic feet, 55 with 10% waste, which is 2.04 cubic yards: 2.5 yards, or 3 tons of gravel, or 110 half cubic foot bags.</p></div>
+  </section>
+  <section>
+    <h2>The guides</h2>
+    <div class="card"><p><a href="how-much-gravel-do-i-need.html">How much gravel you need</a>, <a href="how-much-mulch-do-i-need.html">how much mulch</a>, <a href="how-much-topsoil-do-i-need.html">how much topsoil</a>, and <a href="paver-base-and-sand.html">the base and sand under pavers</a>.</p></div>
+  </section>
+  <section>
+    <h2>What this page does with your figures</h2>
+    <div class="card"><p>Nothing. They are worked out in your browser. The page sends nothing, stores nothing, sets no cookies and needs no account.</p></div>
+  </section>
+  <section>
+    <h2>Where Screed fits</h2>
+    <div class="card fits">
+      <p>Screed has this calculator for each material on an iPhone or iPad, offline, with odd shapes built from rectangles, circles and triangles, pavers with their base and sand, and every concrete calculator. All free, with no limit, no account and no ads.</p>
+      <p>Screed Pro turns the numbers into a job: saved materials, your supplier's prices by the ton, yard or bag, and a quote PDF with your logo.</p>
+      <p><a class="store" href="https://apps.apple.com/app/apple-store/id6840224205?pt=128607626&amp;ct=site-landscape-calculator&amp;mt=8">Get Screed on the App Store</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Estimates, with the waste allowance shown. Check measurements before you order.</p>
+  <p><a href="./">Screed</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  <p>Apple, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</footer>
+</div>
+<script>
+(function () {
+  "use strict";
+  // Screed's rounding (ScreedCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
+  // at nine places so a figure that is whole by hand (27 / 0.60 = 45) is not pushed to the next step.
+  function up(value, step) {
+    if (!(value > 0)) { return 0; }
+    var steps = Math.round(value / step * 1e9) / 1e9;
+    return Math.ceil(steps) * step;
+  }
+  function num(text) {
+    var clean = String(text).replace(/[,\s]/g, "");
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(clean)) { return null; }
+    return parseFloat(clean);
+  }
+  function fmt(value, places) {
+    return value.toLocaleString("en-US", { maximumFractionDigits: places, minimumFractionDigits: 0 });
+  }
+  function show(id, text) { document.getElementById(id).textContent = text; }
+
+  var MATERIALS = {gravel: { name: "Gravel", tons: 1.42, bagFt: 0.5, metric: "kg" }, stone: { name: "Crushed stone", tons: 1.35, bagFt: 0.5, metric: "kg" }, sand: { name: "Sand", tons: 1.35, bagFt: 0.5, metric: "kg" }, mulch: { name: "Mulch", tons: null, bagFt: 2, metric: "l" }, topsoil: { name: "Topsoil", tons: 1.1, bagFt: 0.75, metric: "l" }};
+  // ScreedCore Units.swift: t/m³ = tons/yd³ × 0.90718474 ÷ 0.764554857984.
+  var TONNES_PER_TON = 0.90718474, M3_PER_YD3 = 0.764554857984;
+  var form = document.getElementById("calc");
+  var ids = ["length", "width", "depth", "waste"];
+  var hints = {};
+  ids.forEach(function (id) { hints[id] = document.getElementById("h-" + id).textContent; });
+  var units = "imperial";
+  var labels = {
+    imperial: { length: "Length, ft", width: "Width, ft", depth: "Depth, in" },
+    metric: { length: "Length, m", width: "Width, m", depth: "Depth, cm" }
+  };
+  function update() {
+    var v = {}, bad = false;
+    ids.forEach(function (id) {
+      var n = num(document.getElementById(id).value);
+      var ok = n !== null && (id === "waste" || n > 0);
+      document.getElementById("h-" + id).textContent = ok ? hints[id] : "Type a number, such as " + (id === "waste" ? "10" : "3") + ".";
+      document.getElementById("h-" + id).className = ok ? "hint" : "hint wrong";
+      bad = bad || !ok;
+      v[id] = n;
+    });
+    var m = MATERIALS[document.getElementById("material").value];
+    var imperial = units === "imperial";
+    document.getElementById("w-t").hidden = m.tons === null;
+    show("n-t", imperial ? "Tons" : "Tonnes");
+    show("n-v", imperial ? "Cubic yards" : "Cubic metres");
+    show("n-b", imperial ? "Bags of " + fmt(m.bagFt, 2) + " cu ft" : (m.metric === "kg" ? "Bags of 25 kg" : "Bags of 50 litres"));
+    show("n-tr", imperial ? "Truckloads of 10 yd" : "Truckloads of 8 m³");
+    if (bad) {
+      show("big", "–"); show("big-unit", "Enter the sizes"); show("volume", " ");
+      ["t", "v", "b", "tr"].forEach(function (k) { show("o-" + k, "–"); });
+      return;
+    }
+    var withWaste = (imperial ? v.length * v.width * v.depth / 12 : v.length * v.width * v.depth / 100) * (100 + v.waste) / 100;
+    var volume = imperial ? withWaste / 27 : withWaste;
+    var weight = m.tons === null ? 0 : (imperial ? volume * m.tons : volume * m.tons * TONNES_PER_TON / M3_PER_YD3);
+    var tons = up(weight, 0.5), yards = up(volume, 0.5);
+    var bagCount = imperial ? up(withWaste / m.bagFt, 1) : (m.metric === "kg" ? up(weight * 1000 / 25, 1) : up(volume * 1000 / 50, 1));
+    show("o-t", fmt(tons, 1));
+    show("o-v", fmt(yards, 1));
+    show("o-b", fmt(bagCount, 0));
+    show("o-tr", fmt(up(yards / (imperial ? 10 : 8), 1), 0));
+    if (m.tons === null) {
+      show("big", fmt(yards, 1)); show("big-unit", (imperial ? "cubic yard" : "cubic metre") + (fmt(yards, 1) === "1" ? " of " : "s of ") + m.name.toLowerCase());
+    } else {
+      show("big", fmt(tons, 1)); show("big-unit", (imperial ? "ton" : "tonne") + (fmt(tons, 1) === "1" ? " of " : "s of ") + m.name.toLowerCase());
+    }
+    show("volume", fmt(volume, 2) + (imperial ? " cubic yard" : " cubic metre") + (fmt(volume, 2) === "1" ? "" : "s") + ", " + fmt(v.waste, 1) + "% waste included");
+  }
+  form.addEventListener("input", update);
+  form.addEventListener("change", function (event) {
+    if (event.target.name === "units" && event.target.value !== units) {
+      var toMetric = event.target.value === "metric";
+      ["length", "width", "depth"].forEach(function (id) {
+        var input = document.getElementById(id), n = num(input.value);
+        var factor = id === "depth" ? 2.54 : 0.3048;
+        if (n !== null) { input.value = fmt(toMetric ? n * factor : n / factor, 2).replace(/,/g, ""); }
+        document.getElementById("l-" + id).textContent = labels[event.target.value][id];
+      });
+      units = event.target.value;
+    }
+    update();
+  });
+  update();
+})();
+</script>
+</body>
+</html>
