@@ -39,15 +39,11 @@
   a { color: inherit; }
   a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 
-  .lockup { position: relative; }
-  .mark { display: block; width: var(--mark-w); height: var(--mark-h); background: var(--ink); -webkit-mask: url(../mark.png) left center / auto 100% no-repeat; mask: url(../mark.png) left center / auto 100% no-repeat; animation: reveal 0.6s cubic-bezier(0.7, 0, 0.2, 1) backwards; }
+  .lockup { position: relative; height: var(--mark-h); }
+  .lockup::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 100vw; background: var(--ink); -webkit-mask: url(../mark-line.png) left center / auto 100% no-repeat; mask: url(../mark-line.png) left center / auto 100% no-repeat; animation: reveal 1.25s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+  .mark { position: relative; display: block; width: var(--mark-w); height: var(--mark-h); }
   .mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .run { position: absolute; top: 0; left: calc(var(--mark-w) - 2px); width: 100vw; height: var(--mark-h); pointer-events: none; }
-  .run i { position: absolute; left: 0; right: 0; background: var(--ink); transform-origin: left center; animation: run 0.9s cubic-bezier(0.2, 0.7, 0.1, 1) 0.45s both; }
-  .run i:first-child { top: 32.96%; height: 15.04%; }
-  .run i:last-child { top: 56.32%; height: 14.88%; }
   @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-  @keyframes run { from { transform: scaleX(0); } }
 
   .app { position: relative; display: grid; grid-template-columns: var(--loop) minmax(0, 1fr); align-items: center; column-gap: clamp(24px, 4.4vw, 64px); padding: clamp(56px, 9vw, 128px) 0 clamp(48px, 7vw, 96px); }
   .lasso { position: absolute; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); overflow: visible; pointer-events: none; }
@@ -86,7 +82,7 @@
     .reel { margin-right: calc(var(--gutter) * -1); }
   }
   @media (prefers-reduced-motion: reduce) {
-    .mark, .run i { animation: none; }
+    .lockup::before { animation: none; }
     .js .line, .js .held img, .get svg { transition: none; }
   }
 </style>
@@ -95,7 +91,6 @@
 <main>
   <header class="lockup">
     <a class="mark" href="../"><span>After Infinity, all apps</span></a>
-    <div class="run" aria-hidden="true"><i></i><i></i></div>
   </header>
 
   <section class="app">
