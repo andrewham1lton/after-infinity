@@ -1,0 +1,71 @@
+/* Mild Vandalism's guides, in the tokens of DESIGN.md: the wall, the shelf, chalk, dust, the tag and paper. */
+:root {
+  --wall: #282329;
+  --shelf: #382F37;
+  --chalk: #EADFCF;
+  --dust: #D2C3C4;
+  --tag: #FF8FA8;
+  --paper: #FFFBF5;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--wall);
+  color: var(--chalk);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 24px 20px 64px; }
+header a {
+  font-family: "Shantell Sans", -apple-system, sans-serif;
+  font-weight: 500;
+  font-size: 1.25rem;
+  color: var(--tag);
+  text-decoration: none;
+}
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 8px 0 24px; }
+nav a { display: inline-block; padding: 12px 0; color: var(--dust); text-decoration: none; }
+nav a:hover { color: var(--chalk); }
+h1, h2 { font-family: "Shantell Sans", -apple-system, sans-serif; font-weight: 500; line-height: 1.2; }
+h1 { font-size: 2.125rem; margin: 0 0 16px; }
+h2 { font-size: 1.375rem; margin: 40px 0 8px; }
+p, li { margin: 0 0 12px; }
+ul, ol { padding-left: 24px; margin: 0 0 16px; }
+strong { font-weight: 600; }
+a { color: var(--tag); text-underline-offset: 3px; }
+
+.sheet { margin: 16px 0 24px; }
+.sheet img { display: block; width: 100%; height: auto; background: var(--paper); border-radius: 14px; }
+.sheet figcaption { margin-top: 8px; }
+.sheet figcaption a { display: inline-block; padding: 12px 0; }
+
+.compare { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 1rem; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: 12px 8px 12px 0; }
+.compare thead th { color: var(--dust); font-weight: 600; }
+.compare tbody th { color: var(--dust); font-weight: 400; width: 30%; }
+
+.app { margin-top: 40px; padding: 20px; background: var(--shelf); border-radius: 14px; }
+.store { margin: 16px 0 0; }
+.store a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 12px 20px;
+  background: var(--tag);
+  color: var(--wall);
+  border-radius: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.guides { padding-left: 0; list-style: none; }
+.guides li { padding: 4px 0; }
+
+@media print {
+  body { background: none; color: #000; }
+  main { max-width: none; padding: 0; }
+  header, nav, .noprint, .app, .store, .sheet figcaption { display: none; }
+  a { color: inherit; text-decoration: none; }
+  .printable h1, .printable h2, .printable p, .printable li { display: none; }
+  .sheet { margin: 0; break-before: page; break-inside: avoid; }
+  .sheet:first-of-type { break-before: auto; }
+  .sheet img { background: none; border-radius: 0; max-height: 100vh; width: auto; max-width: 100%; margin: 0 auto; }
+}
