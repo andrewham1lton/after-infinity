@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Online Tally Counter: Click to Count</title>
+<meta name="description" content="A free online tally counter. Click the big button or press the space bar to count up, take one off, or count by any amount. Nothing to install and nothing is sent anywhere.">
+<link rel="canonical" href="https://afterinfinityapps.com/bean-counter/online-tally-counter.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="./">Bean Counter</a></header>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <h1>A free online tally counter.</h1>
+  <p>Click the big button, or press the space bar, to add one. The count stays in this page only: nothing is saved or sent anywhere, so it starts again at zero when you reload.</p>
+  <div class="tool" role="group" aria-label="Tally counter">
+    <output id="count" aria-live="polite">0</output>
+    <div class="row">
+      <button class="big" id="up" type="button">+1</button>
+      <button id="down" type="button">&minus;1</button>
+      <button id="reset" type="button">Reset</button>
+      <label for="step">Count by <input id="step" type="number" min="1" step="1" value="1" inputmode="numeric"></label>
+    </div>
+  </div>
+
+  <h2>Keys</h2>
+  <p>Space or Enter adds, Backspace or the minus key takes off, and R resets after you confirm. Count by sets the amount for each click, so a box of 12 is one click.</p>
+
+  <h2>When a web counter is enough</h2>
+  <p>For a quick count at a desk, like votes in a meeting or cars past a window for ten minutes, a page like this does the job. It stops being enough when the count has to survive: a closed tab, a phone that locks, a battery that dies or a count that runs over several days.</p>
+
+  <h2>Counting more than one thing</h2>
+  <p>Each browser tab keeps its own count, so two tabs side by side can count two things, like cars and bikes. Write each total down before you close its tab.</p>
+
+  <h2>Counting it on your iPhone</h2>
+  <p>This page forgets your count when you close it. Bean Counter keeps it: every tap is saved the moment it happens, with its time, and a backup goes to the Files app every day. You can have as many counters as you like, put one on your Lock Screen with a working + button, and fix a count later in its history.</p>
+  <p class="store" data-ct="site-online-counter"><a class="get" href="https://apps.apple.com/app/apple-store/id6817199466?pt=128607626&amp;ct=site-online-counter&amp;mt=8">Download Bean Counter on the App Store</a></p>
+  <p class="muted">Free. No ads, no account, no subscription.</p>
+  <footer>For iPhone, iPad and Apple Watch, in 44 languages.</footer>
+</main>
+<script>
+(() => {
+  const out = document.getElementById("count"), step = document.getElementById("step");
+  let n = 0;
+  const by = () => Math.max(1, Math.floor(Number(step.value) || 1));
+  const show = () => { out.textContent = n.toLocaleString(); };
+  const add = (d) => { n += d; show(); };
+  document.getElementById("up").onclick = () => add(by());
+  document.getElementById("down").onclick = () => add(-by());
+  document.getElementById("reset").onclick = () => { if (confirm("Reset the count to 0?")) { n = 0; show(); } };
+  document.addEventListener("keydown", (e) => {
+    if (["INPUT", "SELECT", "A", "TEXTAREA"].includes(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === " " || e.key === "Enter") { if (e.target.tagName !== "BUTTON") { e.preventDefault(); add(by()); } }
+    else if (e.key === "Backspace" || e.key === "-") { e.preventDefault(); add(-by()); }
+    else if (e.key === "r" || e.key === "R") { if (confirm("Reset the count to 0?")) { n = 0; show(); } }
+  });
+})();
+</script>
+</body>
+</html>

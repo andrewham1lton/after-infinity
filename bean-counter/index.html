@@ -117,7 +117,6 @@
     .js .line, .js .held img, .get svg { transition: none; }
   }
 </style>
-<script src="/count.js" defer></script>
 </head>
 <body>
 <main>
@@ -159,6 +158,16 @@
     <ul>
       <li><a href="shiny-hunt-counter.html">Shiny hunt counter</a></li>
       <li><a href="row-counter.html">Row counter for knitting and crochet</a></li>
+      <li><a href="tasbih-counter.html">Digital tasbih for dhikr</a></li>
+      <li><a href="japa-mala-counter.html">Japa mala counter</a></li>
+      <li><a href="rosary-counter.html">Rosary counter</a></li>
+      <li><a href="rep-counter.html">Rep counter</a></li>
+      <li><a href="lap-counter.html">Lap counter</a></li>
+      <li><a href="people-counter.html">People counter</a></li>
+      <li><a href="online-tally-counter.html">Free online tally counter</a></li>
+      <li><a href="tally-marks.html">How to count with tally marks</a></li>
+      <li><a href="inventory-count.html">How to do an inventory count by hand</a></li>
+      <li><a href="clicker-vs-counter-app.html">Hand tally clicker or counter app</a></li>
     </ul>
   </section>
 
@@ -172,11 +181,12 @@
   <footer>© 2026 After Infinity LLC</footer>
 </main>
 <script>
+  const store = document.querySelector("a[data-store]");
   const source = new URLSearchParams(location.search).get("src");
   let from = "";
   try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
-  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
-  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,30}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
+  store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
 
   const app = document.querySelector(".app");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;

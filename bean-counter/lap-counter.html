@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lap Counter: How Many Pool Lengths or Track Laps in a Mile</title>
+<meta name="description" content="How many lengths of a 25-yard, 25-meter or 50-meter pool make a mile, and how many laps of a 400-meter track. A free calculator, plus tips for counting laps in the pool.">
+<link rel="canonical" href="https://afterinfinityapps.com/bean-counter/lap-counter.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="./">Bean Counter</a></header>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <h1>How many laps make a mile?</h1>
+  <p>Swimmers count lengths: one end of the pool to the other. Some people call a length a lap; others mean there and back. The tables here use lengths for pools and full circuits for tracks.</p>
+  <h2>Pool lengths</h2>
+  <table>
+    <tr><th scope="col">Pool</th><th scope="col">Lengths in a mile (1,609 m)</th><th scope="col">Swimmer's mile</th></tr>
+    <tr><td>25 yards</td><td>70.4</td><td>66 lengths (1,650 yards)</td></tr>
+    <tr><td>25 meters</td><td>64.4</td><td>60 lengths (1,500 m)</td></tr>
+    <tr><td>50 meters</td><td>32.2</td><td>30 lengths (1,500 m)</td></tr>
+  </table>
+  <p>Pool swimmers often call 1,650 yards or 1,500 meters a mile, since those are the distances raced in place of one.</p>
+
+  <h2>Track laps</h2>
+  <p>A standard outdoor track is 400 meters around the inside lane, so a mile is just over 4 laps (4.02). Four laps, 1,600 meters, is the metric stand-in. Outer lanes are longer.</p>
+
+  <div class="tool" role="group" aria-label="Laps calculator">
+    <label>Distance <input id="dist" type="number" min="0" step="any" value="1" inputmode="decimal">
+      <select id="unit" aria-label="Unit"><option value="1609.344">miles</option><option value="1000">kilometers</option><option value="0.9144">yards</option><option value="1">meters</option></select></label>
+    <label>Lap or length <select id="lap"><option value="22.86">25-yard pool</option><option value="25">25-meter pool</option><option value="50">50-meter pool</option><option value="400">400-meter track</option></select></label>
+    <output id="laps" aria-live="polite"></output>
+  </div>
+
+  <h2>Counting lengths in the water</h2>
+  <ul>
+    <li>Count at the same wall every time, on the push-off.</li>
+    <li>Swim sets of a known size, like 4 lengths, and count the sets instead.</li>
+    <li>Leave a counter in a dry spot at the end of the lane and tap it as you turn.</li>
+  </ul>
+
+  <h2>Counting it on your iPhone</h2>
+  <p>In Bean Counter, a free iPhone app, give each swim or run its own counter, tap once per length or lap, and every tap is saved with its time. A Goal counter set to 66 lengths buzzes when you reach it. With Bean Counter Pro, the Apple Watch app counts from your wrist.</p>
+  <p class="store" data-ct="site-laps"><a class="get" href="https://apps.apple.com/app/apple-store/id6817199466?pt=128607626&amp;ct=site-laps&amp;mt=8">Download Bean Counter on the App Store</a></p>
+  <p class="muted">Free. No ads, no account, no subscription.</p>
+  <footer>For iPhone, iPad and Apple Watch, in 44 languages.</footer>
+</main>
+<script>
+(() => {
+  const d = document.getElementById("dist"), u = document.getElementById("unit"), l = document.getElementById("lap"), out = document.getElementById("laps");
+  const calc = () => {
+    const meters = (Number(d.value) || 0) * Number(u.value), n = meters / Number(l.value);
+    const shown = n.toLocaleString(undefined, { maximumFractionDigits: 1 }), one = shown === "1";
+    out.textContent = shown + (l.value === "400" ? (one ? " lap" : " laps") : (one ? " length" : " lengths"));
+  };
+  for (const el of [d, u, l]) el.addEventListener("input", calc);
+  calc();
+})();
+</script>
+</body>
+</html>
