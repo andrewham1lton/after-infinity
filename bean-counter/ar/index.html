@@ -117,6 +117,7 @@
     .js .line, .js .held img, .get svg { transition: none; }
   }
 </style>
+<script src="/count.js" defer></script>
 </head>
 <body>
 <main>
@@ -162,12 +163,13 @@
   <footer>© 2026 After Infinity LLC</footer>
 </main>
 <script>
-  const store = document.querySelector("a[data-store]");
   const source = new URLSearchParams(location.search).get("src");
   let from = "";
   try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
-  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,30}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home-ar";
-  store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  let began = "";
+  try { began = sessionStorage.getItem("entry") || ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,20}-bio$/.test(began) ? began : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home-ar";
+  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
 
   const app = document.querySelector(".app");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
