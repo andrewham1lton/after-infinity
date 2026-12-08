@@ -1,27 +1,32 @@
 // Tells the studio's counter that a page was opened and when an App Store link is tapped,
 // with the source the visitor arrived from (a bio link's ?src=, else the referring site).
-// The source is remembered for this tab only, so a tap two pages in is still credited to
-// where the visit began. Nothing identifies the visitor. The other end is worker.mjs.
+// Nothing is stored on the visitor's device and nothing identifies them: a bio link's
+// source travels in the address instead, added here to every link that stays on the site,
+// so a tap two pages in is still credited to where the visit began. The other end is worker.mjs.
 (() => {
   const to = "https://count.afterinfinityapps.com/hit";
-  const word = /^[a-z0-9-]{2,26}$/;
-  let entry = null;
-  try { entry = sessionStorage.getItem("entry"); } catch {}
-  const first = !entry;
-  if (first) {
-    const asked = new URLSearchParams(location.search).get("src");
-    let from = "";
-    try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch {}
-    const host = from.split(".")[0];
-    entry = asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked + "-bio" : from && from !== location.hostname && word.test(host) ? "web-" + host : "direct";
-    try { sessionStorage.setItem("entry", entry); } catch {}
+  const asked = new URLSearchParams(location.search).get("src");
+  const bio = asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked : "";
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch {}
+  const inside = from === location.hostname, host = from.split(".")[0];
+  const source = bio ? bio + "-bio" : inside ? "site" : from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + host : "direct";
+  if (bio) {
+    for (const link of document.querySelectorAll("a[href]")) {
+      try {
+        const next = new URL(link.href);
+        if (next.hostname !== location.hostname || next.searchParams.has("src")) continue;
+        next.searchParams.set("src", bio);
+        link.href = next.href;
+      } catch {}
+    }
   }
   const send = (hit) => {
-    const body = JSON.stringify({ ...hit, s: entry, p: location.pathname });
+    const body = JSON.stringify({ ...hit, s: source, p: location.pathname });
     try { if (navigator.sendBeacon(to, body)) return; } catch {}
     try { fetch(to, { method: "POST", body, keepalive: true, mode: "no-cors" }); } catch {}
   };
-  send({ e: first ? "land" : "view" });
+  send({ e: inside ? "view" : "land" });
   document.addEventListener("click", (event) => {
     const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"]');
     if (!link) return;
