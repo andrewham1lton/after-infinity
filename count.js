@@ -1,4 +1,4 @@
-// Tells the studio's counter that a page was opened and when an App Store link is tapped,
+// Tells the studio's counter that a page was opened and when an App Store or Google Play link is tapped,
 // with the source the visitor arrived from (a bio link's ?src=, else the referring site).
 // Nothing is stored on the visitor's device and nothing identifies them: a bio link's
 // source travels in the address instead, added here to every link that stays on the site,
@@ -28,8 +28,10 @@
   };
   send({ e: inside ? "view" : "land" });
   document.addEventListener("click", (event) => {
-    const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"]');
+    const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[data-app]');
     if (!link) return;
+    // A Play tap goes in under the same app, with "play" for its campaign: the Worker needs no change.
+    if (link.dataset && link.dataset.app) return send({ e: "store", a: link.dataset.app, c: "play" });
     const app = /\/id(\d+)/.exec(link.href);
     if (!app) return;
     let campaign = "";
