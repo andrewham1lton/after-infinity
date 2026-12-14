@@ -21,8 +21,8 @@
       } catch {}
     }
   }
-  const send = (hit) => {
-    const body = JSON.stringify({ ...hit, s: source, p: location.pathname });
+  const send = (hit, path = location.pathname) => {
+    const body = JSON.stringify({ ...hit, s: source, p: path });
     try { if (navigator.sendBeacon(to, body)) return; } catch {}
     try { fetch(to, { method: "POST", body, keepalive: true, mode: "no-cors" }); } catch {}
   };
@@ -30,12 +30,15 @@
   document.addEventListener("click", (event) => {
     const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[data-app]');
     if (!link) return;
+    // This is the selected tile, not proof that the visitor watched that film.
+    const film = link.dataset?.film;
+    const placement = /^[a-z0-9-]{1,64}$/.test(film || "") ? "/films/" + film + "/" : location.pathname;
     // A Play tap goes in under the same app, with "play" for its campaign: the Worker needs no change.
-    if (link.dataset && link.dataset.app) return send({ e: "store", a: link.dataset.app, c: "play" });
+    if (link.dataset && link.dataset.app) return send({ e: "store", a: link.dataset.app, c: "play" }, placement);
     const app = /\/id(\d+)/.exec(link.href);
     if (!app) return;
     let campaign = "";
     try { campaign = new URL(link.href).searchParams.get("ct") || ""; } catch {}
-    send({ e: "store", a: app[1], c: /^[a-z0-9-]{1,30}$/.test(campaign) ? campaign : "" });
+    send({ e: "store", a: app[1], c: /^[a-z0-9-]{1,30}$/.test(campaign) ? campaign : "" }, placement);
   }, true);
 })();

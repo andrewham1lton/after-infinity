@@ -90,10 +90,33 @@
     .js .line, .js .held img, .get svg { transition: none; }
   }
 </style>
+<style>
+.social { --mark-h:54px; }
+.social main {padding-top:20px}
+.from-film {margin:28px auto 0; max-width:760px; border-bottom:1px solid var(--rule)}
+.feature {display:grid;grid-template-columns:minmax(90px,35%) 1fr;gap:clamp(16px,4vw,36px);align-items:center}
+.feature img,.posters img {display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:9px}
+.from-film img.fallback {object-fit:contain;background:var(--rule);padding:8%}
+.feature h2 {font-size:clamp(1.65rem,6.6vw,3.1rem);overflow-wrap:anywhere;line-height:1.07}
+.feature .detail {color:inherit;text-decoration:none}
+.feature .does,.feature .kind {font-size:clamp(1rem,3vw,1.25rem);margin:10px 0;line-height:1.33}
+.feature .get {font-size:1rem;min-height:44px;padding:10px 15px;margin:5px 6px 0 0}
+.feature .calc {display:block;color:var(--ink);margin-top:14px;font-size:1rem;text-underline-offset:4px}
+.choose {font-size:1.2rem;margin:28px 0 12px}
+.posters:not([hidden]) {display:flex;gap:12px;overflow-x:auto;padding:4px 3px 10px;scroll-snap-type:x proximity}
+.posters button {font:inherit;font-size:.9rem;flex:0 0 clamp(84px,23vw,120px);padding:0;border:none;color:var(--mute);background:none;cursor:pointer;text-align:left;scroll-snap-align:start}
+.posters img {aspect-ratio:3/4;margin-bottom:7px}
+.posters [aria-pressed=true] img {outline:2px solid var(--ember);outline-offset:2px}
+.posters [aria-pressed=true] {color:var(--ink)}
+.posters span {display:block;white-space:nowrap}
+.from-film a:focus-visible,.posters button:focus-visible {outline:2px solid var(--ink);outline-offset:1px}
+.browse {display:inline-block;padding:14px 0;color:var(--ink);text-decoration:none}
+.social .statement {scroll-margin-top:20px}
+</style>
 <script src="/count.js" defer></script>
 </head>
 <body>
-<main>
+<main data-cake-tool>
   <header class="lockup">
     <div class="mark" aria-hidden="true"></div>
     <h1><span>After Infinity</span></h1>
@@ -103,16 +126,16 @@
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
         <div class="row">
-          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/d5/5404d558-8cb0-05ce-2e8a-e9dda48c0fac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="eager"></span>
+          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/c0/2e/53c02e96-20ee-05d5-ee04-ae4d236b9418/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="eager"></span>
           <div class="title">
-            <h2><a class="page" href="bean-counter/">Bean Counter</a></h2>
-            <p class="kind">Tally Clicker</p>
+            <h2><a class="page" href="dough-math/">Dough Math</a></h2>
+            <p class="kind">Bakery Pricing</p>
           </div>
           <div class="about">
-            <p class="does">One big button for laps, rows or reps. It saves every tap.</p>
-            <a class="get" href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <p class="does">Enter what you paid for flour and butter, and see what each batch costs.</p>
+            <a class="get" href="https://apps.apple.com/us/app/dough-math-bakery-pricing/id6837884777" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/cb/b6/4ccbb61e-9829-ac84-39a2-6c1f68c288e4/1-home.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/3d/f6/8e3df618-17fd-564e-7b48-3877c4400ff6/2-cycles.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
+          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/92/8c/bd928ccf-c809-6fc4-b76f-5a59678db68f/1320x2868-01-recipe.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/27/88/73278888-dbe6-c291-bbc0-80877ce2671f/1320x2868-02-pantry.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -148,21 +171,6 @@
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
         <div class="row">
-          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/c0/2e/53c02e96-20ee-05d5-ee04-ae4d236b9418/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
-          <div class="title">
-            <h2><a class="page" href="dough-math/">Dough Math</a></h2>
-            <p class="kind">Bakery Pricing</p>
-          </div>
-          <div class="about">
-            <p class="does">Enter what you paid for flour and butter, and see what each batch costs.</p>
-            <a class="get" href="https://apps.apple.com/us/app/dough-math-bakery-pricing/id6837884777" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-          </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/92/8c/bd928ccf-c809-6fc4-b76f-5a59678db68f/1320x2868-01-recipe.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/27/88/73278888-dbe6-c291-bbc0-80877ce2671f/1320x2868-02-pantry.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
-        </div>
-      </li>
-      <li class="app">
-        <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <div class="row">
           <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/df/45/92df4575-79cc-2a48-a6ec-2c7022c6e534/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
             <h2><a class="page" href="simmer-down/">Simmer Down</a></h2>
@@ -173,6 +181,21 @@
             <a class="get" href="https://apps.apple.com/us/app/simmer-down-paced-breathing/id6835202432" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
           <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/53/e8/3153e80d-c312-e4fc-2d08-6ce684e46de4/1320x2868-01-session.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b5/b5/ecb5b502-cf1a-f55c-0706-bce6fc4f0e54/1320x2868-02-summary.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
+        </div>
+      </li>
+      <li class="app">
+        <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
+        <div class="row">
+          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/d5/5404d558-8cb0-05ce-2e8a-e9dda48c0fac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="lazy"></span>
+          <div class="title">
+            <h2><a class="page" href="bean-counter/">Bean Counter</a></h2>
+            <p class="kind">Tally Clicker</p>
+          </div>
+          <div class="about">
+            <p class="does">One big button for laps, rows or reps. It saves every tap.</p>
+            <a class="get" href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+          </div>
+          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/cb/b6/4ccbb61e-9829-ac84-39a2-6c1f68c288e4/1-home.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/3d/f6/8e3df618-17fd-564e-7b48-3877c4400ff6/2-cycles.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -267,5 +290,71 @@
     app.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse" && app.classList.contains("on")) sendSpark(app); });
   }
 </script>
+<script>;(function mount(items) {
+  if (!Array.isArray(items) || !items.length) return;
+  const here = document.querySelector(".statement");
+  const panel = document.createElement("section");
+  panel.className = "from-film";
+  panel.setAttribute("aria-label","Apps from our videos");
+  panel.innerHTML = '<div class="feature"></div><div class="choose">Find your video</div><div class="posters"></div><a class="browse" href="#catalog">All apps ↓</a>';
+  const hero = panel.querySelector(".feature"), strip = panel.querySelector(".posters");
+  const cards = [];
+  for (const {slug,app,frame} of items) {
+    const link = [...document.querySelectorAll("a.page")].find(a => a.pathname === "/"+app+"/");
+    if (!link) continue;
+    const row = link.closest(".row");
+    const title = link.textContent;
+    const img = document.createElement("img");
+    img.src = frame || row.querySelector(".held img").src;
+    img.alt = "";
+    if (!frame) img.className = "fallback";
+    const tab = document.createElement("button");
+    tab.type = "button";
+    tab.setAttribute("aria-label",title+" • "+slug.slice(app.length+1).replaceAll("-"," "));
+    tab.setAttribute("aria-pressed","false");
+    const caption = document.createElement("span");
+    caption.textContent = title;
+    tab.append(img,caption);
+    strip.append(tab);
+    const select = () => {
+      for (const other of strip.children) other.setAttribute("aria-pressed",String(tab===other));
+      const info = document.createElement("div");
+      const heading = document.createElement("h2");
+      const detail = link.cloneNode(true);
+      detail.className = "detail";
+      heading.append(detail);
+      info.append(heading);
+      const line = row.querySelector(".does") || row.querySelector(".kind");
+      if (line) info.append(line.cloneNode(true));
+      for (const a of row.querySelectorAll(".get")) {
+        const c = a.cloneNode(true);
+        c.dataset.film = slug;
+        c.textContent = c.hasAttribute("data-play") ? "Google Play ↗" : "App Store ↗";
+        c.setAttribute("aria-label",title+" on "+c.textContent.slice(0,-2));
+        info.append(c);
+      }
+      if (app === "dough-math" && document.querySelector("[data-cake-tool]")) {
+        const calc = document.createElement("a");
+        calc.href = "dough-math/cake-pricing-calculator.html"+"?src="+encodeURIComponent(new URLSearchParams(location.search).get("src"));
+        calc.textContent = "Free cake pricing calculator";
+        calc.className = "calc";
+        info.append(calc);
+      }
+      hero.replaceChildren(img.cloneNode(),info);
+    };
+    tab.addEventListener("click",select);
+    cards.push(select);
+  }
+  if (!cards.length) return;
+  cards[0]();
+  hero.setAttribute("aria-live","polite");
+  here.id = "catalog";
+  here.before(panel);
+  document.documentElement.classList.add("social");
+  if (cards.length===1) {
+    strip.hidden=true;
+    panel.querySelector(".choose").hidden=true;
+  }
+})(({"tiktok":[{"slug":"dough-math-butter-raise","app":"dough-math","frame":"films/dough-math-butter-raise.jpg"},{"slug":"bean-counter-lost-count","app":"bean-counter","frame":"films/bean-counter-lost-count.jpg"},{"slug":"simmer-down-before-send","app":"simmer-down","frame":"films/simmer-down-before-send.jpg"},{"slug":"lowlight-bright-screen","app":"lowlight","frame":"films/lowlight-bright-screen.jpg"},{"slug":"quiet-hours-questions","app":"quiet-hours","frame":"films/quiet-hours-questions.jpg"},{"slug":"dough-math-helper","app":"dough-math","frame":"films/dough-math-helper.jpg"}],"youtube":[{"slug":"dough-math-butter-raise","app":"dough-math","frame":"films/dough-math-butter-raise.jpg"},{"slug":"bean-counter-lost-count","app":"bean-counter","frame":"films/bean-counter-lost-count.jpg"},{"slug":"simmer-down-before-send","app":"simmer-down","frame":"films/simmer-down-before-send.jpg"},{"slug":"lowlight-bright-screen","app":"lowlight","frame":"films/lowlight-bright-screen.jpg"},{"slug":"quiet-hours-questions","app":"quiet-hours","frame":"films/quiet-hours-questions.jpg"},{"slug":"dough-math-helper","app":"dough-math","frame":"films/dough-math-helper.jpg"}],"instagram":[{"slug":"dough-math-butter-raise","app":"dough-math","frame":"films/dough-math-butter-raise.jpg"},{"slug":"bean-counter-lost-count","app":"bean-counter","frame":"films/bean-counter-lost-count.jpg"},{"slug":"simmer-down-before-send","app":"simmer-down","frame":"films/simmer-down-before-send.jpg"},{"slug":"lowlight-bright-screen","app":"lowlight","frame":"films/lowlight-bright-screen.jpg"},{"slug":"quiet-hours-questions","app":"quiet-hours","frame":"films/quiet-hours-questions.jpg"},{"slug":"dough-math-helper","app":"dough-math","frame":"films/dough-math-helper.jpg"}]})[new URLSearchParams(location.search).get("src")]);</script>
 </body>
 </html>
