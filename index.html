@@ -116,7 +116,7 @@
 <script src="/count.js" defer></script>
 </head>
 <body>
-<main data-cake-tool>
+<main>
   <header class="lockup">
     <div class="mark" aria-hidden="true"></div>
     <h1><span>After Infinity</span></h1>
@@ -310,7 +310,7 @@
     app.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse" && app.classList.contains("on")) sendSpark(app); });
   }
 </script>
-<script>;(function mount(items, destination) {
+<script>;(function mount(items, destination, calculators) {
   if (!Array.isArray(items) || !items.length) return;
   const here = document.querySelector(".statement");
   const panel = document.createElement("section");
@@ -354,10 +354,10 @@
         c.setAttribute("aria-label",title+" on "+c.textContent.slice(0,-2));
         info.append(c);
       }
-      if (app === "dough-math" && document.querySelector("[data-cake-tool]")) {
+      if (Object.hasOwn(calculators,app)) {
         const calc = document.createElement("a");
-        calc.href = "dough-math/cake-pricing-calculator.html"+"?src="+encodeURIComponent(new URLSearchParams(location.search).get("src"));
-        calc.textContent = "Free cake pricing calculator";
+        calc.href = calculators[app].path+"?src="+encodeURIComponent(new URLSearchParams(location.search).get("src"));
+        calc.textContent = calculators[app].label;
         calc.className = "calc";
         info.append(calc);
       }
@@ -382,6 +382,6 @@
   if (target.origin !== "https://apps.apple.com" || !target.pathname.endsWith("/id6817199466")) return href;
   target.searchParams.set("ppid","d45bfcf2-400b-4bfb-8cbd-369bef8ba746");
   return target.href;
-});</script>
+},{"dough-math":{"path":"dough-math/cake-pricing-calculator.html","label":"Free cake pricing calculator"},"screed":{"path":"screed/concrete-calculator.html","label":"Free concrete calculator"}});</script>
 </body>
 </html>
