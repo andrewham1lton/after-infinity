@@ -15,7 +15,7 @@
   <header><a href="./">LowLight</a></header>
   <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>Privacy policy</h1>
-  <p class="quiet">Last updated 10 December 2026</p>
+  <p class="quiet">Last updated 18 December 2026</p>
 
   <p class="short">LowLight keeps your diary on your device. Usage sharing is optional. There is no account, no ads, no tracking, and no third-party analytics or ad SDKs. LowLight is on iPhone, iPad and Android phones. If you allow it, a rough location goes to the weather provider: to Apple Weather on iPhone and iPad, and to MET Norway on Android.</p>
 
@@ -35,8 +35,10 @@
   <p>The air pressure widget, on iPhone and on Android, shows only the pressure, never your diary, because anyone holding your phone can see a widget. LowLight leaves that reading on your device for the widget to show.</p>
 
   <h2>Location and weather</h2>
-  <p>If you allow it, LowLight uses your approximate location to ask Apple Weather for the air pressure, humidity and temperature where you are. Only that approximate location goes to Apple, and it is sent without your name or anything from your diary. LowLight does not keep a history of where you have been. Each entry keeps the weather readings, not the place.</p>
-  <p>On Android, LowLight asks the Norwegian Meteorological Institute (MET Norway) for the air pressure, humidity and temperature where you are. If you allow it, only your approximate location, rounded to about a kilometre, goes to MET Norway, without your name or anything from your diary, and the request names the app, not you. Like any website, MET Norway's servers see your phone's internet address with the request. LowLight keeps the hourly pressure, humidity and temperature readings it receives on your phone, so it can show how pressure changed; it never keeps the location with them, and it keeps no history of where you have been. Weather data from MET Norway, under the Creative Commons Attribution 4.0 licence.</p>
+  <p>On iPhone and iPad, if you allow it, LowLight uses your approximate location to ask Apple Weather for the air pressure, humidity and temperature where you are. Only that approximate location goes to Apple, and it is sent without your name or anything from your diary. LowLight does not keep a history of where you have been. Each entry keeps the weather readings, not the place.</p>
+  <p>On Android, if you allow location access, LowLight asks the Norwegian Meteorological Institute (MET Norway) for air pressure, humidity and temperature. LowLight rounds your latitude and longitude to two decimal places, roughly a kilometre, before sending them directly to MET Norway. The request identifies the app and its version. It contains no name or diary entries.</p>
+  <p>MET Norway logs your internet address (IP address) and the rounded coordinates together in its <a href="https://docs.api.met.no/doc/TermsOfService.html#privacy">access logs</a> in Oslo, Norway. This includes requests for a pressure forecast in the background if you turn on the alert. MET Norway uses logs to manage traffic, troubleshoot, detect attacks and improve the service. Its <a href="https://www.met.no/en/About-us/privacy">privacy policy</a> says it keeps IP addresses for up to 90 days for weather services that require no login. It gives no separate retention period for the coordinates.</p>
+  <p>LowLight stores hourly weather readings on your phone so you can see how pressure changed. It saves no location with those readings. Weather data from MET Norway, under the Creative Commons Attribution 4.0 licence.</p>
   <p>If you say no, logging works the same and entries are saved without weather. You can change this at any time in iOS Settings › Privacy &amp; Security › Location Services, or on Android in Settings › Apps › LowLight › Permissions.</p>
   <p>Pressure alert (LowLight Pro, off unless you turn it on). While it is on, LowLight keeps one rough location, to about a kilometre, on your device so it can ask Apple Weather (MET Norway on Android) for the pressure forecast when iOS or Android lets it check in the background. It keeps only the latest one, never a history, leaves it out of your device backup, and deletes it when you turn the alert off, refuse location or notifications, or LowLight Pro ends. The notification is made on your device; nothing is sent to us.</p>
 
@@ -63,7 +65,7 @@
 
   <h2>Who else is involved</h2>
   <p>Apple provides the weather, handles payments and, only if you opt in, sends crash reports, under its own privacy policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>).</p>
-  <p>On Android, MET Norway provides the weather, under its own terms (<a href="https://api.met.no/doc/TermsOfService">api.met.no/doc/TermsOfService</a>). Google handles payments through Google Play Billing, the rating card Google Play may show, your backup if you have it turned on and, only if you opt in, crash and performance totals, under its own privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
+  <p>On Android, MET Norway provides the weather, under its own terms (<a href="https://docs.api.met.no/doc/TermsOfService.html">MET Norway terms</a>). Google handles payments through Google Play Billing, the rating card Google Play may show, your backup if you have it turned on and, only if you opt in, crash and performance totals, under its own privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
 
   <h2>Children</h2>
   <p>LowLight is not directed at children. We do not knowingly collect personal information from children.</p>
