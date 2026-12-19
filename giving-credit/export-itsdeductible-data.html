@@ -31,31 +31,45 @@
   <p>Look in your Downloads folder or email for a ZIP or for files with these names. The columns above are as reported by other importers; Intuit never published the layout. The files have no charity EIN, only a name and one-line address.</p>
 
   <h2>A data download from your Intuit Account</h2>
-  <p>If you didn’t export in time, Intuit’s help pages say your Intuit Account’s data download includes ItsDeductible data:</p>
+  <p>If you didn’t save a copy before the shutdown, you can request a download from <a href="https://accounts.intuit.com/">your Intuit Account</a>. What’s included depends on your account.</p>
   <ol>
-    <li>Sign in to your Intuit Account and open Data privacy.</li>
-    <li>Choose Download and request your data. Intuit says a request can take up to 15 days.</li>
-    <li>In the download, the ItsDeductible data is inside the SharedData folder, reported as an Excel file named ItsDeductibleOnline.xlsx.</li>
+    <li>Sign in, open Data &amp; privacy, then choose Download.</li>
+    <li>If asked which data you want, select TurboTax if you use it. Otherwise keep Intuit Account selected. Submit your request. Intuit says it can take up to 15 days.</li>
+    <li>Unzip the download privately. Look in SharedData for a workbook such as <strong>ItsDeductibleOnline.xlsx</strong>. Names and formats can vary.</li>
   </ol>
-  <p>The Excel file holds the same kinds of records but, as reported, with different column names from the CSV export.</p>
+  <p><strong>Keep the full download private.</strong> It may include other tax and account information. Don’t send it to us or open the full account ZIP in Giving Credit.</p>
+
+  <h2 id="templates">Moving records from Excel</h2>
+  <p>Giving Credit can’t open an Excel workbook directly. Use these blank CSV files to bring over the columns you need. If you already have the old Items, Money or Mileage exports, skip this step and import those files directly.</p>
+  <ul>
+    <li><a href="Items.csv" download="Items.csv">Download Items.csv</a> for goods. Use a whole quantity and the dollar value of <strong>one</strong> item. Two jackets at $15 each go in one row with quantity 2 and unit value 15.00.</li>
+    <li><a href="Money.csv" download="Money.csv">Download Money.csv</a> for money gifts. Enter a positive amount like 40.00. If you leave the payment type blank, the app uses Other.</li>
+    <li><a href="Mileage.csv" download="Mileage.csv">Download Mileage.csv</a> for trips. Enter the miles driven, such as 12.50. Keep other travel expenses separately.</li>
+  </ul>
+  <ol>
+    <li>Work on a copy in a local spreadsheet app. Paste values below the matching headings. Leave the headings as they are. Use a charity name and a date like 2026-03-02 in every row. An address is optional.</li>
+    <li>Save each sheet as a separate UTF-8 CSV with commas between fields and a decimal point for amounts. Keep the original workbook and receipts.</li>
+    <li>In Giving Credit 1.2, open Settings, then Import. Preview each file, review any skipped rows and check charity matches. Select the money gifts and trips you want to include. Confirm item values in each drop-off.</li>
+    <li>Compare the results with your originals. The app skips exact repeats, but a changed row can count as another gift. These spreadsheets don’t transfer stock, photos, receipts, plans or subscriptions.</li>
+  </ol>
 
   <h2>What not to expect</h2>
   <ul>
     <li>TurboTax doesn’t import ItsDeductible files. Intuit’s replies point to typing your donations in.</li>
-    <li>A PDF summary is a printout, not data; keep it as a record.</li>
+    <li>Keep a PDF summary for your records. It can’t be imported as a spreadsheet.</li>
     <li>Keep the original files even after you move your records somewhere else. They are your record of what you entered at the time.</li>
   </ul>
   <p>Moving to another tool? See <a href="itsdeductible-alternative.html">Giving Credit as an ItsDeductible alternative</a>.</p>
 
   <h2>Where Giving Credit fits</h2>
   <div class="card">
-    <p>Giving Credit imports the Items, Money and Mileage CSV files from the pre-shutdown export, or the ZIP that holds them. The files are read on your iPhone, you see a preview first, and item values arrive in pencil until you confirm them. It doesn’t read the Excel file from the data download.</p>
+    <p>Starting with version 1.2, importing the old Items, Money and Mileage CSV files or their original ZIP is free on iPhone, iPad and Android. Files stay on the device. You see a preview first, and item values arrive in pencil until you confirm them. Earlier versions require a trial or subscription.</p>
     <p class="store" data-ct="site-itsd-export">Coming to the App Store</p>
   </div>
 
   <h2>Sources</h2>
   <ul class="sources">
-    <li><a href="https://ttlc.intuit.com/turbotax-support/en-us/help-article/account-management/access-manage-personal-data-intuit-account/L8nCbA0px_US_en_US">Intuit: access and manage your personal data</a> (updated November 10, 2026), read November 15, 2026</li>
+    <li><a href="https://ttlc.intuit.com/turbotax-support/en-us/help-article/accounting-bookkeeping/request-delete-download-intuit-data/L9pTFjwSB_US_en_US">Intuit’s personal data download instructions</a>, checked December 18, 2026</li>
     <li><a href="https://ttlc.intuit.com/community/deductions-credits-9/importing-donations-from-csv-803121">TurboTax Community: importing donations from CSV</a>, read November 15, 2026</li>
     <li>Third-party notes on the export’s contents: <a href="https://deductibleduck.com/?p=204">Deductible Duck</a>, <a href="https://deductit.io/blog/intuit-data-import-guide">DeductIt</a> and <a href="https://charityrecord.com/help/import-format-guide/">Charity Record</a>, read November 15, 2026</li>
   </ul>
