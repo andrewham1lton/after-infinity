@@ -34,12 +34,13 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 .page { max-width: 680px; margin: 0 auto; padding: 12px 0 48px; }
-nav { display: flex; gap: 20px; align-items: baseline; padding: 8px calc(var(--edge) + 4px) 4px; font-size: 17px; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; padding: 8px calc(var(--edge) + 4px) 4px; font-size: 17px; }
 nav a { color: var(--tint); text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 nav .name { font-weight: 700; margin-right: auto; color: var(--label); }
 nav a[aria-current="page"] { font-weight: 600; }
 a { color: var(--tint); text-underline-offset: 3px; }
+a[href^="mailto:"] { overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid var(--tint); outline-offset: 2px; border-radius: 4px; }
 
 /* The band: one patch of vest with its tape hem, holding the one thing the page is for. */
