@@ -21,12 +21,19 @@
   <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>A breathing timer at six breaths a minute</h1>
 
-  <p>Press Begin and follow the circle: breathe in as it grows and out as it shrinks. Six breaths a minute is ten seconds a breath. Below the button you can change the pace, the balance between the in-breath and the out-breath, and the length.</p>
+  <p>Press Begin. Breathe in as the circle grows and out as it shrinks. Adjust the pace below if you like.</p>
 
   <section class="timer card" aria-label="Breathing timer">
     <div class="pacer" aria-hidden="true"><div class="pacer-dot" id="dot"></div></div>
     <p class="cue" id="cue" aria-live="polite">Press Begin when you're ready.</p>
     <p class="count muted" id="count">&nbsp;</p>
+    <figure class="pulse-example">
+      <svg viewBox="0 0 300 60" aria-hidden="true">
+        <path id="wave" fill="none" stroke="currentColor" stroke-width="2"></path>
+        <circle id="marker" cx="6" cy="52" r="5" fill="currentColor"></circle>
+      </svg>
+      <figcaption class="muted small">Example heart rate rising on the in-breath and falling on the out-breath. This timer doesn’t measure your pulse.</figcaption>
+    </figure>
     <p class="still-note muted small">Reduce Motion is on, so the circle stays still and the words lead.</p>
     <p class="start"><button type="button" class="begin" id="toggle">Begin</button></p>
     <p class="muted small" id="time">&nbsp;</p>
@@ -51,6 +58,11 @@
     <noscript><p>The moving timer needs JavaScript. Without it, count 4 seconds in and 6 seconds out.</p></noscript>
   </section>
 
+  <nav aria-label="Practice guides">
+    <a lang="nl" href="ademhalingsoefeningen.html">Nederlands</a>
+    <a lang="de" href="atemuebungen.html">Deutsch</a>
+    <a lang="ja" href="kokyuho.html">日本語</a>
+  </nav>
   <h2>How to use it</h2>
   <ol>
     <li>Sit or lie comfortably and let your shoulders drop.</li>
@@ -67,7 +79,7 @@
   <p>The same length in and out is the easiest place to start. Many slow-breathing practices make the out-breath a little longer, such as 4 seconds in and 6 out, and many people find that more settling. Twice as long out suits slower paces once the rhythm feels comfortable. <a href="longer-exhale-breathing.html">More on a longer out-breath</a>.</p>
 
   <h2>What this page does with your data</h2>
-  <p>Nothing. The timer runs in your browser. It sends nothing, stores nothing and needs no account.</p>
+  <p>The timer runs in your browser without an account. It uses no camera and saves no breathing data.</p>
 
   <h2>Where Simmer Down fits</h2>
   <div class="card">
@@ -110,6 +122,7 @@
     return Math.floor(whole / 60) + ":" + ("0" + (whole % 60)).slice(-2);
   }
   function describe() {
+    if (!running) trace(settings());
     var s = settings(), words = pace.value + " breaths a minute";
     paceOut.textContent = words;
     pace.setAttribute("aria-valuetext", words);
@@ -119,10 +132,28 @@
   function ease(x) {
     return 0.5 - 0.5 * Math.cos(Math.PI * x);
   }
-  function draw(size) {
+  var wave = document.getElementById("wave");
+  var marker = document.getElementById("marker");
+  function heightAt(fraction, peak) {
+    return 52 - 44 * ease(fraction < peak ? fraction / peak : (1 - fraction) / (1 - peak));
+  }
+  function trace(cycle) {
+    var peak = cycle.inhale / cycle.period;
+    var path = "M6 52";
+    for (var i = 1; i <= 144; i++) {
+      path += " L" + (6 + 2 * i) + " " + heightAt(i / 144, peak).toFixed(2);
+    }
+    wave.setAttribute("d", path);
+  }
+  function draw(size, fraction) {
+    if (!running || !still.matches) {
+      marker.setAttribute("cx", 6 + 288 * fraction);
+      marker.setAttribute("cy", 52 - 44 * size);
+    }
     dot.style.transform = still.matches ? "" : "scale(" + (0.4 + 0.6 * size).toFixed(3) + ")";
   }
   function tick(now) {
+    now = Math.max(now, breathStart);
     var limit = parseFloat(length.value), t = (now - breathStart) / 1000;
     while (t >= breath.period) {
       breathStart += breath.period * 1000;
@@ -131,11 +162,12 @@
         return;
       }
       breath = settings();
+      trace(breath);
       describe();
       t = (now - breathStart) / 1000;
     }
     var inhaling = t < breath.inhale;
-    draw(inhaling ? ease(t / breath.inhale) : 1 - ease((t - breath.inhale) / breath.exhale));
+    draw(inhaling ? ease(t / breath.inhale) : 1 - ease((t - breath.inhale) / breath.exhale), t / breath.period);
     var name = inhaling ? "Breathe in" : "Breathe out";
     if (name !== phase) {
       phase = name;
@@ -157,6 +189,7 @@
     running = true;
     start = breathStart = performance.now();
     breath = settings();
+    trace(breath);
     phase = "";
     shown = -1;
     clock = "";
@@ -171,7 +204,7 @@
     cue.textContent = message;
     count.innerHTML = "&nbsp;";
     time.innerHTML = "&nbsp;";
-    draw(0);
+    draw(0, 0);
     describe();
   }
   toggle.addEventListener("click", function () {
@@ -184,7 +217,7 @@
   pace.addEventListener("input", describe);
   ratio.addEventListener("change", describe);
   describe();
-  draw(0);
+  draw(0, 0);
 })();
 </script>
 </body>
