@@ -1,31 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://afterinfinityapps.com/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/clicker-vs-counter-app.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/inventory-count.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/japa-mala-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/lap-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/online-tally-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/people-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/privacy.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/rep-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/rosary-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/row-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/shiny-hunt-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/support.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/tally-marks.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/tasbih-counter.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/th/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/th/support.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/vi/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/vi/support.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/ar/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/ar/support.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/zh-hans/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/zh-hans/support.html</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/ja/</loc></url>
-  <url><loc>https://afterinfinityapps.com/bean-counter/ja/support.html</loc></url>
   <url><loc>https://afterinfinityapps.com/lowlight/</loc></url>
   <url><loc>https://afterinfinityapps.com/lowlight/air-pressure-today.html</loc></url>
   <url><loc>https://afterinfinityapps.com/lowlight/barometric-pressure-change.html</loc></url>
@@ -119,6 +94,31 @@
   <url><loc>https://afterinfinityapps.com/simmer-down/nl/support.html</loc></url>
   <url><loc>https://afterinfinityapps.com/simmer-down/ko/</loc></url>
   <url><loc>https://afterinfinityapps.com/simmer-down/ko/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/clicker-vs-counter-app.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/inventory-count.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/japa-mala-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/lap-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/online-tally-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/people-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/privacy.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/rep-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/rosary-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/row-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/shiny-hunt-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/tally-marks.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/tasbih-counter.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/th/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/th/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/vi/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/vi/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/ar/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/ar/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/zh-hans/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/zh-hans/support.html</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/ja/</loc></url>
+  <url><loc>https://afterinfinityapps.com/bean-counter/ja/support.html</loc></url>
   <url><loc>https://afterinfinityapps.com/mild-vandalism/</loc></url>
   <url><loc>https://afterinfinityapps.com/mild-vandalism/choosing-a-color-palette.html</loc></url>
   <url><loc>https://afterinfinityapps.com/mild-vandalism/choosing-a-coloring-app.html</loc></url>
