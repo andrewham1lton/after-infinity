@@ -8,7 +8,7 @@
 <meta name="description" content="Work out gravel, crushed stone, sand, mulch or topsoil for an area as you type: tons, cubic yards, bags and truckloads, with the waste allowance. Metric too. Free, in your browser.">
 <link rel="canonical" href="https://afterinfinityapps.com/screed/landscape-material-calculator.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Screed">
+<meta property="og:site_name" content="SlabFinch">
 <meta property="og:title" content="Free gravel, mulch and topsoil calculator: tons, yards and bags">
 <meta property="og:description" content="Work out gravel, crushed stone, sand, mulch or topsoil for an area as you type: tons, cubic yards, bags and truckloads, with the waste allowance. Metric too. Free, in your browser.">
 <meta property="og:url" content="https://afterinfinityapps.com/screed/landscape-material-calculator.html">
@@ -17,7 +17,7 @@
 </head>
 <body>
 <div class="page">
-<nav><a class="name" href="./">Screed</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<nav><a class="name" href="./">SlabFinch</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <main>
   <h1 class="pagetitle">Gravel, mulch and topsoil calculator</h1>
   <div class="band" aria-live="polite" aria-atomic="true">
@@ -25,7 +25,7 @@
     <p class="lab"><span id="big-unit">tons of gravel</span></p>
     <p><span id="volume">2.04 cubic yards, 10% waste included</span></p>
   </div>
-  <p class="result-download">Calculate offline for free. <a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-landscape-calculator" data-app="6840224205">Get Screed on Google Play</a></p>
+  <p class="result-download">Calculate offline for free. <a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-landscape-calculator" data-app="6840224205">Get SlabFinch on Google Play</a></p>
   <section>
     <h2>The area</h2>
     <form class="card calc" id="calc" novalidate>
@@ -65,23 +65,23 @@
     <div class="card"><p>Nothing. They are worked out in your browser. The page sends nothing, stores nothing, sets no cookies and needs no account.</p></div>
   </section>
   <section>
-    <h2>Where Screed fits</h2>
+    <h2>Where SlabFinch fits</h2>
     <div class="card fits">
-      <p>Screed has this calculator for each material on an Android phone or tablet, offline, with odd shapes built from rectangles, circles and triangles, pavers with their base and sand, and every concrete calculator. All free, with no limit, no account and no ads.</p>
-      <p>Screed Pro turns the numbers into a job: saved materials, your supplier's prices by the ton, yard or bag, and a quote PDF with your logo.</p>
-      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-landscape-calculator" data-app="6840224205">Get Screed on Google Play</a></p>
+      <p>SlabFinch has this calculator for each material on an Android phone or tablet, offline, with odd shapes built from rectangles, circles and triangles, pavers with their base and sand, and every concrete calculator. All free, with no limit, no account and no ads.</p>
+      <p>SlabFinch Pro turns the numbers into a job: saved materials, your supplier's prices by the ton, yard or bag, and a quote PDF with your logo.</p>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-landscape-calculator" data-app="6840224205">Get SlabFinch on Google Play</a></p>
     </div>
   </section>
 </main>
 <footer>
   <p>Estimates, with the waste allowance shown. Check measurements before you order.</p>
-  <p><a href="./">Screed</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  <p><a href="./">SlabFinch</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
 </footer>
 </div>
 <script>
 (function () {
   "use strict";
-  // Screed's rounding (ScreedCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
+  // SlabFinch's rounding (SlabFinchCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
   // at nine places so a figure that is whole by hand (27 / 0.60 = 45) is not pushed to the next step.
   function up(value, step) {
     if (!(value > 0)) { return 0; }
@@ -99,7 +99,7 @@
   function show(id, text) { document.getElementById(id).textContent = text; }
 
   var MATERIALS = {gravel: { name: "Gravel", tons: 1.42, bagFt: 0.5, metric: "kg" }, stone: { name: "Crushed stone", tons: 1.35, bagFt: 0.5, metric: "kg" }, sand: { name: "Sand", tons: 1.35, bagFt: 0.5, metric: "kg" }, mulch: { name: "Mulch", tons: null, bagFt: 2, metric: "l" }, topsoil: { name: "Topsoil", tons: 1.1, bagFt: 0.75, metric: "l" }};
-  // ScreedCore Units.swift: t/m³ = tons/yd³ × 0.90718474 ÷ 0.764554857984.
+  // SlabFinchCore Units.swift: t/m³ = tons/yd³ × 0.90718474 ÷ 0.764554857984.
   var TONNES_PER_TON = 0.90718474, M3_PER_YD3 = 0.764554857984;
   var form = document.getElementById("calc");
   var ids = ["length", "width", "depth", "waste"];

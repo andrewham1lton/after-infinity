@@ -8,7 +8,7 @@
 <meta name="description" content="Work out the concrete for a slab as you type: cubic yards with the waste allowance, bags of 80, 60, 50 or 40 lb, ready-mix to the quarter yard, and truckloads. Metric too. Free, in your browser.">
 <link rel="canonical" href="https://afterinfinityapps.com/screed/concrete-calculator.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Screed">
+<meta property="og:site_name" content="SlabFinch">
 <meta property="og:title" content="Free concrete calculator: bags and cubic yards for a slab">
 <meta property="og:description" content="Work out the concrete for a slab as you type: cubic yards with the waste allowance, bags of 80, 60, 50 or 40 lb, ready-mix to the quarter yard, and truckloads. Metric too. Free, in your browser.">
 <meta property="og:url" content="https://afterinfinityapps.com/screed/concrete-calculator.html">
@@ -17,7 +17,7 @@
 </head>
 <body>
 <div class="page">
-<nav><a class="name" href="./">Screed</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<nav><a class="name" href="./">SlabFinch</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <main>
   <h1 class="pagetitle">Concrete calculator</h1>
   <div class="band" aria-live="polite" aria-atomic="true">
@@ -25,7 +25,7 @@
     <p class="lab"><span id="big-unit">bags of 80 lb</span></p>
     <p><span id="volume">1.36 cubic yards, 10% waste included</span></p>
   </div>
-  <p class="result-download">Calculate offline for free. <a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-concrete-calculator" data-app="6840224205">Get Screed on Google Play</a></p>
+  <p class="result-download">Calculate offline for free. <a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-concrete-calculator" data-app="6840224205">Get SlabFinch on Google Play</a></p>
   <section>
     <h2>The slab</h2>
     <form class="card calc" id="calc" novalidate>
@@ -39,6 +39,23 @@
       <p class="field"><label for="waste" id="l-waste">Waste allowance, %</label><input id="waste" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" aria-describedby="h-waste"></p>
       <p class="hint" id="h-waste">For spillage, uneven ground and forms that bow.</p>
     </form>
+    <figure class="card" id="plan" hidden>
+      <svg viewBox="0 0 320 190" role="img" aria-labelledby="plan-caption">
+        <defs>
+          <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+            <path d="M12 0 H0 V12" fill="none" stroke="currentColor" stroke-opacity=".13"/>
+          </pattern>
+        </defs>
+        <rect width="320" height="190" fill="url(#grid)"/>
+        <rect id="footprint" fill="#D8F01A" stroke="#121410" stroke-width="1.5"/>
+        <path id="dimensions" fill="none" stroke="currentColor" stroke-width="1"/>
+        <g fill="currentColor" font-size="14" text-anchor="middle">
+          <text id="long-label" x="147" y="16"></text>
+          <text id="wide-label" transform="translate(298 110) rotate(-90)"></text>
+        </g>
+      </svg>
+      <figcaption id="plan-caption"></figcaption>
+    </figure>
   </section>
   <section>
     <h2>Every way to buy it</h2>
@@ -51,6 +68,24 @@
       <p class="row" id="w-tr"><span id="n-tr">Truckloads of 10 yd</span><span class="fig" id="o-tr">1</span></p>
     </div>
     <noscript><p class="foot">The live figures need JavaScript. The figures shown are for the example slab, and the formula below works on paper.</p></noscript>
+  </section>
+  <section id="compare">
+    <h2>Bags or ready-mix?</h2>
+    <p>Enter your supplier’s prices for the same slab. Use one currency throughout. Include delivery and any short-load fee in the flat charge.</p>
+    <div class="card calc">
+      <p class="field"><label for="bag-size">Bag size</label><select id="bag-size"></select></p>
+      <p class="field"><label for="price-bag">Price per bag</label><input type="text" id="price-bag" inputmode="decimal" placeholder="0.00"></p>
+      <p class="field"><label for="price-mix" id="mix-unit">Price per yd³</label><input type="text" id="price-mix" inputmode="decimal" placeholder="0.00"></p>
+      <p class="field"><label for="delivery">Flat charge</label><input type="text" id="delivery" inputmode="decimal" value="0"></p>
+      <p class="field"><label for="minimum" id="minimum-unit">Minimum billed, yd³</label><input type="text" id="minimum" inputmode="decimal" value="0"></p>
+    </div>
+    <div class="card rows" aria-live="polite">
+      <p class="row"><span id="bag-bill">Bags</span><span class="fig" id="bag-total">–</span></p>
+      <p class="row"><span id="mix-bill">Ready-mix</span><span class="fig" id="mix-total">–</span></p>
+      <p id="winner">Enter both prices to compare.</p>
+      <p id="threshold"></p>
+    </div>
+    <p class="foot">Estimates exclude pickup, labor and tax. Bag counts round up. Ready-mix rounds up to the next quarter unit before applying the billing minimum. Switching units clears supplier prices.</p>
   </section>
   <section>
     <h2>How it is worked out</h2>
@@ -65,23 +100,23 @@
     <div class="card"><p>Nothing. They are worked out in your browser. The page sends nothing, stores nothing, sets no cookies and needs no account.</p></div>
   </section>
   <section>
-    <h2>Where Screed fits</h2>
+    <h2>Where SlabFinch fits</h2>
     <div class="card fits">
-      <p>Screed is this calculator and twelve more on an Android phone or tablet, offline: footings, columns, steps, curbs and walls, gravel, stone, sand, mulch and topsoil, pavers with their base, and a rebar grid. Odd shapes are built from sections, and the last 10 results wait under Recent. All free, with no limit, no account and no ads.</p>
-      <p>Screed Pro turns the numbers into a job: saved pours and materials, your supplier's prices, and a quote PDF with your logo.</p>
-      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-concrete-calculator" data-app="6840224205">Get Screed on Google Play</a></p>
+      <p>SlabFinch is this calculator and twelve more on an Android phone or tablet, offline: footings, columns, steps, curbs and walls, gravel, stone, sand, mulch and topsoil, pavers with their base, and a rebar grid. Odd shapes are built from sections, and the last 10 results wait under Recent. All free, with no limit, no account and no ads.</p>
+      <p>SlabFinch Pro turns the numbers into a job: saved pours and materials, your supplier's prices, and a quote PDF with your logo.</p>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-concrete-calculator" data-app="6840224205">Get SlabFinch on Google Play</a></p>
     </div>
   </section>
 </main>
 <footer>
   <p>Estimates, with the waste allowance shown. Check measurements before you order.</p>
-  <p><a href="./">Screed</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+  <p><a href="./">SlabFinch</a> · <a href="./#guides">Guides</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
 </footer>
 </div>
 <script>
 (function () {
   "use strict";
-  // Screed's rounding (ScreedCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
+  // SlabFinch's rounding (SlabFinchCore Rounding.swift): up to a whole multiple of the step, after dropping division dust
   // at nine places so a figure that is whole by hand (27 / 0.60 = 45) is not pushed to the next step.
   function up(value, step) {
     if (!(value > 0)) { return 0; }
@@ -111,6 +146,73 @@
     imperial: [["80 lb bags", 0.60, 80, "lb"], ["60 lb bags", 0.45, 60, "lb"], ["50 lb bags", 0.375, 50, "lb"], ["40 lb bags", 0.30, 40, "lb"]],
     metric: [["25 kg bags", 0.0118, 25, "kg"], ["20 kg bags", 0.0094, 20, "kg"]]
   };
+  var byId = function (id) { return document.getElementById(id); };
+  function priceUnits() {
+    var unit = units === "imperial" ? "yd³" : "m³";
+    show("mix-unit", "Price per " + unit);
+    show("minimum-unit", "Minimum billed, " + unit);
+    byId("bag-size").replaceChildren();
+    bags[units].forEach(function (bag, index) {
+      byId("bag-size").add(new Option(bag[2] + " " + bag[3], index));
+    });
+    ["price-bag", "price-mix"].forEach(function (id) { byId(id).value = ""; });
+    byId("minimum").value = byId("delivery").value = "0";
+  }
+  function readPrice(id) {
+    var value = byId(id).value.trim();
+    if (!/^([0-9]{1,7}([.,][0-9]{0,2})?|[.,][0-9]{1,2})$/.test(value)) return null;
+    var parts = value.replace(",", ".").split(".");
+    return Number(parts[0]) * 100 + Number((parts[1] || "").padEnd(2, "0"));
+  }
+  function compare(volume, readyMix) {
+    var bag = bags[units][byId("bag-size").selectedIndex];
+    var count = up(volume / bag[1], 1);
+    var perBag = readPrice("price-bag"), perUnit = readPrice("price-mix");
+    var fee = readPrice("delivery"), minimum = readPrice("minimum");
+    show("bag-bill", "Bags"); show("mix-bill", "Ready-mix");
+    show("bag-total", "–"); show("mix-total", "–"); show("threshold", "");
+    if (!(count > 0) || !Number.isSafeInteger(count)) {
+      show("winner", "Check slab measurements."); return;
+    }
+    if (!perBag || !perUnit || fee === null || minimum === null) {
+      show("winner", "Enter both prices and check the fees. Use up to two decimal places."); return;
+    }
+    var bill = Math.max(readyMix * 100, minimum);
+    var bagTotal = perBag * count;
+    var mixTotal = Math.floor((perUnit * bill + 50) / 100) + fee;
+    if (![bagTotal, bill * perUnit + 50, mixTotal].every(Number.isSafeInteger)) {
+      show("winner", "Check the order size and prices."); return;
+    }
+    function money(cents) {
+      return (cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    show("bag-bill", fmt(count, 0) + " bags · " + fmt(count * bag[2], 0) + " " + bag[3]);
+    show("mix-bill", fmt(bill / 100, 2) + (units === "imperial" ? " yd³" : " m³") + " billed");
+    show("bag-total", money(bagTotal)); show("mix-total", money(mixTotal));
+    var delta = bagTotal - mixTotal;
+    show("winner", delta === 0 ? "The totals match." :
+      (delta > 0 ? "Ready-mix costs " : "Bags cost ") + money(Math.abs(delta)) + " less.");
+    show("threshold", "Bags cost no more at " + money(Math.floor(mixTotal / count)) + " per bag or less.");
+  }
+  priceUnits();
+  byId("compare").addEventListener("input", update);
+  function drawPlan(v, imperial) {
+    var scale = Math.min(228 / v.length, 124 / v.width);
+    var width = scale * v.length, height = scale * v.width;
+    var x = 147 - width / 2, y = 110 - height / 2;
+    var rect = byId("footprint");
+    rect.setAttribute("x", x); rect.setAttribute("y", y);
+    rect.setAttribute("width", width); rect.setAttribute("height", height);
+    byId("dimensions").setAttribute("d",
+      "M" + x + " 22v12m0 -6h" + width + "m0 -6v12 M271 " + y + "h12m-6 0v" + height + "m-6 0h12");
+    var unit = imperial ? " ft" : " m";
+    show("long-label", fmt(v.length, 3) + unit);
+    show("wide-label", fmt(v.width, 3) + unit);
+    show("plan-caption", fmt(v.length * v.width, 2) + unit + "² at " +
+      fmt(v.thickness, 3) + (imperial ? " in" : " cm") + " thick · " +
+      fmt(2 * (v.length + v.width), 2) + unit + " perimeter");
+    byId("plan").hidden = false;
+  }
   function update() {
     var v = {}, bad = false;
     ids.forEach(function (id) {
@@ -129,16 +231,20 @@
       if (i < list.length) { show("n-" + k, list[i][0]); }
     });
     show("n-tr", imperial ? "Truckloads of 10 yd" : "Truckloads of 8 m³");
-    if (bad) {
+    if (bad || !Number.isFinite(v.length * v.width * v.thickness * (100 + v.waste))) {
+      byId("plan").hidden = true;
+      compare(0, 0);
       show("big", "–"); show("big-unit", "Enter the sizes");
       show("volume", " ");
       keys.concat(["rm", "tr"]).forEach(function (k) { show("o-" + k, "–"); });
       return;
     }
+    drawPlan(v, imperial);
     var solid = imperial ? v.length * v.width * v.thickness / 12 : v.length * v.width * v.thickness / 100;
     var withWaste = solid * (100 + v.waste) / 100;
     var volume = imperial ? withWaste / 27 : withWaste;
     var readyMix = up(volume, 0.25);
+    compare(withWaste, readyMix);
     var trucks = up(readyMix / (imperial ? 10 : 8), 1);
     list.forEach(function (bag, i) { show("o-" + keys[i], fmt(up(withWaste / bag[1], 1), 0)); });
     show("o-rm", fmt(readyMix, 2) + (imperial ? " yd" : " m³"));
@@ -158,6 +264,7 @@
       document.getElementById("l-" + id).textContent = labels[event.target.value][id];
     });
     units = event.target.value;
+    priceUnits();
     update();
   });
   update();
