@@ -41,9 +41,7 @@
   h1 { margin: calc(var(--mark-h) * 0.064) 0 0; width: calc(var(--mark-w) * 1.1436); aspect-ratio: 1330 / 205; background: var(--ink); -webkit-mask: url(wordmark.png) left center / contain no-repeat; mask: url(wordmark.png) left center / contain no-repeat; }
   h1 span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-  .statement { margin: clamp(48px, 9vw, 120px) 0 0; max-width: 14ch; font-size: clamp(2.9rem, 9.4vw, 7.6rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.035em; text-wrap: balance; }
-
-  ul { list-style: none; margin: clamp(40px, 8vw, 104px) 0 0; padding: 0; }
+  ul { list-style: none; margin: 0; padding: 0; }
   .app { position: relative; }
   .lasso { position: absolute; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); overflow: visible; pointer-events: none; }
   .line { fill: none; stroke: var(--ink); stroke-linecap: butt; }
@@ -74,15 +72,33 @@
   .js .held img { opacity: 0; transform: scale(0.8); transition: opacity 0.4s ease 0.62s, transform 0.55s cubic-bezier(0.2, 0.9, 0.2, 1.15) 0.62s; }
   .js .on .held img { opacity: 1; transform: none; }
 
-  .shelves {display:flex; gap:clamp(18px,4vw,40px); margin-top:28px; flex-wrap:wrap}
-  .shelves a,.shop-link {color:var(--ink); text-decoration:underline; text-underline-offset:6px; text-decoration-color:var(--ember); padding:10px 0}
-  .shelves a:hover,.shop-link:hover {text-decoration-color:currentColor}
+  .shelves { margin: clamp(44px, 6vw, 80px) 0 0; }
+  .shelves a { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--rule); padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; }
+  .shelves a:last-child { border-bottom: 1px solid var(--rule); }
+  .shelves strong { display: block; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1; font-weight: 500; letter-spacing: -.035em; text-wrap: balance; }
+  .shelves strong::after { content: " ↘"; font-size: .62em; color: var(--ember); }
+  .shelves small { display: block; margin-top: 10px; color: var(--mute); font-size: clamp(1rem, 1.6vw, 1.3rem); }
+  .shelves a:hover small { color: var(--ink); }
+  .samples { display: flex; align-items: center; flex: none; padding-right: 3px; --size: clamp(52px, 7.6vw, 100px); }
+  .samples img { width: var(--size); height: var(--size); object-fit: cover; border-radius: 22%; outline: 3px solid var(--paper); }
+  .samples img + img { margin-left: calc(var(--size) * -.19); }
+  .prints img { border-radius: 50%; }
+  .prints img:last-child { object-position: 63% center; }
+  .shop-link { color: var(--ink); text-underline-offset: 6px; text-decoration-color: var(--ember); padding: 10px 0; }
+  .shop-link:hover { text-decoration-color: currentColor; }
+  @media(max-width:600px) {
+    .samples { --size: 13vw; }
+    .shelves strong { font-size: clamp(1.7rem, 8vw, 2.5rem); }
+    .shelves small { font-size: .92rem; }
+  }
   #mysteries {border-block:1px solid var(--rule); padding:clamp(40px,7vw,92px) 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center}
   #mysteries h2 {font-size:clamp(2.75rem,7vw,6rem); max-width:10ch}
   #mysteries p {color:var(--mute); max-width:32ch}
-  .case-file {background:#eee7d7; color:#201f1e; padding:clamp(22px,4vw,52px); border-top:6px solid var(--ember)}
+  .case-file {background:#eee7d7; color:#201f1e; padding:0}
+  .case-file img {display:block; width:100%; height:auto; border-bottom:5px solid var(--ember)}
+  .case-copy {padding:clamp(22px,3vw,40px)}
   .case-file small {font:600 .8rem monospace; text-transform:uppercase; letter-spacing:.09em}
-  .case-file h3 {font:normal clamp(2rem,4vw,3.6rem)/1.05 Georgia,serif; margin:24px 0 12px}
+  .case-file h3 {font:normal clamp(2rem,3.6vw,3.25rem)/1.05 Georgia,serif; margin:24px 0 12px}
   .case-file a {color:inherit; display:inline-block; padding:14px 0; text-underline-offset:4px}
   #mysteries .case-file p {color:inherit}
   @media(max-width:760px){#mysteries {grid-template-columns:1fr}}
@@ -123,7 +139,8 @@
 .posters span {display:block;white-space:nowrap}
 .from-film a:focus-visible,.posters button:focus-visible {outline:2px solid var(--ink);outline-offset:1px}
 .social .shelves {max-width:760px;margin:12px auto 0}
-.social .statement {scroll-margin-top:20px}
+.social .shelves strong {font-size:clamp(1.65rem, 4vw, 2.75rem)}
+.social .samples {--size:clamp(40px, 11vw, 68px)}
 </style>
 <script src="/count.js" defer></script>
 </head>
@@ -133,9 +150,17 @@
     <div class="mark" aria-hidden="true"></div>
     <h1><span>After Infinity</span></h1>
   </header>
-  <nav class="shelves" aria-label="Explore"><a href="#catalog">Apps</a><a href="#mysteries">Printable mysteries</a></nav>
-  <p class="statement" id="catalog">Small, useful apps for iPhone and Android.</p>
-  <ul>
+  <nav class="shelves" aria-label="Explore">
+    <a href="#catalog">
+      <span><strong>Apps</strong><small>For iPhone and Android</small></span>
+      <span class="samples icons" aria-hidden="true"></span>
+    </a>
+    <a href="#mysteries">
+      <span><strong>Printable mysteries</strong><small>For one or two players</small></span>
+      <span class="samples prints" aria-hidden="true"><img src="mysteries/DL-01.webp" alt=""><img src="mysteries/NC-02.webp" alt=""><img src="mysteries/BF-01.webp" alt=""></span>
+    </a>
+  </nav>
+  <ul id="catalog" aria-label="Apps">
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
         <div class="row">
@@ -253,10 +278,13 @@
       <a class="shop-link" href="https://www.etsy.com/shop/AfterInfinityPuzzles" data-etsy="0">Browse all cases on Etsy ↗</a>
     </div>
     <article class="case-file">
-      <small>Blackwater Files &nbsp; / &nbsp; Case 01</small>
-      <h3>The Missing Frame</h3>
-      <p>One negative was cut from a roll of film. Can you work out where the missing photograph was taken?</p>
-      <a href="https://www.etsy.com/listing/4646485535" data-etsy="4646485535">View this case on Etsy ↗</a>
+      <img src="mysteries/BF-01.webp" width="1080" height="543" alt="A film reel with frames 08 and 10 on either side of a cut">
+      <div class="case-copy">
+        <small>Blackwater Files &nbsp; / &nbsp; Case 01</small>
+        <h3>The Missing Frame</h3>
+        <p>One negative was cut from a roll of film. Can you work out where the missing photograph was taken?</p>
+        <a href="https://www.etsy.com/listing/4646485535" data-etsy="4646485535">View this case on Etsy ↗</a>
+      </div>
     </article>
   </section>
   <footer>© 2026 After Infinity LLC</footer>
@@ -271,6 +299,9 @@
   if (source && /^[a-z0-9-]{2,20}$/.test(source)) for (const link of document.querySelectorAll("a.page")) link.href += "?src=" + source;
 
   const apps = [...document.querySelectorAll(".app")];
+  // Reuse the live rows so launch-scoped builds never need a second set of store URLs.
+  const icons = document.querySelector(".samples.icons");
+  for (const app of apps.slice(0, 3)) icons.append(app.querySelector(".held img").cloneNode());
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function loopAround(app) {
@@ -337,7 +368,7 @@
 </script>
 <script>;(function mount(items, destination, calculators) {
   if (!Array.isArray(items) || !items.length) return;
-  const here = document.querySelector(".statement");
+  const here = document.querySelector(".shelves");
   const panel = document.createElement("section");
   panel.className = "from-film";
   panel.setAttribute("aria-label","From our videos");
@@ -409,7 +440,7 @@
   if (!cards.length) return;
   cards[0]();
   hero.setAttribute("aria-live","polite");
-  (document.querySelector(".shelves") || here).before(panel);
+  here.before(panel);
   document.documentElement.classList.add("social");
   if (cards.length===1) {
     strip.hidden=true;
