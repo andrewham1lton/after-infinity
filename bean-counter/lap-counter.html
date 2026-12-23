@@ -61,5 +61,21 @@
   calc();
 })();
 </script>
+<script data-utility-campaign>(function utilityCampaigns(doc, search) {
+  const source = new URLSearchParams(search).get('src');
+  if (!['tiktok','youtube','instagram','facebook'].includes(source)) return;
+  for (const link of doc.querySelectorAll('a[href]')) {
+    const url = new URL(link.href);
+    if (url.origin === 'https://apps.apple.com' && url.searchParams.get('pt') === '128607626') {
+      url.searchParams.set('ct',source+'-bio');
+    } else if (url.origin === 'https://play.google.com' && url.pathname === '/store/apps/details') {
+      const ref = new URLSearchParams(url.searchParams.get('referrer'));
+      if (ref.get('utm_source') !== 'afterinfinityapps.com') continue;
+      ref.set('utm_campaign',source+'-bio');
+      url.searchParams.set('referrer',ref.toString());
+    } else continue;
+    link.href=url.href;
+  }
+})(document,location.search);</script>
 </body>
 </html>
