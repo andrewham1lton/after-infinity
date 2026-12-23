@@ -21,6 +21,7 @@
 <main>
   <h1 class="pagetitle">Gravel, mulch and topsoil calculator</h1>
   <div class="band" aria-live="polite" aria-atomic="true">
+    <p id="order-note">2.89 tons calculated. Order in half-ton steps.</p>
     <p class="figure"><span id="big">3</span></p>
     <p class="lab"><span id="big-unit">tons of gravel</span></p>
     <p><span id="volume">2.04 cubic yards, 10% waste included</span></p>
@@ -128,6 +129,7 @@
     show("n-b", imperial ? "Bags of " + fmt(m.bagFt, 2) + " cu ft" : (m.metric === "kg" ? "Bags of 25 kg" : "Bags of 50 litres"));
     show("n-tr", imperial ? "Truckloads of 10 yd" : "Truckloads of 8 m³");
     if (bad) {
+      show("order-note", "");
       show("big", "–"); show("big-unit", "Enter the sizes"); show("volume", " ");
       ["t", "v", "b", "tr"].forEach(function (k) { show("o-" + k, "–"); });
       return;
@@ -142,8 +144,12 @@
     show("o-b", fmt(bagCount, 0));
     show("o-tr", fmt(up(yards / (imperial ? 10 : 8), 1), 0));
     if (m.tons === null) {
+      show("order-note", imperial ? "Bulk order in half yards" : "Bulk order in half cubic metres");
       show("big", fmt(yards, 1)); show("big-unit", (imperial ? "cubic yard" : "cubic metre") + (fmt(yards, 1) === "1" ? " of " : "s of ") + m.name.toLowerCase());
     } else {
+      var weightUnit = imperial ? "ton" : "tonne";
+      show("order-note", fmt(weight, 2) + " " + weightUnit + (fmt(weight, 2) === "1" ? "" : "s") +
+        " calculated. Order in half-" + weightUnit + " steps.");
       show("big", fmt(tons, 1)); show("big-unit", (imperial ? "ton" : "tonne") + (fmt(tons, 1) === "1" ? " of " : "s of ") + m.name.toLowerCase());
     }
     show("volume", fmt(volume, 2) + (imperial ? " cubic yard" : " cubic metre") + (fmt(volume, 2) === "1" ? "" : "s") + ", " + fmt(v.waste, 1) + "% waste included");
@@ -162,6 +168,10 @@
     }
     update();
   });
+  var material = location.hash.slice(1);
+  if (material === "mulch" || material === "topsoil") {
+    document.getElementById("material").value = material;
+  }
   update();
 })();
 </script>

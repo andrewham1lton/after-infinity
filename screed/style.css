@@ -94,6 +94,13 @@ h2 {
 .pagetitle { margin: 4px calc(var(--edge) + 4px) 0; font: 700 34px/1.15 var(--sys); }
 .rows { padding-top: 4px; padding-bottom: 4px; }
 .rows .row { display: flex; align-items: baseline; gap: 12px; margin: 0; padding: 10px 0; border-bottom: .5px solid var(--separator); }
+.rows .row[hidden] { display: none; }
+.slab-orders .row { display: grid; grid-template-columns: 1fr 1fr 1.25fr 1fr; }
+@media (max-width: 420px) {
+  .slab-orders { padding-inline: 12px; }
+  .slab-orders .row { gap: 4px; font-size: 15px; }
+  .rows.slab-orders .row .fig { min-width: 0; white-space: normal; }
+}
 .rows .row:last-child { border-bottom: 0; }
 .rows .row > :first-child { flex: 1; }
 .rows .row.head { font-size: 13px; color: var(--label-2); text-transform: uppercase; letter-spacing: .02em; }

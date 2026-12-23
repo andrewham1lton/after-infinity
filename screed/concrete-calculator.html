@@ -71,12 +71,13 @@
   </section>
   <section id="compare">
     <h2>Bags or ready-mix?</h2>
-    <p>Enter your supplier’s prices for the same slab. Use one currency throughout. Include delivery and any short-load fee in the flat charge.</p>
+    <p><span id="slab-size">10 × 10 ft at 4 in, 10% waste</span>. <a href="#calc">Edit slab</a></p>
+    <p>Use one currency. Add delivery and any short-load fee once for the whole ready-mix order.</p>
     <div class="card calc">
       <p class="field"><label for="bag-size">Bag size</label><select id="bag-size"></select></p>
       <p class="field"><label for="price-bag">Price per bag</label><input type="text" id="price-bag" inputmode="decimal" placeholder="0.00"></p>
       <p class="field"><label for="price-mix" id="mix-unit">Price per yd³</label><input type="text" id="price-mix" inputmode="decimal" placeholder="0.00"></p>
-      <p class="field"><label for="delivery">Flat charge</label><input type="text" id="delivery" inputmode="decimal" value="0"></p>
+      <p class="field"><label for="delivery">Delivery and fees</label><input type="text" id="delivery" inputmode="decimal" value="0"></p>
       <p class="field"><label for="minimum" id="minimum-unit">Minimum billed, yd³</label><input type="text" id="minimum" inputmode="decimal" value="0"></p>
     </div>
     <div class="card rows" aria-live="polite">
@@ -233,12 +234,15 @@
     show("n-tr", imperial ? "Truckloads of 10 yd" : "Truckloads of 8 m³");
     if (bad || !Number.isFinite(v.length * v.width * v.thickness * (100 + v.waste))) {
       byId("plan").hidden = true;
+      show("slab-size", "Check the slab dimensions");
       compare(0, 0);
       show("big", "–"); show("big-unit", "Enter the sizes");
       show("volume", " ");
       keys.concat(["rm", "tr"]).forEach(function (k) { show("o-" + k, "–"); });
       return;
     }
+    show("slab-size", fmt(v.length, 2) + " × " + fmt(v.width, 2) + (imperial ? " ft at " : " m at ") +
+      fmt(v.thickness, 2) + (imperial ? " in, " : " cm, ") + fmt(v.waste, 1) + "% waste");
     drawPlan(v, imperial);
     var solid = imperial ? v.length * v.width * v.thickness / 12 : v.length * v.width * v.thickness / 100;
     var withWaste = solid * (100 + v.waste) / 100;

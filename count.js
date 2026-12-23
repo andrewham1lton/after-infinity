@@ -28,11 +28,12 @@
   };
   send({ e: inside ? "view" : "land" });
   document.addEventListener("click", (event) => {
-    const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[data-app]');
+    const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[data-app], a[data-etsy]');
     if (!link) return;
     // This is the selected tile, not proof that the visitor watched that film.
     const film = link.dataset?.film;
     const placement = /^[a-z0-9-]{1,64}$/.test(film || "") ? "/films/" + film + "/" : location.pathname;
+    if (link.dataset?.etsy) return send({ e: "store", a: link.dataset.etsy, c: "etsy" }, placement);
     // A Play tap goes in under the same app, with "play" for its campaign: the Worker needs no change.
     if (link.dataset && link.dataset.app) return send({ e: "store", a: link.dataset.app, c: "play" }, placement);
     const app = /\/id(\d+)/.exec(link.href);

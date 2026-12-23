@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>After Infinity: apps for iPhone and Android</title>
-<meta name="description" content="Small, useful iPhone and Android apps from After Infinity.">
+<title>After Infinity · Apps and printable mysteries</title>
+<meta name="description" content="Small, useful iPhone and Android apps and printable detective puzzles from After Infinity.">
 <link rel="canonical" href="https://afterinfinityapps.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://afterinfinityapps.com/">
-<meta property="og:title" content="After Infinity: apps for iPhone and Android">
-<meta property="og:description" content="Small, useful iPhone and Android apps.">
+<meta property="og:title" content="After Infinity · Apps and printable mysteries">
+<meta property="og:description" content="Small, useful iPhone and Android apps and printable detective puzzles.">
 <meta property="og:image" content="https://afterinfinityapps.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C0C0D">
@@ -30,7 +30,7 @@
     --type: "Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
   body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.5 var(--type); -webkit-font-smoothing: antialiased; overflow-x: clip; }
   main { max-width: 1240px; margin: 0 auto; padding: clamp(28px, 6vw, 76px) var(--gutter) 56px; }
 
@@ -74,6 +74,18 @@
   .js .held img { opacity: 0; transform: scale(0.8); transition: opacity 0.4s ease 0.62s, transform 0.55s cubic-bezier(0.2, 0.9, 0.2, 1.15) 0.62s; }
   .js .on .held img { opacity: 1; transform: none; }
 
+  .shelves {display:flex; gap:clamp(18px,4vw,40px); margin-top:28px; flex-wrap:wrap}
+  .shelves a,.shop-link {color:var(--ink); text-decoration:underline; text-underline-offset:6px; text-decoration-color:var(--ember); padding:10px 0}
+  .shelves a:hover,.shop-link:hover {text-decoration-color:currentColor}
+  #mysteries {border-block:1px solid var(--rule); padding:clamp(40px,7vw,92px) 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center}
+  #mysteries h2 {font-size:clamp(2.75rem,7vw,6rem); max-width:10ch}
+  #mysteries p {color:var(--mute); max-width:32ch}
+  .case-file {background:#eee7d7; color:#201f1e; padding:clamp(22px,4vw,52px); border-top:6px solid var(--ember)}
+  .case-file small {font:600 .8rem monospace; text-transform:uppercase; letter-spacing:.09em}
+  .case-file h3 {font:normal clamp(2rem,4vw,3.6rem)/1.05 Georgia,serif; margin:24px 0 12px}
+  .case-file a {color:inherit; display:inline-block; padding:14px 0; text-underline-offset:4px}
+  #mysteries .case-file p {color:inherit}
+  @media(max-width:760px){#mysteries {grid-template-columns:1fr}}
   footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
 
   @media (max-width: 860px) {
@@ -93,7 +105,7 @@
 <style>
 .social { overflow-x:clip; --mark-h:54px; }
 .social main {padding-top:20px}
-.from-film {margin:28px auto 0; max-width:760px; border-bottom:1px solid var(--rule)}
+.from-film {margin:28px auto 0; max-width:760px; padding-bottom:18px;border-bottom:1px solid var(--rule)}
 .feature {display:grid;grid-template-columns:minmax(90px,35%) 1fr;gap:clamp(16px,4vw,36px);align-items:center}
 .feature img,.posters img {display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:9px}
 .from-film img.fallback {object-fit:contain;background:var(--rule);padding:8%}
@@ -110,7 +122,7 @@
 .posters [aria-pressed=true] {color:var(--ink)}
 .posters span {display:block;white-space:nowrap}
 .from-film a:focus-visible,.posters button:focus-visible {outline:2px solid var(--ink);outline-offset:1px}
-.browse {display:inline-block;padding:14px 0;color:var(--ink);text-decoration:none}
+.social .shelves {max-width:760px;margin:12px auto 0}
 .social .statement {scroll-margin-top:20px}
 </style>
 <script src="/count.js" defer></script>
@@ -121,12 +133,13 @@
     <div class="mark" aria-hidden="true"></div>
     <h1><span>After Infinity</span></h1>
   </header>
-  <p class="statement">Small, useful apps for iPhone and Android.</p>
+  <nav class="shelves" aria-label="Explore"><a href="#catalog">Apps</a><a href="#mysteries">Printable mysteries</a></nav>
+  <p class="statement" id="catalog">Small, useful apps for iPhone and Android.</p>
   <ul>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
         <div class="row">
-          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/eb/bf/1cebbf2e-36c2-3231-cd38-7f58542f7483/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="eager"></span>
+          <span class="held"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="128" height="128" loading="eager"></span>
           <div class="title">
             <h2><a class="page" href="bean-counter/">Bean Counter</a></h2>
             <p class="kind">Tally Clicker</p>
@@ -234,6 +247,18 @@
         </div>
       </li>
   </ul>
+  <section id="mysteries" aria-label="Printable mysteries">
+    <div><h2>Printable mysteries</h2>
+      <p>Pick a case to solve on your own or with a partner.</p>
+      <a class="shop-link" href="https://www.etsy.com/shop/AfterInfinityPuzzles" data-etsy="0">Browse all cases on Etsy ↗</a>
+    </div>
+    <article class="case-file">
+      <small>Blackwater Files &nbsp; / &nbsp; Case 01</small>
+      <h3>The Missing Frame</h3>
+      <p>One negative was cut from a roll of film. Can you work out where the missing photograph was taken?</p>
+      <a href="https://www.etsy.com/listing/4646485535" data-etsy="4646485535">View this case on Etsy ↗</a>
+    </article>
+  </section>
   <footer>© 2026 After Infinity LLC</footer>
 </main>
 <script>
@@ -315,17 +340,17 @@
   const here = document.querySelector(".statement");
   const panel = document.createElement("section");
   panel.className = "from-film";
-  panel.setAttribute("aria-label","Apps from our videos");
-  panel.innerHTML = '<div class="feature"></div><div class="choose">Find your video</div><div class="posters"></div><a class="browse" href="#catalog">All apps ↓</a>';
+  panel.setAttribute("aria-label","From our videos");
+  panel.innerHTML = '<div class="feature"></div><div class="choose">Find your video</div><div class="posters"></div>';
   const hero = panel.querySelector(".feature"), strip = panel.querySelector(".posters");
   const cards = [];
-  for (const {slug,app,frame} of items) {
+  for (const {slug,app,frame,puzzle} of items) {
     const link = [...document.querySelectorAll("a.page")].find(a => a.pathname === "/"+app+"/");
-    if (!link) continue;
-    const row = link.closest(".row");
-    const title = link.textContent;
+    if (!link && !puzzle) continue;
+    const row = link?.closest(".row");
+    const title = puzzle?.title || link.textContent;
     const img = document.createElement("img");
-    img.src = frame || row.querySelector(".held img").src;
+    img.src = frame || (puzzle && "icon.png") || row.querySelector(".held img").src;
     img.alt = "";
     if (!frame) img.className = "fallback";
     const tab = document.createElement("button");
@@ -340,6 +365,21 @@
       for (const other of strip.children) other.setAttribute("aria-pressed",String(tab===other));
       const info = document.createElement("div");
       const heading = document.createElement("h2");
+      if (puzzle) {
+        heading.textContent = title;
+        const label = document.createElement("p");
+        label.className = "kind";
+        label.textContent = puzzle.collection + " · Printable mystery";
+        const buy = document.createElement("a");
+        buy.className = "get";
+        buy.href = "https://www.etsy.com/listing/" + puzzle.id;
+        buy.dataset.etsy = puzzle.id;
+        buy.dataset.film = slug;
+        buy.textContent = "View on Etsy ↗";
+        info.append(heading,label,buy);
+        hero.replaceChildren(img.cloneNode(),info);
+        return;
+      }
       const detail = link.cloneNode(true);
       detail.className = "detail";
       heading.append(detail);
@@ -369,8 +409,7 @@
   if (!cards.length) return;
   cards[0]();
   hero.setAttribute("aria-live","polite");
-  here.id = "catalog";
-  here.before(panel);
+  (document.querySelector(".shelves") || here).before(panel);
   document.documentElement.classList.add("social");
   if (cards.length===1) {
     strip.hidden=true;
