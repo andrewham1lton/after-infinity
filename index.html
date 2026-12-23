@@ -141,7 +141,18 @@
 .social .shelves {max-width:760px;margin:12px auto 0}
 .social .shelves strong {font-size:clamp(1.65rem, 4vw, 2.75rem)}
 .social .samples {--size:clamp(40px, 11vw, 68px)}
-</style>
+
+.feature .get.preferred {background:var(--ink);color:var(--paper);font-weight:650;white-space:nowrap;line-height:1.2}
+.feature .get.alternate {display:flex;width:fit-content;background:none;border:none;padding:0;color:var(--mute);text-decoration:underline;text-underline-offset:4px}
+.feature>div {min-width:0}
+.feature .calc {margin-top:5px;line-height:1.4}
+@media(max-width:440px) {
+  .social .from-film {margin-top:18px}
+  .social .feature {grid-template-columns:32% minmax(0,1fr);gap:14px}
+  .social .feature h2 {font-size:1.55rem}
+  .feature .get.preferred {padding:12px 10px;font-size:.95rem}
+  .choose {margin-top:16px}
+}</style>
 <script src="/count.js" defer></script>
 </head>
 <body>
@@ -374,6 +385,18 @@
   panel.setAttribute("aria-label","From our videos");
   panel.innerHTML = '<div class="feature"></div><div class="choose">Find your video</div><div class="posters"></div>';
   const hero = panel.querySelector(".feature"), strip = panel.querySelector(".posters");
+  const benefits={
+    'bean-counter-keep-five':'Count every ticket at the door. Start a fresh tally for the next show.',
+    'bean-counter-shift-close':'Count guests as they arrive. Start the next show at zero.',
+    'bean-counter-row-return':'Pick up your knitting on the right row. Every tap is saved.',
+    'bean-counter-saved-row':'Save your row as you knit. Come back to the same number.',
+    'dough-math-paid-hour':'Include your time in the price of a batch of bread.',
+    'dough-math-second-batch':'Count hands-on time in the cost of each batch.',
+    'lowlight-dark-log':'Log a migraine in three taps on a dark screen. Logging is free.'
+  };
+  const android=/Android/i.test(navigator.userAgent);
+  const apple=/iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
   const cards = [];
   for (const {slug,app,frame,puzzle} of items) {
     const link = [...document.querySelectorAll("a.page")].find(a => a.pathname === "/"+app+"/");
@@ -416,7 +439,11 @@
       heading.append(detail);
       info.append(heading);
       const line = row.querySelector(".does") || row.querySelector(".kind");
-      if (line) info.append(line.cloneNode(true));
+      if (line) {
+        const benefit = line.cloneNode(true);
+        if (Object.hasOwn(benefits,slug)) benefit.textContent = benefits[slug];
+        info.append(benefit);
+      }
       for (const a of row.querySelectorAll(".get")) {
         const c = a.cloneNode(true);
         c.dataset.film = slug;
@@ -424,6 +451,14 @@
         c.textContent = c.hasAttribute("data-play") ? "Google Play ↗" : "App Store ↗";
         c.setAttribute("aria-label",title+" on "+c.textContent.slice(0,-2));
         info.append(c);
+      }
+      const store = info.querySelector('a[data-store]');
+      const play = info.querySelector('a[data-play]');
+      if (store && play && (apple || android)) {
+        const primary = android ? play : store;
+        info.insertBefore(primary,info.querySelector('.get'));
+        primary.classList.add('preferred');
+        (android ? store : play).classList.add('alternate');
       }
       if (Object.hasOwn(calculators,app)) {
         const calc = document.createElement("a");
