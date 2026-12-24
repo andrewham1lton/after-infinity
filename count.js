@@ -6,10 +6,12 @@
 (() => {
   const to = "https://count.afterinfinityapps.com/hit";
   const asked = new URLSearchParams(location.search).get("src");
-  const bio = asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked : "";
   let from = "";
   try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch {}
   const inside = from === location.hostname, host = from.split(".")[0];
+  // Search can index a shared bio URL. Do not propagate an obsolete social tag.
+  const bio = !["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    && asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked : "";
   const source = bio ? bio + "-bio" : inside ? "site" : from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + host : "direct";
   if (bio) {
     for (const link of document.querySelectorAll("a[href]")) {

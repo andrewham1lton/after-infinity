@@ -274,8 +274,8 @@
   update();
 })();
 </script>
-<script data-utility-campaign>(function utilityCampaigns(doc, search) {
-  const source = new URLSearchParams(search).get('src');
+<script data-utility-campaign>(function utilityCampaigns(doc, search, resolve = bioSource) {
+  const source = resolve(search, doc.referrer);
   if (!['tiktok','youtube','instagram','facebook'].includes(source)) return;
   for (const link of doc.querySelectorAll('a[href]')) {
     const url = new URL(link.href);
@@ -289,6 +289,11 @@
     } else continue;
     link.href=url.href;
   }
-})(document,location.search);</script>
+})(document,location.search,function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+});</script>
 </body>
 </html>

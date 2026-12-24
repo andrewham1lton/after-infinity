@@ -185,7 +185,12 @@
   <footer>© 2026 After Infinity LLC</footer>
 </main>
 <script>
-  const source = new URLSearchParams(location.search).get("src");
+  const source = (function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+})(location.search,document.referrer);
   let from = "";
   try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
   const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
