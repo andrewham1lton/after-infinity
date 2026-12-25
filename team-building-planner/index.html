@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free team building planner for 6–24 players · After Infinity</title>
+<meta name="description" content="Plan a 30 or 45 minute team building activity for work. Get a seating chart, host agenda and printable mystery game for 6–24 players and one host.">
+<link rel="canonical" href="https://afterinfinityapps.com/team-building-planner/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free team building planner · After Infinity">
+<meta property="og:description" content="A printable office mystery, seating plan and host agenda for 6–24 players.">
+<meta property="og:url" content="https://afterinfinityapps.com/team-building-planner/">
+<meta property="og:image" content="https://afterinfinityapps.com/share.png">
+<link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400..600&display=swap" rel="stylesheet">
+<style>:root{--dark:#0c0c0d;--ink:#f4f1ea;--mute:#b6b2a9;--ember:#ff4a1c;--pad:clamp(20px,5vw,70px);color-scheme:dark}
+*{box-sizing:border-box}
+[hidden],.paper-only{display:none!important}
+body{margin:0;background:var(--dark);color:var(--ink);font:400 18px/1.48 Jost,Futura,"Century Gothic","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+header,main,footer{width:min(100%,1320px);margin:auto;padding-inline:var(--pad)}
+header{padding-top:clamp(18px,3.5vw,46px);overflow:clip;width:100%;padding-left:calc(var(--pad) + max(0px,(100vw - 1320px)/2))}
+.brand{--logo:clamp(40px,5.25vw,100px);display:block;width:calc(var(--logo) * 2.13);position:relative;color:inherit}
+.brand::before,.brand span{content:"";display:block;background:currentColor;mask:var(--img) left center / auto 100% no-repeat;-webkit-mask:var(--img) left center / auto 100% no-repeat}
+.brand::before{--img:url(/mark-line-large.png);height:var(--logo);width:100vw;pointer-events:none}
+.brand span{--img:url(/wordmark.png);width:100%;aspect-ratio:1330/205;margin-top:4px}
+h1,h2,h3,p,figure,ol{margin:0}
+h1,h2,h3{font-weight:500;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(3rem,6.3vw,5.6rem);margin:12px 0 20px}
+h2{font-size:clamp(2.3rem,4.5vw,4rem);margin-block:10px 24px}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:16px}
+p{max-width:43ch}
+p+p{margin-top:16px}
+a{color:inherit}
+a.link,.shop-link{display:inline-block;text-decoration:underline;text-underline-offset:6px;padding:10px 0;font-weight:500}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit;border:0;background:none;min-width:0;padding:0}
+button,label{cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+h2:focus{outline:none}
+button:disabled{opacity:.3;cursor:default}
+.work,.plan-grid,#sample,#kit{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,88px)}
+.work{padding-block:clamp(44px,5vw,78px) clamp(56px,7vw,112px)}
+.work>*,.plan-grid>*,#sample>*,#kit>*{min-width:0}
+.label,.note,#limit,figcaption,footer p,caption{color:var(--mute)}
+.label{font-size:.78rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+.intro{font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.4;max-width:38ch}
+.choices,.step,.time,.actions{display:flex;align-items:center}
+.choices{gap:clamp(14px,2.4vw,40px);margin:30px 0 10px;align-items:end;flex-wrap:wrap}
+.choices label,legend{font-size:1rem;font-weight:500}
+fieldset,legend{border:0;padding:0;margin:0;min-width:0}
+.step,.time{border:1px solid #847f76;border-radius:5px;margin-top:7px;height:52px}
+.step button{font-size:1.7rem;line-height:1;width:48px;height:100%}
+#players{font-size:1.45rem;font-weight:500;text-align:center;width:52px;appearance:textfield;-moz-appearance:textfield}
+#players::-webkit-inner-spin-button,#players::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.time label{position:relative;height:100%}
+.time input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.time span{display:grid;place-items:center;height:100%;padding-inline:16px;border-radius:3px}
+.time input:checked+span{background:var(--ink);color:var(--dark)}
+.time input:focus-visible+span{outline:2px solid var(--ink);outline-offset:5px}
+#limit,.note,footer p{font-size:1rem}
+#limit.error{color:var(--ink);font-weight:600}
+.action{display:inline-flex;align-items:center;justify-content:space-between;gap:32px;border-radius:5px;background:var(--ink);color:var(--dark);padding:14px 24px;font-size:1.17rem;font-weight:500}
+.action:focus-visible,.tickets button:focus-visible{outline-color:var(--ink)}
+.action span{font-size:1.4rem}
+.action:hover,.tickets button:hover{background:white}
+form .action,.actions,.shop-link{margin-top:25px}
+figure{position:relative}
+.room{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:525px;margin:auto}
+.room svg{display:block;width:100%}
+.room.size1{display:block;width:68%}
+.room.size2{padding:7% 0 12%;gap:0}
+.size2 svg:first-child{transform:translate(5%,-18%)}
+.size2 svg:last-child{transform:translate(-5%,27%)}
+.size3 svg:last-child{grid-column:1/-1;width:49%;margin:-6% auto 0}
+.spark{stroke:var(--ember);stroke-width:3;stroke-dasharray:30 165;stroke-linecap:round}
+figcaption{text-align:center;margin:24px auto 0;font-size:1.13rem}
+#plan,#sample,#kit{padding-block:clamp(44px,6vw,90px)}
+#plan{margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);color:var(--dark);background:var(--ink);--mute:#58564e}
+#plan .action{background:var(--dark);color:var(--ink)}
+#plan .action:focus-visible{outline-color:var(--dark)}
+.plan-grid{align-items:start;margin-top:40px}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;max-width:420px;margin-block:22px}
+caption{text-align:left;margin-bottom:10px;font-size:1rem}
+td,th{padding:6px 4px;text-align:center;border-bottom:1px solid #ada99f}
+th{font-weight:500}
+th:first-child{text-align:left}
+.actions{gap:20px;flex-wrap:wrap}
+#agenda{list-style:none;padding:0}
+#agenda li{display:grid;grid-template-columns:5.5em 1fr;gap:9px;margin-bottom:18px}
+#agenda span{font-variant-numeric:tabular-nums;color:var(--mute)}
+strong{font-weight:600}
+#hints{list-style:upper-alpha;padding-left:24px;margin-top:18px}
+#hints li{padding-left:6px;margin-block:8px}
+#hints li::marker{color:var(--mute)}
+.prompt{margin-bottom:14px}
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tickets button,.tickets>div{position:relative;background:var(--ink);color:var(--dark);padding:16px 4px 10px;text-align:center;font-size:1rem}
+.tickets b{font-weight:500;display:block;line-height:1.25;font-size:clamp(1.9rem,3.7vw,3.3rem);border-bottom:1px dashed #7c7970;padding-bottom:12px;margin-bottom:8px}
+.tickets button:before,.tickets button:after{content:"";position:absolute;top:calc(100% - 49px);width:14px;height:14px;border-radius:50%;background:var(--dark);left:-7px}
+.tickets button:after{left:auto;right:-7px}
+.tickets button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+.tickets button[aria-pressed=true]:focus-visible{outline:4px double var(--ink)}
+#reply{min-height:3.2em;margin-top:20px}
+#kit{align-items:start}
+#kit h3{margin-top:28px}
+footer{padding-block:32px 64px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+@media(max-width:860px){
+ .work,.plan-grid,#sample,#kit{grid-template-columns:100%;gap:34px}
+ .work{padding-top:38px}
+ .work>div,.clues,.plan-grid>div,#sample>div,#kit>div{max-width:580px}
+ .room{width:min(100%,410px)}
+ .room.size1{max-width:245px}
+ .room.size2{padding:0;gap:14px}
+ .size2 svg:first-child,.size2 svg:last-child{transform:none}
+ .room.size3,.room.size4{max-width:342px}
+ #kit h3{margin-top:0}
+ figcaption{margin-top:14px}
+ footer{align-items:start;flex-direction:column;gap:14px}
+}
+@media(max-width:480px){
+ h1{font-size:clamp(2.55rem,11.8vw,3.45rem)}
+ .step,.time{height:48px}
+ .step button{width:44px}
+ #players{width:40px}
+ .choices{margin-top:22px;gap:12px}
+ .time span{padding-inline:10px}
+ .actions{gap:8px}
+ .action{font-size:1.1rem}
+ form .action{margin-top:18px;width:100%}
+ .tickets{gap:10px}
+ #agenda li{grid-template-columns:1fr;gap:1px}
+ table{font-size:.95rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .brand::before{animation:line-in .7s ease-out both}
+ .spark{animation:trace .85s ease-out both}
+ @keyframes line-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+ @keyframes trace{from{stroke-dashoffset:155}to{stroke-dashoffset:0}}
+}
+@page{margin:15mm}
+@media print{
+ :root{color-scheme:light}
+ body{font:11pt/1.28 Arial,sans-serif;background:white;color:black}
+ header,footer,.work,#sample,#kit,.actions{display:none!important}
+ .paper-only{display:block!important}
+ #plan[hidden]+.invalid-print{display:block!important}
+ #plan:not([hidden])+.invalid-print{display:none!important}
+ main,#plan{padding:0;margin:0;max-width:none;width:auto;background:white;color:black}
+ h2{font-size:23pt;margin:5pt 0 12pt}
+ h3{font-size:15pt;margin:10pt 0 5pt}
+ p{max-width:none}
+ .label{color:black;font-size:9pt}
+ .plan-grid{display:block;margin:0}
+ #agenda li{grid-template-columns:60pt 1fr;gap:6pt;margin-bottom:6pt}
+ #agenda span{color:black}
+ table{margin:7pt 0;width:75%;max-width:none}
+ caption{display:none}
+ td,th{padding:2pt 0}
+ strong,th{font-weight:bold}
+ .key{margin-top:9pt}
+ .handout{break-before:page;font-size:13pt}
+ .handout .tickets{margin:18pt 0}
+ .tickets>div{border:1pt solid;background:white;font-size:14pt}
+ .tickets b{font-size:28pt}
+ .handout .label:not(:first-child){margin:28pt 0 8pt}
+ .slip{border-top:1pt dashed;padding:22pt 0;font-size:13pt}
+}
+</style>
+<script src="/count.js?planner=1" defer></script>
+</head>
+<body>
+<header><a class="brand" href="/" aria-label="After Infinity home"><span></span></a></header>
+<main>
+  <section class="work" aria-labelledby="title">
+    <div>
+      <p class="label">Free printable activity</p>
+      <h1 id="title">Team building<br>planner</h1>
+      <p class="intro">Run an office mystery with 6–24 players and one host. Get a seating plan, timed agenda and a game to print.</p>
+      <form id="settings" hidden>
+        <div class="choices">
+          <div>
+            <label for="players">Players</label>
+            <div class="step">
+              <button type="button" aria-label="Remove a player" id="minus">−</button>
+              <input id="players" type="number" inputmode="numeric" step="1" min="6" max="24" value="12" required aria-describedby="limit">
+              <button type="button" aria-label="Add a player" id="plus">+</button>
+            </div>
+          </div>
+          <fieldset>
+            <legend>Meeting length</legend>
+            <div class="time">
+              <label><input type="radio" name="duration" checked value="30"><span>30 min</span></label>
+              <label><input type="radio" name="duration" value="45"><span>45 min</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <p id="limit">Count the players only. The host sits out.</p>
+        <button class="action" type="submit">Make my plan <span aria-hidden="true">↓</span></button>
+      </form>
+      <noscript>Turn on JavaScript for a custom plan. For 12 players, use two tables of six with three pairs at each. Share the three clues below, then write and exchange new ones.</noscript>
+    </div>
+    <figure id="floor" hidden>
+      <div id="diagram" aria-hidden="true"></div>
+      <figcaption id="layout" aria-live="polite"></figcaption>
+    </figure>
+  </section>
+  <section id="plan" hidden aria-labelledby="result">
+    <div id="host">
+      <p class="label">Host sheet · Find the missing coat</p>
+      <h2 id="result" tabindex="-1"></h2>
+      <div class="plan-grid">
+        <div>
+          <h3>Set the room</h3>
+          <p id="supply"></p>
+          <table>
+            <caption>Players in each clue group</caption>
+            <thead><tr><th>Table</th><th>Group A</th><th>Group B</th><th>Group C</th></tr></thead>
+            <tbody id="seats"></tbody>
+          </table>
+          <p>Give each table pencils and scrap paper. Fold the three clue slips along the marked lines, then tear them apart. Leave the tickets together.</p>
+          <div class="actions">
+            <button type="button" id="print" class="action">Print or save PDF <span aria-hidden="true">↗</span></button>
+            <a class="link" href="#settings" id="change">Change the plan</a>
+          </div>
+          <p class="paper-only key"><strong>Host answer · 68, Dove.</strong> 42 ends in a smaller digit, 57 is odd, and 28 has a flower. Keep this sheet to yourself.</p>
+        </div>
+        <div>
+          <h3>Run the meeting</h3>
+          <ol id="agenda"></ol>
+        </div>
+      </div>
+    </div>
+    <div class="paper-only" id="handouts"></div>
+  </section>
+  <p class="paper-only invalid-print">Enter 6 to 24 players and select Make my plan before printing.</p>
+  <section id="sample" aria-labelledby="sample-title">
+    <div class="clues">
+      <p class="label">Try the free mystery</p>
+      <h2 id="sample-title">Find the missing coat</h2>
+      <p>A guest at the ball lost their coat ticket. Three witnesses each remember one detail. Which ticket belongs to the guest?</p>
+      <ol id="hints">
+        <li>The number is even.</li>
+        <li>The seal is named after a bird.</li>
+        <li>The last digit is larger than the first.</li>
+      </ol>
+    </div>
+    <div>
+      <p class="prompt" id="pick">Choose a ticket by its number and seal</p>
+      <div class="tickets" role="group" aria-labelledby="pick">
+        <button data-ticket="42"><b>42</b>Swan</button>
+        <button data-ticket="57"><b>57</b>Wren</button>
+        <button data-ticket="28"><b>28</b>Lily</button>
+        <button data-ticket="68"><b>68</b>Dove</button>
+      </div>
+      <p id="reply" role="status"></p>
+      <noscript><details><summary>Check your answer</summary>68 is even, the dove is a bird, and 8 is larger than 6.</details></noscript>
+    </div>
+  </section>
+  <section id="kit" aria-labelledby="kit-title">
+    <div>
+      <p class="label">Optional full mystery</p>
+      <h2 id="kit-title">The Gilded Hour</h2>
+      <p>An emerald vanishes at a charity ball. Each group solves a different case. Only by sharing their evidence can they uncover the hiding place.</p>
+      <p>Get three linked puzzles, a host script, timed hints and a final reveal for one internal workplace event. No acting or costumes required.</p>
+      <a class="shop-link" href="https://www.etsy.com/listing/4647569284" data-etsy="4647569284">Office kit on Etsy · US$32 ↗</a>
+    </div>
+    <div>
+      <h3>Using the office kit</h3>
+      <p id="kit-print">Print 10 single-sided US Letter sheets per table from the purchased kit.</p>
+      <p>Give groups A, B and C pages 1–3, 4–6 and 7–9 respectively. Leave page 10 face down for the finale.</p>
+      <p id="kit-time">Follow the host guide’s 30-minute agenda or allow 45 minutes for extra solving and discussion.</p>
+      <p class="note">The free printout above contains the coat game only.</p>
+    </div>
+  </section>
+</main>
+<footer><a class="link" href="/#mysteries">← All printable mysteries</a><p>Counts are anonymous. Your headcount and ticket choices stay on this page.</p></footer>
+<script>(function mount(makePlan) {
+  const $=id=>document.getElementById(id);
+  const players=$('players'), form=$('settings');
+  const signal=detail=>document.dispatchEvent(new CustomEvent('planner-step',{detail}));
+  const plural=n=>n===1?'table':'tables';
+  const chosen=()=>makePlan(players.valueAsNumber,Number(form.elements.duration.value));
+
+  // Each outlined seat is one person. The letters match the paper clue slips.
+  function table(groups,index) {
+    const size=groups.reduce((a,b)=>a+b);
+    let i=0;
+    const seats=groups.map((n,g)=>Array.from({length:n},()=>{
+      const angle=360*i++/size;
+      return `<g transform="rotate(${angle}) translate(0 -86)">
+        <rect x="-15" y="-15" width="30" height="30" rx="9" fill="currentColor"/>
+        <text transform="rotate(${-angle})" y="5" fill="#0c0c0d" font-size="15">${'ABC'[g]}</text>
+      </g>`;
+    }).join('')).join('');
+    return `<svg viewBox="-108 -108 216 216" text-anchor="middle" focusable="false">
+      <circle r="61" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M -61 0 A61 61 0 0 1 61 0" fill="none" class="spark"/>
+      <text y="-17" fill="currentColor" font-size="11" letter-spacing="2">TABLE</text>
+      <text y="24" fill="currentColor" font-size="42" font-weight="500">${index+1}</text>${seats}</svg>`;
+  }
+  function update() {
+    const valid=players.validity.valid;
+    $('plan').hidden=true;
+    $('floor').hidden=!valid;
+    $('minus').disabled=valid && players.valueAsNumber===6;
+    $('plus').disabled=valid && players.valueAsNumber===24;
+    $('limit').textContent=valid?'Count the players only. The host sits out.':'Enter a whole number from 6 to 24, excluding the host.';
+    $('limit').classList.toggle('error',!valid);
+    if(!valid) {
+      $('kit-print').textContent='Print 10 single-sided US Letter sheets per table from the purchased kit.';
+      return;
+    }
+    const p=chosen(), n=p.tables.length;
+    $('diagram').className='room size'+n;
+    $('diagram').innerHTML=p.tables.map(table).join('');
+    const sums=p.tables.map(t=>t.reduce((a,b)=>a+b));
+    const split=sums.every(x=>x===sums[0]) ? sums[0]+' players each' : sums.join(' + ')+' players';
+    $('layout').textContent=n+' '+plural(n)+' · '+split;
+    $('kit-print').textContent=`For ${p.players} players plus one host, print ${p.kitSheets} single-sided US Letter sheets from the paid kit. Use one 10-page packet per table.`;
+    $('kit-time').textContent=p.minutes===30 ?
+      'Aim for 2 minutes to open, 18 to solve, 5 to pool evidence and 5 for the reveal and debrief.' :
+      'Aim for 2 minutes to open, 28 to solve, 5 to pool evidence and 10 for the reveal and debrief.';
+  }
+  function handout(idx) {
+    const page=document.createElement('section');
+    page.className='handout';
+    page.innerHTML=`<p class="label">Table ${idx+1} · After Infinity</p><h2>Find the missing coat</h2>
+      <p>A guest at the ball lost their coat ticket. Which of these tickets belongs to the guest? Keep all four together in the middle of the table.</p>
+      <div class="tickets">${Array.from(document.querySelectorAll('[data-ticket]'),button=>'<div>'+button.innerHTML+'</div>').join('')}</div>
+      <p>Give one slip to each group. Decide which tickets your clue rules out before you compare notes. Find the only ticket that fits all three clues.</p>
+      <p>For the next round, pick a different ticket in secret. Write three new clues on scrap paper, then trade with another group or table.</p>
+      <p class="label">Fold and tear along the dotted lines</p>`;
+    Array.from($('hints').children).forEach((li,i)=>{
+      const slip=document.createElement('div');
+      slip.className='slip';
+      slip.textContent='Table '+(idx+1)+'   /   Group '+'ABC'[i]+'     ·     '+li.textContent;
+      page.append(slip);
+    });
+    return page;
+  }
+  function render(p) {
+    $('result').textContent=`${p.players} players · ${p.minutes} minutes`;
+    $('supply').textContent=`${p.tables.length} ${plural(p.tables.length)} and one host. Print ${p.freeSheets} single-sided sheets for the free game. Keep the first sheet and give each table one of the remaining sheets.`;
+    $('seats').innerHTML=p.tables.map((groups,i)=>`<tr><th scope="row">${i+1}</th>${groups.map(n=>'<td>'+n+'</td>').join('')}</tr>`).join('');
+    let start=0;
+    $('agenda').innerHTML=p.agenda.map(([duration,title,details])=>{
+      const at=start;
+      start+=duration;
+      return `<li><span>${at}–${start} min</span><div><strong>${title}</strong><br>${details}</div></li>`;
+    }).join('');
+    $('handouts').replaceChildren(...p.tables.map((_,i)=>handout(i)));
+    $('plan').hidden=false;
+  }
+  function step(direction) {
+    const n=players.valueAsNumber;
+    players.value=Number.isFinite(n)?Math.max(6,Math.min(24,Math.round(n)+direction)):12;
+    update();
+  }
+  $('minus').onclick=()=>step(-1);
+  $('plus').onclick=()=>step(1);
+  form.addEventListener('input',update);
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!form.reportValidity()) return;
+    render(chosen());
+    signal('plan');
+    $('result').focus({preventScroll:true});
+    $('plan').scrollIntoView({block:'start'});
+  });
+  $('change').onclick=e=>{
+    e.preventDefault();
+    players.focus();
+    form.scrollIntoView({block:'center'});
+  };
+  $('print').onclick=()=>{signal('print');window.print();};
+  let restorePreview=false;
+  window.addEventListener('beforeprint',()=>{
+    restorePreview=$('plan').hidden;
+    if(players.validity.valid) render(chosen());
+  });
+  window.addEventListener('afterprint',()=>{
+    if(restorePreview) $('plan').hidden=true;
+    restorePreview=false;
+  });
+  const feedback={
+    42:'The swan is a bird, but 2 is smaller than 4. Try again.',
+    57:'The wren is a bird, but 57 is odd. Try again.',
+    28:'The number fits both clues, but a lily is a flower. Try again.',
+    68:'You found it. Ticket 68 is even, the dove is a bird and 8 is larger than 6.'
+  };
+  document.querySelectorAll('[data-ticket]').forEach(button=>{
+    button.onclick=()=>{
+      signal('sample');
+      const number=button.dataset.ticket;
+      document.querySelectorAll('[data-ticket]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+      $('reply').textContent=feedback[number];
+      if(number==='68') signal('solve');
+    };
+  });
+  form.hidden=false;
+  update();
+  window.addEventListener('pageshow',()=>{if($('plan').hidden) update();});
+})(function makePlan(players, minutes) {
+  if (!Number.isInteger(players) || players<6 || players>24 || ![30,45].includes(minutes)) throw RangeError('Invalid meeting');
+  const count=players<=7 ? 1 : players<=12 ? 2 : players<=18 ? 3 : 4;
+  const groups={4:[1,1,2],5:[1,2,2],6:[2,2,2],7:[3,2,2]};
+  const tables=Array.from({length:count},(_,i)=>groups[Math.floor(players/count)+(i<players%count?1:0)]);
+  const longer=minutes===45;
+  const swap=count===1 ? 'Trade puzzles with the next group at your table.' : 'Pass your sheet to the next table. The last table passes to the first.';
+  const agenda=[
+    [3,'Set the scene','A guest lost a coat ticket at the ball. Which ticket belongs to them? Give each group one folded clue. Keep it private until everyone has looked at the tickets.'],
+    [5,'Find the coat','Have each group name a ticket its clue rules out. Share all three clues, agree on one ticket and explain why it works.'],
+    [longer?13:8,'Write a new case',(count===1?'Each group':'Each table')+' secretly picks another ticket. Write three new clues on scrap paper. Describe the numbers or the seals without naming the ticket. Check that only one fits.'],
+    [longer?12:7,'Trade cases',swap+' Solve the new case. If two tickets fit, ask for a tighter clue. Then have the writers explain their solution.'],
+    [longer?12:7,'Compare notes','Ask which detail changed someone’s mind. Where did sharing a clue help? Pick one thing the team can do to share information sooner at work.']
+  ];
+  return {players,minutes,tables,freeSheets:count+1,kitSheets:count*10,agenda};
+});</script>
+</body>
+</html>

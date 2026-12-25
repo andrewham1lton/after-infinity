@@ -29,6 +29,12 @@
     try { fetch(to, { method: "POST", body, keepalive: true, mode: "no-cors" }); } catch {}
   };
   send({ e: inside ? "view" : "land" });
+  if (location.pathname.replace(/index\.html$/, "") === "/team-building-planner/") {
+    const milestones = new Set(["plan","sample","solve","print"]);
+    document.addEventListener("planner-step", ({detail}) => {
+      if (milestones.delete(detail)) send({ e: detail });
+    });
+  }
   document.addEventListener("click", (event) => {
     const link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[data-app], a[data-etsy]');
     if (!link) return;
