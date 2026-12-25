@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free team building planner for 6–24 players · After Infinity</title>
-<meta name="description" content="Plan a 30 or 45 minute team building activity for work. Get a seating chart, host agenda and printable mystery game for 6–24 players and one host.">
+<title>Free Printable Team Building Game for Work | 6–24 Players</title>
+<meta name="description" content="Run a 30- or 45-minute office mystery. Enter your headcount for a seating plan, timed host agenda and printable game sheets. No signup or acting required.">
 <link rel="canonical" href="https://afterinfinityapps.com/team-building-planner/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free team building planner · After Infinity">
-<meta property="og:description" content="A printable office mystery, seating plan and host agenda for 6–24 players.">
+<meta property="og:title" content="Free Printable Team Building Game for Work | 6–24 Players">
+<meta property="og:description" content="Run a 30- or 45-minute office mystery. Enter your headcount for a seating plan, timed host agenda and printable game sheets. No signup or acting required.">
 <meta property="og:url" content="https://afterinfinityapps.com/team-building-planner/">
 <meta property="og:image" content="https://afterinfinityapps.com/share.png">
 <link rel="icon" href="/icon.png">
@@ -167,17 +167,82 @@ footer{padding-block:32px 64px;display:flex;align-items:center;justify-content:s
  .handout .label:not(:first-child){margin:28pt 0 8pt}
  .slip{border-top:1pt dashed;padding:22pt 0;font-size:13pt}
 }
+.art{display:block;width:min(100%,435px);margin:auto;overflow:visible}
+.jump{display:grid;gap:2px;margin-top:1.2em}
+.jump a{padding:8px 0;text-underline-offset:5px;width:fit-content}
+.jump span{display:inline-block;color:var(--mute);font-size:.85em;margin-right:15px;font-variant-numeric:tabular-nums}
+.run,.sheet,.help,.related,.example{padding-block:clamp(42px,6vw,86px);border-top:1px solid #464340}
+.run,.sheet,.related,.example{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,88px)}
+.run,.sheet{scroll-margin-top:15px}
+.schedule{padding:0;list-style:none}
+.schedule li{display:grid;grid-template-columns:6em 1fr;gap:8px}
+.schedule li+li{margin-top:22px}
+.schedule span{font-variant-numeric:tabular-nums;color:var(--mute)}
+.schedule strong{display:block}
+.related h3{margin-top:0}
+.related .link{display:block;width:fit-content}
+.related .shop-link,.related .link,.run .link,.work .note{margin-top:14px}
+.run .actions .link{margin-top:0}
+.sheet{background:var(--ink);color:var(--dark);--mute:#58564e;padding-inline:var(--pad);margin-inline:calc(-1 * var(--pad))}
+.sheet h3{margin-top:27px}
+.sheet table{width:100%;margin-bottom:0;table-layout:fixed}
+.sheet th{height:42px}
+.sheet th:first-child{width:4em}
+.sheet td{border-left:1px solid #ada99f}
+.sheet select{display:block;width:100%;min-height:44px;border:0;background:transparent;color:inherit;color-scheme:light;text-align:center;font:inherit}
+.sheet ol{padding-left:1.3em}
+.sheet li{padding-left:8px;margin-block:14px}
+.try{margin-top:36px}
+.try [role=group]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.try button{border:1px solid;padding:12px 0;border-radius:4px}
+.try button:is(:hover,[aria-pressed=true]){background:var(--dark);color:var(--ink)}
+.try button:focus-visible{outline-color:var(--dark)}
+#feedback{min-height:3em;margin-top:1em}
+details{border-bottom:1px solid #464340}
+details p{margin-bottom:20px;max-width:66ch}
+summary{font-size:1.2em;cursor:pointer;padding:16px 0}
+summary::marker{color:var(--ember)}
+@media(prefers-reduced-motion:no-preference){
+ .dial .hand{transform-origin:0 0;transition:transform .7s cubic-bezier(.21,.67,.22,1)}
+ .work:is(:focus-within,:hover) .hand{transform:rotate(180deg)}
+ .seal{transition:transform .25s ease-out}
+ .work:is(:focus-within,:hover) .seal{transform:translateY(-5px)}
+}
+@media(max-width:860px){
+ .run,.sheet,.related,.example{grid-template-columns:1fr;gap:28px}
+ .art{width:min(60%,275px)}
+}
+@media(max-width:480px){
+ .schedule li{grid-template-columns:1fr;gap:2px}
+ .sheet h3{margin-top:8px}
+ .jump a{font-size:1rem}
+}
+@media print{
+ .related,.example,.help,.try,.run a,.sheet select{display:none!important}
+ .run,.sheet{display:block;border:0;margin:0;padding:0;background:white;color:black;font-size:13pt}
+ .run:has(~ .run.chosen),.run.chosen~.run{display:none}
+ .run+.run:not(.chosen){break-before:page}
+ .schedule{margin-top:22pt}
+ .schedule li{grid-template-columns:72pt 1fr}
+ .schedule li+li{margin-top:14pt}
+ .schedule span,.sheet caption,.sheet .label{color:black}
+ .sheet table{margin:12pt 0}
+ .sheet th{height:22pt}
+ .sheet h3{margin-top:20pt}
+ .sheet li{margin-block:6pt}
+ .sheet .paper-only{margin-top:24pt}
+}
 </style>
-<script src="/count.js?planner=1" defer></script>
+<script src="/count.js?planner=2" defer></script>
 </head>
 <body>
 <header><a class="brand" href="/" aria-label="After Infinity home"><span></span></a></header>
 <main>
   <section class="work" aria-labelledby="title">
     <div>
-      <p class="label">Free printable activity</p>
-      <h1 id="title">Team building<br>planner</h1>
-      <p class="intro">Run an office mystery with 6–24 players and one host. Get a seating plan, timed agenda and a game to print.</p>
+      <p class="label">Free printable mystery · 6–24 players</p>
+      <h1 id="title">Team building game for work</h1>
+      <p class="intro">Plan a 30- or 45-minute office mystery for 6–24 players and one host. Get a seating plan, a timed agenda and a game to print. No signup or acting needed.</p>
       <form id="settings" hidden>
         <div class="choices">
           <div>
@@ -258,6 +323,12 @@ footer{padding-block:32px 64px;display:flex;align-items:center;justify-content:s
       <noscript><details><summary>Check your answer</summary>68 is even, the dove is a bird, and 8 is larger than 6.</details></noscript>
     </div>
   </section>
+  <section class="example">
+    <div><p class="label">Example plan</p><h2>12 players in 30 minutes</h2></div>
+    <div><p>Seat six at each of two tables. Print three pages – one host sheet and one game per table. Give each pair a different clue.</p>
+    <p>Spend eight minutes introducing and solving the coat puzzle. Give teams eight minutes to write their own, seven to swap and solve, and seven to discuss which clue changed their minds.</p>
+    <p>Short on time? Try <a href="/team-building-planner/printable-office-mystery/">a printable office mystery for 10–15 minutes</a>.</p></div>
+  </section>
   <section id="kit" aria-labelledby="kit-title">
     <div>
       <p class="label">Optional full mystery</p>
@@ -274,8 +345,15 @@ footer{padding-block:32px 64px;display:flex;align-items:center;justify-content:s
       <p class="note">The free printout above contains the coat game only.</p>
     </div>
   </section>
+
+<nav class="related" aria-label="More team activities">
+    <div><h3>Planning a staff meeting?</h3><p>Pick a goal and print a timed agenda for your next half hour.</p>
+    <a class="link" href="/team-building-planner/30-minute-staff-meeting/">30-minute staff meeting activities →</a></div>
+    <div><h3>Have just a few minutes?</h3><p>Follow six clues to find a key with a small group.</p>
+      <a class="link" href="/team-building-planner/printable-office-mystery/">Printable office mystery game →</a></div>
+  </nav>
 </main>
-<footer><a class="link" href="/#mysteries">← All printable mysteries</a><p>Counts are anonymous. Your headcount and ticket choices stay on this page.</p></footer>
+<footer><a class="link" href="/#mysteries">← All printable mysteries</a><p>Anonymous counts only. Your choices stay on this page.</p></footer>
 <script>(function mount(makePlan) {
   const $=id=>document.getElementById(id);
   const players=$('players'), form=$('settings');
