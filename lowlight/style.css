@@ -1,0 +1,63 @@
+:root {
+  --black: #000000;
+  --raised: #111210;
+  --line: #252822;
+  --text: #B1B4A4;
+  --quiet: #83877A;
+  --mark: #8FAE5B;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--black); }
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--text);
+  font: 400 18px/1.55 "IBM Plex Sans Condensed", "Archivo Narrow", "Helvetica Neue", sans-serif;
+}
+main { max-width: 640px; padding: 40px 24px 80px; }
+header a { color: var(--text); text-decoration: none; font: 500 22px/1.2 "Besley", Georgia, serif; }
+nav { display: flex; gap: 24px; margin: 12px 0 48px; }
+a { color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+nav a { color: var(--quiet); }
+h1 { font: 400 34px/1.2 "Besley", Georgia, serif; margin: 0 0 8px; }
+h2 { font: 500 21px/1.3 "Besley", Georgia, serif; margin: 40px 0 8px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+.quiet { color: var(--quiet); }
+.short { border-left: 3px solid var(--mark); padding-left: 16px; margin: 24px 0 8px; }
+h3 { font: 500 18px/1.4 "IBM Plex Sans Condensed", "Archivo Narrow", sans-serif; margin: 24px 0 4px; }
+ol { margin: 0 0 12px; padding-left: 24px; }
+li { margin-bottom: 6px; }
+.guides li { margin-bottom: 10px; }
+.store { margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+.scroll { overflow-x: auto; margin: 16px 0 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+th { font-weight: 500; color: var(--quiet); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.diary td { height: 44px; min-width: 64px; }
+form { margin: 16px 0 12px; }
+label { display: block; color: var(--quiet); margin: 16px 0 4px; }
+input, select {
+  font: 400 20px/1.2 "Besley", Georgia, serif;
+  color: var(--text);
+  background: var(--black);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 10px 12px;
+  min-height: 48px;
+  width: 100%;
+  max-width: 280px;
+}
+input:focus, select:focus { outline: 1px solid var(--mark); outline-offset: 0; }
+.answer { font: 400 26px/1.3 "Besley", Georgia, serif; color: var(--text); margin: 16px 0 4px; }
+.answer b { font-weight: 500; }
+@media print {
+  html, body { background: none; color: #000; }
+  nav, .store, .noprint { display: none; }
+  main { max-width: none; padding: 0; }
+  a { color: #000; }
+  th, td { border-bottom: 1px solid #000; color: #000; }
+  th { color: #000; }
+}

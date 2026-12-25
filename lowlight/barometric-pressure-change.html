@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barometric Pressure Change Calculator (24-Hour, hPa or inHg)</title>
+<meta name="description" content="Enter two readings from the same place, 24 hours apart. See how far pressure rose or fell in hPa and inHg, or try the example without entering data.">
+<link rel="canonical" href="https://afterinfinityapps.com/lowlight/barometric-pressure-change.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Barometric Pressure Change Calculator (24-Hour, hPa or inHg)">
+<meta property="og:description" content="Enter two readings from the same place, 24 hours apart. See how far pressure rose or fell in hPa and inHg, or try the example without entering data.">
+<meta property="og:url" content="https://afterinfinityapps.com/lowlight/barometric-pressure-change.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+main{padding-top:20px}nav{margin-bottom:20px}h1{font-size:30px}#diary p{margin:4px 0}
+#compare {padding:18px;background:var(--raised);border:1px solid var(--line);border-radius:14px}
+#compare label {color:var(--text);margin-top:0}
+#compare input,#compare select {max-width:none;border-color:#505744;border-radius:7px}
+#compare .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+#compare output {display:block;color:var(--mark);font:24px/1.3 Georgia,serif}
+#compare button {background:none;color:inherit;border:0;text-decoration:underline;padding:10px 0;font:inherit;min-height:44px}
+#compare p {font-size:16px;margin:4px 0 0}
+#diary {margin:22px 0 8px}
+#diary a {display:inline-block;color:var(--mark);padding:10px 0}
+#diary .store {margin:0;padding:0;border:0}
+</style>
+<script src="/count.js" defer></script>
+</head>
+<body>
+<main>
+  <header><a href="./">LowLight</a></header>
+  <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <h1>24-hour pressure change calculator</h1>
+<p>How fast is barometric pressure changing? A fall of 5 hPa (about 0.15 inHg) in a day counts as dropping in LowLight.</p>
+
+<form id="compare" hidden autocomplete="off">
+<label for="units">Pressure unit</label>
+<select id="units"><option value="hPa">hPa / millibars</option><option value="inHg">inHg</option></select>
+<div class="pair">
+<div><label for="past">24 hours ago</label><input id="past" inputmode="decimal" maxlength="9" placeholder="1014"></div>
+<div><label for="now">Now</label><input id="now" inputmode="decimal" maxlength="9" placeholder="1007"></div>
+</div>
+<output for="past now units" aria-live="polite"></output>
+<button type="button">Use example readings</button>
+<p>Use the same source and location. Readings stay on this device.</p>
+</form>
+<script>
+(() => {
+  const form = document.querySelector('#compare');
+  const [past, now] = form.querySelectorAll('input');
+  const units = form.querySelector('select');
+  const result = form.querySelector('output');
+  const factor = 0.0295299830714;
+  function calculate() {
+    const readings = [past, now].map(input => input.value.trim().replace(',', '.'));
+    const inches = units.value === 'inHg';
+    const scale = inches ? factor : 1;
+    if (readings.some(s => !s)) return 'Enter both readings to compare.';
+    if (readings.some(s => !/^\d+(?:\.\d{1,4})?$/.test(s) || +s / scale < 250 || +s / scale > 1150))
+      return 'Check your units and enter two air pressure readings.';
+    const delta = (Number(readings[1]) - Number(readings[0])) / scale;
+    const trend = delta <= -5 ? 'Dropping' : delta >= 5 ? 'Rising' : 'Steady';
+    if (delta === 0) return 'Steady · No change in 24 hours';
+    const sign = delta < 0 ? '−' : '+';
+    function format(n, places) {
+      const rounded = Math.abs(n).toFixed(places);
+      return Number(rounded) ? sign + rounded : (n < 0 ? 'fall under ' : 'rise under ') + (10 ** -places).toFixed(places);
+    }
+    const pair = [format(delta,2) + ' hPa', format(delta * factor,3) + ' inHg'];
+    return trend + ' · ' + (inches ? pair.reverse() : pair).join(' / ');
+  }
+  function update() { result.textContent = calculate(); }
+  function reset() {
+    past.value = now.value = '';
+    [past.placeholder, now.placeholder] = units.value === 'hPa' ? ['1014','1007'] : ['29.94','29.74'];
+    update();
+  }
+  form.addEventListener('submit', e => e.preventDefault());
+  units.addEventListener('change', reset);
+  form.addEventListener('input', update);
+  form.querySelector('button').addEventListener('click', () => {
+    past.value = past.placeholder;
+    now.value = now.placeholder;
+    update();
+  });
+  reset();
+  form.hidden = false;
+})();
+</script>
+
+<div id="diary"><strong>Tracking migraines?</strong>
+<p>LowLight can save the pressure change when you log a migraine. Requires location access and weather data.</p>
+<p class="store" data-ct="site-pressure-change"><a href="https://apps.apple.com/app/apple-store/id6837884798?pt=128607626&amp;ct=site-pressure-change&amp;mt=8">Get LowLight on the App Store</a></p>
+<p class="store"><a href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.lowlight&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-pressure-change" data-app="6837884798">Get LowLight on Google Play</a></p></div><h2>Reading the change</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Change in 24 hours</th><th class="num">inHg</th><th>What it usually means</th></tr></thead>
+    <tbody>
+      <tr><td>Within 1 hPa either way</td><td class="num">within 0.03</td><td>Flat. Settled weather, or a lull.</td></tr>
+      <tr><td>A fall of 1 to 4 hPa</td><td class="num">0.03 to 0.12</td><td>An ordinary day-to-day drift.</td></tr>
+      <tr><td>A fall of 5 hPa or more</td><td class="num">0.15 or more</td><td>A clear fall. Often a low-pressure system or a front on the way, with cloud, wind or rain.</td></tr>
+      <tr><td>A fall of 10 hPa or more</td><td class="num">0.30 or more</td><td>A steep fall. Usually a deepening storm.</td></tr>
+      <tr><td>A rise of 5 hPa or more</td><td class="num">0.15 or more</td><td>A clear rise. Often clearing weather behind a front, or high pressure building.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>These bands are a rule of thumb, not an official scale. Pressure also wobbles by a hPa or two over a normal day on its own, highest around mid-morning and late evening, which is one reason to compare the same hour on two days.</p>
+
+  <h2>How to calculate the change</h2><p>Subtract yesterday’s reading from today’s at the same hour. For example, 1007 minus 1014 is −7 hPa, a drop of about 0.21 inHg.</p><h2>What does hPa mean?</h2><p>hPa stands for hectopascal. One hPa is one millibar. Use the <a href="hpa-inhg-converter.html">converter</a> for a single reading.</p>
+  <p>LowLight says pressure is <strong>dropping</strong> when it has fallen 5 hPa (0.15 inHg) or more in 24 hours, <strong>rising</strong> when it has gone up by that much, and <strong>steady</strong> for anything between. It is a description of the weather, nothing more.</p>
+
+  <h2>Things that make the number look wrong</h2>
+  <ul>
+    <li><strong>Sea-level versus station pressure.</strong> Weather services adjust readings to sea level so that towns at different heights compare. A barometer in your house reads lower the higher you live, by roughly 1 hPa for every 8 metres near sea level. Compare like with like. See <a href="pressure-weather-terms.html">pressure terms explained</a>.</li>
+    <li><strong>Travel.</strong> If you drove up a hill or flew, the weather report for your new place is not a 24-hour change of the air around you. Note the trip in your diary.</li>
+    <li><strong>Units.</strong> A fall of 0.15 inHg is the same as about 5 hPa. The <a href="hpa-inhg-converter.html">hPa and inHg converter</a> does the sums.</li>
+  </ul>
+
+  <h2>Pressure in a migraine diary</h2>
+  <p>Many people who get migraines write the weather into their diary, and pressure is the easiest part of it to put a number on. Noting the reading and its 24-hour change on each attack lets you look back later at what the air was doing on your attack days and on your clear days, and bring that to your doctor. A diary records the weather alongside your attacks; it cannot say what caused any one of them.</p>
+
+  <p class="quiet">LowLight is a personal diary. Check with your doctor about your care.</p>
+</main>
+<script data-utility-campaign>(function utilityCampaigns(doc, search, resolve = bioSource) {
+  const source = resolve(search, doc.referrer);
+  if (!['tiktok','youtube','instagram','facebook'].includes(source)) return;
+  for (const link of doc.querySelectorAll('a[href]')) {
+    const url = new URL(link.href);
+    if (url.origin === 'https://apps.apple.com' && url.searchParams.get('pt') === '128607626') {
+      url.searchParams.set('ct',source+'-bio');
+    } else if (url.origin === 'https://play.google.com' && url.pathname === '/store/apps/details') {
+      const ref = new URLSearchParams(url.searchParams.get('referrer'));
+      if (ref.get('utm_source') !== 'afterinfinityapps.com') continue;
+      ref.set('utm_campaign',source+'-bio');
+      url.searchParams.set('referrer',ref.toString());
+    } else continue;
+    link.href=url.href;
+  }
+})(document,location.search,function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+});</script>
+</body>
+</html>
