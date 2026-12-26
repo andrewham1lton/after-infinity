@@ -80,6 +80,10 @@ th { text-align: left; font-weight: 400; color: var(--faded); padding: 2px 0 4px
 td { padding: 2px 0; vertical-align: baseline; }
 tbody th { color: var(--ink); padding: 2px 0; vertical-align: baseline; }
 th.fig, td.fig { text-align: right; padding-left: 10px; white-space: nowrap; }
+@media (max-width: 360px) {
+  th.fig, td.fig { padding-left: 4px; }
+  th.fig { white-space: normal; }
+}
 .fits { border: 1.5px solid var(--ink); padding: 14px 16px 4px; margin: 8px 0 0; }
 a.store { display: inline-block; border: 1.5px solid var(--ink); padding: 8px 14px; font-weight: 700; text-decoration: none; }
 a.store:hover, a.store:focus-visible { text-decoration: underline; }
