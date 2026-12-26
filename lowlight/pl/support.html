@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -85,10 +89,68 @@
   <section class="top">
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/d9/4f/2cd94fdd-e9fc-33d0-8e51-f0a1b31e9f77/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">LowLight</a>
     <h1>Pomoc techniczna</h1>
-    <p>Poniższe wskazówki dotyczą iPhone’a i iPada. <a href="../support.html" hreflang="en">Pomoc dla Androida (po angielsku)</a></p>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Jak zapisać napad migreny?</h2>
+      <p>Od wersji 1.3 możesz wybrać „Zacznij teraz”, żeby od razu zapisać godzinę rozpoczęcia napadu. Nie musisz oceniać bólu.</p>
+      <p>Jeśli chcesz podać godzinę i natężenie bólu od razu, wybierz „Zapisz migrenę”, zaznacz liczbę od 1 do 10 i stuknij „Zapisz i odpocznij”. Notatkę lub ocenę możesz dodać później w sekcji „Szczegóły” albo w historii.</p>
+    </section>
+    <section class="topic">
+      <h2>Co oznacza „Pogoda niedostępna”?</h2>
+      <p>Wpis został zapisany. Aplikacja nie mogła pobrać danych pogodowych. Sprawdź połączenie z internetem. W ustawieniach Androida wybierz Aplikacje › LowLight › Uprawnienia › Lokalizacja.</p>
+      <p>Jeśli chcesz korzystać z danych pogodowych, wybierz w LowLight „Pokaż ciśnienie” i zezwól na przesyłanie przybliżonej lokalizacji do MET Norway. Możesz prowadzić dziennik bez udostępniania lokalizacji.</p>
+    </section>
+    <section class="topic">
+      <h2>Gdzie znajdę prognozę ciśnienia?</h2>
+      <p>Od wersji 1.3 stuknij odczyt ciśnienia na ekranie głównym albo wybierz „Prognoza” obok pozycji „Pogoda” w ustawieniach LowLight.</p>
+      <p>Na początku zobaczysz prognozę na 72 godziny. Wybierz 7 dni, aby zobaczyć cały tydzień. Punkty na wykresie pojawiają się co 6 godzin. Przerwa oznacza brak danych. Prognoza jest bezpłatna i działa również bez alertów.</p>
+    </section>
+    <section class="topic">
+      <h2>Jak włączyć alerty?</h2>
+      <p>W ustawieniach LowLight włącz „Alert ciśnienia”. Zezwól na powiadomienia i dostęp do lokalizacji. Wybierz spadek o 3, 6 lub 9 hPa w ciągu 6, 12 lub 24 godzin.</p>
+      <p>LowLight planuje najwyżej jeden alert dziennie między 8:00 a 17:00 czasu lokalnego. Wstrzymuje alerty podczas napadu i przez godzinę po nim. Dostarczenie alertu zależy od prognozy oraz ustawień powiadomień i pracy w tle w Androidzie.</p>
+    </section>
+    <section class="topic">
+      <h2>Dlaczego po aktualizacji nie ma alertów?</h2>
+      <p>Przy pierwszym uruchomieniu po aktualizacji z wersji starszej niż 1.3 LowLight wyłącza wcześniejsze alerty i usuwa zapisaną lokalizację. W ustawieniach wybierz „Pokaż ciśnienie”, zdecyduj o udostępnieniu lokalizacji i ponownie włącz alerty. Nie wymaga to wersji Pro.</p>
+    </section>
+    <section class="topic">
+      <h2>Jak znaleźć lub usunąć wpis?</h2>
+      <p>Wybierz Historia › Wcześniejsze wpisy i stuknij datę. Aby usunąć wpis, wybierz „Usuń ten wpis” i potwierdź. Jeśli zmienisz zdanie, wybierz „Zostaw”.</p>
+      <p>Od wersji 1.3 wszystkie wpisy możesz bezpłatnie przeglądać i usuwać. Wyszukiwanie i edycja obejmują bezpłatnie ostatnie 30 dni, a w LowLight Pro cały dziennik. Po zakończeniu subskrypcji wpisy pozostają na urządzeniu.</p>
+    </section>
+    <section class="topic">
+      <h2>Jak wyeksportować dziennik?</h2>
+      <p>Wybierz Wzorce › Moje podsumowanie. Stuknij „Udostępnij PDF”, aby przygotować stronę do wydruku, lub „Udostępnij CSV”, aby otworzyć dane w arkuszu kalkulacyjnym.</p>
+      <p>Od wersji 1.3 podsumowanie ostatnich 30 dni jest bezpłatne. LowLight Pro obejmuje też 90 lub 365 dni. Opcja „Udostępnij wszystkie wpisy jako CSV” pozwala bezpłatnie wyeksportować cały dziennik, w tym trwający napad.</p>
+    </section>
+    <section class="topic">
+      <h2>Jak przywrócić zakup lub anulować subskrypcję?</h2>
+      <p>Sprawdź, czy w Google Play używasz tego samego konta Google co przy zakupie. W ustawieniach LowLight wybierz „Przywróć zakupy”.</p>
+      <p>Aby anulować subskrypcję, wybierz „Zarządzaj” obok LowLight Pro w ustawieniach aplikacji lub otwórz subskrypcje w Google Play. Zwroty obsługuje Google Play.</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=pl">Subskrypcje w Google Play</a></p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Jak uzyskać zwrot środków</a></p>
+    </section>
+    <section class="topic">
+      <h2>Jak zmienić ustawienia prywatności?</h2>
+      <p>Dziennik jest przechowywany na urządzeniu. Gdy alerty są włączone, LowLight sprawdza pogodę także w tle. Aby przestać udostępniać lokalizację, wybierz w LowLight Ustawienia › Prywatność › Pogoda.</p>
+      <p>Opcja „Udostępniaj statystyki użycia” jest domyślnie wyłączona. Możesz ją zmienić w ustawieniach.</p>
+    </section>
+    <section class="topic">
+      <h2>Kontakt z pomocą techniczną</h2>
+      <p>Napisz, co się stało. Podaj wersję aplikacji, numer kompilacji i wersję Androida. Nie wysyłaj wpisów z dziennika ani danych karty.</p>
+      <p>LowLight to osobisty dziennik. W sprawach dotyczących zdrowia skonsultuj się z lekarzem.</p>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone i iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Historia</h2>
       <p>Dodawaj, czytaj i usuwaj bezpłatnie. Szukaj i edytuj w ostatnich 30 dniach.</p>
@@ -123,6 +185,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">LowLight</a></li>
