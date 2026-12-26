@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,58 @@
     <h1>Ajuda e suporte</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Downloads</h2>
+      <p>Na primeira vez que você escolhe uma gravação Premium, precisa de internet para baixá-la do Google Play. Depois, dá para ouvir sem conexão. Se o download travar, confira a conexão e o espaço livre e selecione a gravação novamente.</p>
+    </section>
+    <section class="topic">
+      <h2>Binaural</h2>
+      <p>Fones de ouvido são recomendados para batidas binaurais.</p>
+      <p>Tocando a versão para alto-falante. Com fones de ouvido, você ouve a batida binaural.</p>
+      <p>O Áudio Mono está ativado, então as batidas binaurais não funcionam. Tocando a versão isocrônica.</p>
+    </section>
+    <section class="topic">
+      <h2>Fones de ouvido desconectados</h2>
+      <p>Pausado para nada tocar em voz alta.</p>
+    </section>
+    <section class="topic">
+      <h2>Tocar com outros áudios</h2>
+      <p>Podcasts ou músicas continuam tocando, mas os controles da Tela Bloqueada ficam ocultos.</p>
+    </section>
+    <section class="topic">
+      <h2>Armazenamento insuficiente</h2>
+      <p>Libere espaço e tente de novo.</p>
+    </section>
+    <section class="topic">
+      <h2>Antes de ouvir</h2>
+      <p>Não ouça enquanto dirige ou opera máquinas.</p>
+      <p>Se você tem epilepsia, histórico de convulsões ou marca-passo, consulte um médico antes.</p>
+      <p>Pare se sentir tontura ou desconforto.</p>
+      <p>Mantenha o volume moderado.</p>
+    </section>
+    <section class="topic">
+      <h2>Como restaurar uma compra?</h2>
+      <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
+      <p>Ajustes › Premium › Restaurar compras</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Gerenciar ou cancelar assinaturas</h2>
+      <p>Ajustes › Gerenciar assinatura</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-BR">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Contato</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone e iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Binaural</h2>
       <p>Fones de ouvido são recomendados para batidas binaurais.</p>
@@ -125,6 +180,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Quiet Hours</a></li>

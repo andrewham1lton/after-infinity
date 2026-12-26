@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,72 @@
     <h1>Ajuda e suporte</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Backup e restauração</h2>
+      <p>Com a versão 1.6 ou posterior e a mesma moeda nos dois celulares, abra Ajustes › Backup e restauração › Salvar backup. Guarde o arquivo em um local privado.</p>
+      <p>No celular de destino, faça uma cópia dos dados atuais antes de continuar. A restauração substitui os dados locais. Toque em “Restaurar backup” e confira a data e as quantidades antes de confirmar. O arquivo não transfere compras.</p>
+    </section>
+    <section class="topic">
+      <h2>Despensa</h2>
+      <p>Adicione algo que você usa para assar, do jeito que você compra. Todas as receitas são calculadas com estes preços.</p>
+    </section>
+    <section class="topic">
+      <h2>Gramas por xícara</h2>
+      <p>Só é preciso quando uma receita mede isto em xícaras ou colheres.</p>
+      <p>Não há valor padrão para este nome. Digite os gramas por xícara, ou deixe em branco e meça pelo peso.</p>
+    </section>
+    <section class="topic">
+      <h2>Valor por hora</h2>
+      <p>O custo de mão de obra de cada receita usa este valor.</p>
+    </section>
+    <section class="topic">
+      <h2>Custos indiretos</h2>
+      <p>Somado a cada receita, como uma porcentagem dos ingredientes e da mão de obra.</p>
+    </section>
+    <section class="topic">
+      <h2>Margem desejada</h2>
+      <p>Receitas novas começam com esta margem. Cada receita pode ter a sua.</p>
+    </section>
+    <section class="topic">
+      <h2>Escanear cupom fiscal</h2>
+      <p>Dough Math lê o cupom fiscal com a câmera para atualizar os preços da sua despensa. A foto é lida neste dispositivo e não fica salva.</p>
+      <p>Atualizar preços pelo cupom fiscal faz parte do Dough Math Pro.</p>
+    </section>
+    <section class="topic">
+      <h2>Colar preços</h2>
+      <p>Linhas com nome, tamanho, unidade e preço.</p>
+    </section>
+    <section class="topic">
+      <h2>Compartilhar orçamento</h2>
+      <p>Adicione um pedido para calcular o preço com suas receitas e enviar um orçamento ao cliente.</p>
+    </section>
+    <section class="topic">
+      <h2>Enviar diagnóstico</h2>
+      <p>Só erros, com a data e a versão do app. Nada de clientes, pedidos ou receitas.</p>
+    </section>
+    <section class="topic">
+      <h2>Como restaurar uma compra?</h2>
+      <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
+      <p>Ajustes › Ver planos Pro › Restaurar compras</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Gerenciar ou cancelar assinaturas</h2>
+      <p>Ajustes › Gerenciar assinatura</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-BR">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Contato</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone e iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Despensa</h2>
       <p>Adicione algo que você usa para assar, do jeito que você compra. Todas as receitas são calculadas com estes preços.</p>
@@ -139,6 +208,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Dough Math</a></li>

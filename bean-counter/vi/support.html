@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,45 @@
     <h1>Trợ giúp và hỗ trợ</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Chuyển bộ đếm sang điện thoại mới</h2>
+      <p>Các thiết bị Android không tự đồng bộ với nhau. Ứng dụng lưu bản sao hằng ngày trên máy trong 14 ngày gần nhất. Để lưu tệp riêng, chọn Cài đặt › Lưu tệp sao lưu.</p>
+      <p>Trên máy mới, chọn Cài đặt › Khôi phục từ bản sao lưu › Chọn tệp… Bạn cũng có thể dùng tệp để chuyển giữa iPhone và Android. Kiểm tra số đếm trước khi xóa dữ liệu trên máy cũ.</p>
+    </section>
+    <section class="topic">
+      <h2>Đếm từ màn hình chính</h2>
+      <p>Chọn “Thêm vào màn hình chính” trong trình đơn của bộ đếm, thêm tiện ích Bean Counter vào màn hình chính hoặc thêm ô đếm vào phần Cài đặt nhanh.</p>
+    </section>
+    <section class="topic">
+      <h2>Giảm</h2>
+      <p>Đếm một bước theo hướng ngược lại.</p>
+    </section>
+    <section class="topic">
+      <h2>Đã xóa gần đây</h2>
+      <p>Bộ đếm đã xóa được giữ 30 ngày trong Cài đặt › Đã xóa gần đây.</p>
+    </section>
+    <section class="topic">
+      <h2>Bean Counter Pro</h2>
+      <p>Mua một lần. Không cần gói đăng ký.</p>
+    </section>
+    <section class="topic">
+      <h2>Cách khôi phục giao dịch mua</h2>
+      <p>Trong Google Play, chọn đúng tài khoản Google đã dùng để mua. Sau đó, mở ứng dụng và chọn theo thứ tự sau.</p>
+      <p>Cài đặt › Khôi phục giao dịch mua</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=vi">Cách yêu cầu Google Play hoàn tiền</a></p>
+    </section>
+    <section class="topic">
+      <h2>Hỗ trợ</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone và iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Giảm</h2>
       <p>Đếm một bước theo hướng ngược lại.</p>
@@ -122,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Bean Counter</a></li>

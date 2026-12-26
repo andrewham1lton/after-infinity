@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,50 @@
     <h1>ความช่วยเหลือและการสนับสนุน</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>บันทึกความคืบหน้าและแชร์ภาพ</h2>
+      <p>ความคืบหน้าจะบันทึกในเครื่องโดยไม่ซิงค์อัตโนมัติ การลบแอปอาจทำให้ข้อมูลหาย หากเปิดการสำรองข้อมูลของ Android ไว้ คุณจะย้ายความคืบหน้าไปยังเครื่องใหม่ผ่านบัญชี Google ได้</p>
+      <p>เมื่อระบายสีเสร็จ ให้แตะ “แชร์” แล้วเลือกแอปรูปภาพหรือไฟล์</p>
+    </section>
+    <section class="topic">
+      <h2>โฆษณาและความเป็นส่วนตัว</h2>
+      <p>แตะเครื่องหมายคำถามเพื่อเปิดหน้าช่วยเหลือ หากมีเมนู “ตัวเลือกความเป็นส่วนตัว” ในภูมิภาคของคุณ ให้แตะเพื่อเปลี่ยนตัวเลือก คุณกู้คืนการซื้อเพื่อลบโฆษณาได้จากหน้าช่วยเหลือเดียวกัน</p>
+    </section>
+    <section class="topic">
+      <h2>ความคืบหน้า</h2>
+      <p>เลิกทำการแตะใดก็ได้ ความคืบหน้าบันทึกขณะระบาย คุณจึงออกได้ทุกเมื่อ</p>
+    </section>
+    <section class="topic">
+      <h2>ระบายได้ทุกที่</h2>
+      <p>คุณไม่ต้องเลือกสีก่อน สีที่เลือกเพียงเน้นตำแหน่งที่ใช้สีนั้น แตะที่อื่นแล้วจานสีจะเปลี่ยนตาม</p>
+    </section>
+    <section class="topic">
+      <h2>ค้นหา</h2>
+      <p>ค้นหาจะนำบริเวณที่ยังไม่ระบายเข้ามาใกล้ โดยเริ่มจากสีที่เลือก</p>
+    </section>
+    <section class="topic">
+      <h2>นำโฆษณาออก</h2>
+      <p>หลังจากระบายเสร็จภาพแรก โฆษณาอาจปรากฏเมื่อแตะเสร็จสิ้น แต่จะไม่ปรากฏขณะระบายสี</p>
+      <p>โฆษณาจะปรากฏหลังระบายภาพเสร็จเท่านั้น จ่ายครั้งเดียวเพื่อเอาออกถาวร</p>
+    </section>
+    <section class="topic">
+      <h2>วิธีกู้คืนการซื้อ</h2>
+      <p>ใน Google Play ให้เลือกบัญชี Google ที่ใช้ซื้อ แล้วกลับไปที่แอปและแตะตามลำดับนี้</p>
+      <p>? › กู้คืนการซื้อ</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=th">วิธีขอเงินคืนจาก Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>ติดต่อเรา</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone และ iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>ความคืบหน้า</h2>
       <p>เลิกทำการแตะใดก็ได้ ความคืบหน้าบันทึกขณะระบาย คุณจึงออกได้ทุกเมื่อ</p>
@@ -117,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Mild Vandalism</a></li>

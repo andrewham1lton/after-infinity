@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,45 @@
     <h1>帮助与支持</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>如何将计数器转到新手机？</h2>
+      <p>Android 设备之间不会自动同步。应用在本机保留最近 14 天的每日备份。要另存文件，请选择“设置”›“存储备份文件”。</p>
+      <p>在新手机上选择“设置”›“从备份恢复”›“选择文件…”。也可以通过文件在 iPhone 和 Android 之间转移数据。清除旧手机前，请先核对计数。</p>
+    </section>
+    <section class="topic">
+      <h2>如何在主屏幕上计数？</h2>
+      <p>在计数器菜单中选择“添加到主屏幕”。也可以在主屏幕上添加 Bean Counter 微件，或在快捷设置中添加计数图块。</p>
+    </section>
+    <section class="topic">
+      <h2>减少</h2>
+      <p>向相反方向计数一步。</p>
+    </section>
+    <section class="topic">
+      <h2>最近删除</h2>
+      <p>删除的计数器会在“设置 › 最近删除”中保留 30 天。</p>
+    </section>
+    <section class="topic">
+      <h2>Bean Counter Pro</h2>
+      <p>一次性购买，无需订阅。</p>
+    </section>
+    <section class="topic">
+      <h2>如何恢复购买？</h2>
+      <p>在 Google Play 中切换到购买时使用的 Google 账号，然后回到应用，依次点按以下选项。</p>
+      <p>设置 › 恢复购买</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-CN">如何向 Google Play 申请退款</a></p>
+    </section>
+    <section class="topic">
+      <h2>支持</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone 和 iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>减少</h2>
       <p>向相反方向计数一步。</p>
@@ -122,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Bean Counter</a></li>

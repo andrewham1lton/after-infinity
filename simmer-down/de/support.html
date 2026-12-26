@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,57 @@
     <h1>Hilfe und Support</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Eine Fingerkuppe auf der Kamera</h2>
+      <p>Leg eine Fingerkuppe auf die Rückkamera, neben das Licht. Lege den Finger locker über Linse und Licht. Wenn sich die Stelle zu warm anfühlt, mach eine Pause.</p>
+      <p>Falls die Kamera gesperrt ist, prüfe unter Android die Kameraberechtigung für Simmer Down. Ohne Kamera kannst du die Atemübung freihändig machen.</p>
+    </section>
+    <section class="topic">
+      <h2>Puls wird gesucht</h2>
+      <p>Etwas Licht dringt ein. Bedecke die Kamera ganz mit deinem Finger.</p>
+      <p>Es gab nicht genug gleichmäßige Schläge, um diese Session zu bewerten. Leichter aufzulegen hilft oft.</p>
+    </section>
+    <section class="topic">
+      <h2>Freihändig</h2>
+      <p>Kein Finger nötig. Leg dein Smartphone ab, schließ die Augen, wenn du magst, und folge dem sanften Tippen: einmal, wenn ein Einatmen beginnt, und einmal, wenn du ausatmest.</p>
+    </section>
+    <section class="topic">
+      <h2>Neue Sessions</h2>
+      <p>Jede Session beginnt mit diesem Tempo und dieser Länge. Du kannst beides vor dem Beginn noch ändern.</p>
+    </section>
+    <section class="topic">
+      <h2>Verlauf</h2>
+      <p>Sessions unter einer Minute werden nicht im Verlauf gespeichert.</p>
+    </section>
+    <section class="topic plain">
+      <p>Simmer Down erkennt deinen Puls im Licht, das durch deine Fingerkuppe scheint, und braucht dafür die Kamera. Das Bild wird auf diesem Gerät ausgewertet und nie gespeichert oder gesendet.</p>
+    </section>
+    <section class="topic plain">
+      <p>Simmer Down ist für Entspannung und Atemübungen gedacht. Es ist kein Medizinprodukt.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie stelle ich einen Kauf wieder her?</h2>
+      <p>Wähle bei Google Play das Google-Konto aus, mit dem du den Kauf getätigt hast. Öffne dann die App und folge diesem Pfad.</p>
+      <p>Einstellungen › Käufe wiederherstellen</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=de">Erstattung bei Google Play beantragen</a></p>
+    </section>
+    <section class="topic">
+      <h2>Abos verwalten oder kündigen</h2>
+      <p>Einstellungen › Abo verwalten</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=de">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Support</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone und iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Eine Fingerkuppe auf der Kamera</h2>
       <p>Leg die Kuppe deines Zeigefingers auf die obere Kamera, neben das Licht.</p>
@@ -125,6 +179,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Simmer Down</a></li>

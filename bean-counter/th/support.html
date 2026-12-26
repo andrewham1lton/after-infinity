@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,45 @@
     <h1>ความช่วยเหลือและการสนับสนุน</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>ย้ายตัวนับไปยังเครื่องใหม่</h2>
+      <p>Android ไม่ซิงค์ตัวนับระหว่างเครื่องโดยอัตโนมัติ แอปเก็บข้อมูลสำรองรายวันไว้ในเครื่องย้อนหลัง 14 วัน หากต้องการแยกเก็บเป็นไฟล์ ให้เลือก การตั้งค่า › บันทึกไฟล์ข้อมูลสำรอง</p>
+      <p>ในเครื่องใหม่ เลือก การตั้งค่า › กู้คืนจากข้อมูลสำรอง › เลือกไฟล์… ไฟล์นี้ใช้ย้ายข้อมูลระหว่าง Android กับ iPhone ได้ ตรวจสอบยอดนับก่อนลบข้อมูลในเครื่องเดิม</p>
+    </section>
+    <section class="topic">
+      <h2>นับจากหน้าจอหลัก</h2>
+      <p>เลือก “เพิ่มลงในหน้าจอหลัก” ในเมนูตัวนับ หรือเพิ่มวิดเจ็ต Bean Counter ลงในหน้าจอหลัก หรือเพิ่มไทล์นับในการตั้งค่าด่วน</p>
+    </section>
+    <section class="topic">
+      <h2>ลด</h2>
+      <p>นับหนึ่งขั้นในทิศทางตรงกันข้าม</p>
+    </section>
+    <section class="topic">
+      <h2>ที่ลบล่าสุด</h2>
+      <p>ตัวนับที่ลบจะอยู่ใน การตั้งค่า › ที่ลบล่าสุด เป็นเวลา 30 วัน</p>
+    </section>
+    <section class="topic">
+      <h2>Bean Counter Pro</h2>
+      <p>ซื้อครั้ง⁠เดียว ไม่มีการสมัครสมาชิก</p>
+    </section>
+    <section class="topic">
+      <h2>วิธีกู้คืนการซื้อ</h2>
+      <p>ใน Google Play ให้เลือกบัญชี Google ที่ใช้ซื้อ แล้วกลับไปที่แอปและแตะตามลำดับนี้</p>
+      <p>การตั้งค่า › กู้คืนการซื้อ</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=th">วิธีขอเงินคืนจาก Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>ความช่วยเหลือ</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone และ iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>ลด</h2>
       <p>นับหนึ่งขั้นในทิศทางตรงกันข้าม</p>
@@ -122,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Bean Counter</a></li>

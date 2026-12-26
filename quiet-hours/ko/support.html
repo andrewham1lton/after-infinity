@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,58 @@
     <h1>도움말 및 지원</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>다운로드</h2>
+      <p>프리미엄 사운드를 처음 선택하면 Google Play에서 다운로드하므로 인터넷 연결이 필요합니다. 다운로드한 뒤에는 오프라인에서 들을 수 있습니다. 다운로드가 멈추면 인터넷 연결과 저장 공간을 확인하고 사운드를 다시 선택하세요.</p>
+    </section>
+    <section class="topic">
+      <h2>바이노럴</h2>
+      <p>바이노럴 비트는 헤드폰으로 듣는 것을 권장합니다.</p>
+      <p>스피커 버전을 재생 중입니다. 바이노럴 비트는 헤드폰으로 들을 수 있습니다.</p>
+      <p>모노 오디오가 켜져 있어 바이노럴 비트가 작동하지 않습니다. 대신 아이소크로닉 버전을 재생합니다.</p>
+    </section>
+    <section class="topic">
+      <h2>헤드폰 연결 해제됨</h2>
+      <p>소리가 밖으로 나가지 않도록 일시 정지했습니다.</p>
+    </section>
+    <section class="topic">
+      <h2>다른 오디오와 함께 재생</h2>
+      <p>팟캐스트나 음악은 계속 재생되지만 잠금 화면 컨트롤은 숨겨집니다.</p>
+    </section>
+    <section class="topic">
+      <h2>저장 공간 부족</h2>
+      <p>저장 공간을 확보한 다음 다시 시도하세요.</p>
+    </section>
+    <section class="topic">
+      <h2>듣기 전에</h2>
+      <p>운전 중이거나 기계를 조작하는 중에는 듣지 마세요.</p>
+      <p>뇌전증이 있거나 발작 병력이 있거나 심박 조율기를 사용 중이라면 먼저 의사와 상담하세요.</p>
+      <p>어지럽거나 불편하면 중단하세요.</p>
+      <p>볼륨은 적당하게 유지하세요.</p>
+    </section>
+    <section class="topic">
+      <h2>구매를 복원하려면 어떻게 하나요?</h2>
+      <p>Google Play에서 구매할 때 사용한 Google 계정을 선택하세요. 앱으로 돌아가 다음 순서대로 누르세요.</p>
+      <p>설정 › 프리미엄 › 구매 복원</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ko">Google Play 환불 요청 방법</a></p>
+    </section>
+    <section class="topic">
+      <h2>정기 결제 관리 또는 취소</h2>
+      <p>설정 › 구독 관리</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=ko">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>문의</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone 및 iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>바이노럴</h2>
       <p>바이노럴 비트는 헤드폰으로 듣는 것을 권장합니다.</p>
@@ -125,6 +180,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Quiet Hours</a></li>

@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,72 @@
     <h1>도움말 및 지원</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>백업 및 복원</h2>
+      <p>두 휴대전화 모두 버전 1.6 이상이고 통화가 같아야 합니다. 설정 › 백업 및 복원 › 백업 저장 메뉴에서 파일을 저장하고 안전하게 보관하세요.</p>
+      <p>복원하면 대상 기기의 기존 데이터가 교체되므로 먼저 별도로 백업하세요. ‘백업 복원’을 선택한 뒤 날짜와 항목 수를 확인하고 진행하세요. 구매 내역은 파일로 이전되지 않습니다.</p>
+    </section>
+    <section class="topic">
+      <h2>팬트리</h2>
+      <p>사용하는 재료 하나를 구매하는 단위 그대로 추가하세요. 모든 레시피 원가는 이 가격으로 계산됩니다.</p>
+    </section>
+    <section class="topic">
+      <h2>컵당 그램</h2>
+      <p>레시피에서 컵이나 스푼으로 계량할 때만 필요합니다.</p>
+      <p>이 이름의 프리셋이 없습니다. 컵당 그램을 입력하거나, 비워 두고 무게로 계량하세요.</p>
+    </section>
+    <section class="topic">
+      <h2>시급</h2>
+      <p>모든 레시피의 인건비에 이 시급이 적용됩니다.</p>
+    </section>
+    <section class="topic">
+      <h2>간접비</h2>
+      <p>재료비와 인건비에 대한 비율로 모든 레시피에 더해집니다.</p>
+    </section>
+    <section class="topic">
+      <h2>목표 마진율</h2>
+      <p>새 레시피는 이 마진율로 시작합니다. 레시피마다 따로 정할 수 있습니다.</p>
+    </section>
+    <section class="topic">
+      <h2>영수증 스캔</h2>
+      <p>Dough Math는 카메라로 영수증을 읽어 팬트리 가격을 업데이트합니다. 사진은 이 기기에서 읽으며 보관하지 않습니다.</p>
+      <p>영수증으로 가격을 업데이트하는 기능은 Dough Math Pro에 포함됩니다.</p>
+    </section>
+    <section class="topic">
+      <h2>가격 붙여넣기</h2>
+      <p>이름, 크기, 단위, 가격으로 된 행.</p>
+    </section>
+    <section class="topic">
+      <h2>견적서 공유</h2>
+      <p>주문을 추가하면 레시피로 가격을 계산하고 고객에게 견적서를 보낼 수 있습니다.</p>
+    </section>
+    <section class="topic">
+      <h2>진단 정보 보내기</h2>
+      <p>오류만 날짜, 앱 버전과 함께 기록합니다. 고객, 주문, 레시피 내용은 담기지 않습니다.</p>
+    </section>
+    <section class="topic">
+      <h2>구매를 복원하려면 어떻게 하나요?</h2>
+      <p>Google Play에서 구매할 때 사용한 Google 계정을 선택하세요. 앱으로 돌아가 다음 순서대로 누르세요.</p>
+      <p>설정 › Pro 플랜 보기 › 구입 항목 복원</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ko">Google Play 환불 요청 방법</a></p>
+    </section>
+    <section class="topic">
+      <h2>정기 결제 관리 또는 취소</h2>
+      <p>설정 › 구독 관리</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=ko">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>문의</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone 및 iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>팬트리</h2>
       <p>사용하는 재료 하나를 구매하는 단위 그대로 추가하세요. 모든 레시피 원가는 이 가격으로 계산됩니다.</p>
@@ -139,6 +208,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Dough Math</a></li>

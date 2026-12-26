@@ -69,6 +69,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -85,7 +89,18 @@
     <h1>說明與支援</h1>
   </section>
 
-  <div class="topics">
+  <section id="android">
+    <h2>Android</h2>
+    <div class="topics">
+    <section class="topic">
+      <h2>換手機時如何移轉資料？</h2>
+      <p>Screed 1.1 沒有同步功能。請在設定 Android 新手機時移轉應用程式資料，或還原包含此應用程式的裝置備份。清除舊手機之前，請先在新手機上確認工程資料。</p>
+    </section>
+    <section class="topic">
+      <h2>SlabFinch 2.0 的 Google Drive 同步功能</h2>
+      <p>請在兩部裝置上使用相同的 Google Drive 帳戶，並在「已儲存的結果」開啟同步。請用書籤儲存計算結果，最近的結果不會自動同步。開啟同步會將本機清單傳送至所選帳戶。</p>
+      <p>Pro 版可在「工程」另外開啟同步，只儲存你選擇的版本。價目表、報價單存檔和商家資料會保留在裝置上。開啟副本後請核對價格。</p>
+    </section>
     <section class="topic">
       <h2>計算</h2>
       <p>結果為估算值，並列出預留的損耗量。訂購前請再確認尺寸。</p>
@@ -104,10 +119,22 @@
       <p>價格取自你的價目表。改一項，所有工程都會跟著更新。</p>
     </section>
     <section class="topic">
+      <h2>如何回復購買項目？</h2>
+      <p>在 Google Play 切換至購買時使用的 Google 帳戶，然後回到應用程式，依序輕觸以下選項。</p>
+      <p>設定 › 回復購買項目</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-TW">如何向 Google Play 申請退款</a></p>
+    </section>
+    <section class="topic">
+      <h2>管理或取消訂閱</h2>
+      <p>設定 › 管理訂閱</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=zh-TW">Google Play</a></p>
+    </section>
+    <section class="topic">
       <h2>聯絡我們</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </section>
 
   <ul class="more">
     <li><a href="./">SlabFinch</a></li>

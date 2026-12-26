@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,50 @@
     <h1>Ajuda e suporte</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Como guardar meu progresso e compartilhar a imagem?</h2>
+      <p>O progresso fica no aparelho, sem sincronização automática. Desinstalar o app pode apagar seu progresso. Se o backup do Android estiver ativo, você pode transferir o progresso para o novo celular pela Conta do Google.</p>
+      <p>Ao terminar a imagem, toque em “Compartilhar” e escolha o app de fotos ou de arquivos.</p>
+    </section>
+    <section class="topic">
+      <h2>Anúncios e privacidade</h2>
+      <p>Abra a ajuda pelo ponto de interrogação. Se “Opções de privacidade” aparecer na sua região, toque nessa opção para mudar suas escolhas. Para recuperar a compra que remove anúncios, use a opção de restauração nessa mesma tela.</p>
+    </section>
+    <section class="topic">
+      <h2>Progresso</h2>
+      <p>Desfaça qualquer toque. Seu progresso é salvo enquanto você colore, então pode sair quando quiser.</p>
+    </section>
+    <section class="topic">
+      <h2>Colorir em qualquer lugar</h2>
+      <p>Você nunca precisa escolher uma cor primeiro. A cor selecionada só destaca onde ela aparece; toque em qualquer outra área e a paleta acompanha.</p>
+    </section>
+    <section class="topic">
+      <h2>Encontrar</h2>
+      <p>Encontrar traz uma área não colorida para perto, começando pela cor selecionada.</p>
+    </section>
+    <section class="topic">
+      <h2>Remover Anúncios</h2>
+      <p>Após concluir a primeira imagem, um anúncio pode aparecer ao tocar em Concluído. Nunca enquanto você colore.</p>
+      <p>Os anúncios só aparecem depois de imagens concluídas. Pague uma vez para removê-los para sempre.</p>
+    </section>
+    <section class="topic">
+      <h2>Como restaurar uma compra?</h2>
+      <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
+      <p>? › Restaurar Compra</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Contato</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone e iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Progresso</h2>
       <p>Desfaça qualquer toque. Seu progresso é salvo enquanto você colore, então pode sair quando quiser.</p>
@@ -117,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Mild Vandalism</a></li>

@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,72 @@
     <h1>Aiuto e assistenza</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Backup e ripristino</h2>
+      <p>Se entrambi i telefoni hanno la versione 1.6 o successiva e usano la stessa valuta, apri Impostazioni › Backup e ripristino › Salva backup. Conserva il file in un luogo sicuro.</p>
+      <p>Sul telefono di destinazione salva prima una copia dei dati presenti, perché il ripristino li sostituisce. Scegli «Ripristina backup» e controlla la data e i conteggi prima di confermare. Il file non trasferisce gli acquisti.</p>
+    </section>
+    <section class="topic">
+      <h2>Dispensa</h2>
+      <p>Aggiungi un ingrediente che usi, come lo compri. Ogni ricetta è calcolata da questi prezzi.</p>
+    </section>
+    <section class="topic">
+      <h2>Grammi per tazza</h2>
+      <p>Serve solo se una ricetta lo misura in tazze o cucchiai.</p>
+      <p>Nessun valore predefinito per questo nome. Inserisci i grammi per tazza, o lascia vuoto e misuralo a peso.</p>
+    </section>
+    <section class="topic">
+      <h2>Tariffa oraria</h2>
+      <p>Il costo della manodopera di ogni ricetta usa questa tariffa.</p>
+    </section>
+    <section class="topic">
+      <h2>Spese generali</h2>
+      <p>Aggiunte a ogni ricetta, come percentuale di ingredienti e manodopera.</p>
+    </section>
+    <section class="topic">
+      <h2>Margine obiettivo</h2>
+      <p>Le nuove ricette partono da questo margine. Ogni ricetta può averne uno suo.</p>
+    </section>
+    <section class="topic">
+      <h2>Scansiona uno scontrino</h2>
+      <p>Dough Math legge uno scontrino con la fotocamera per aggiornare i prezzi della tua dispensa. La foto viene letta su questo dispositivo e non viene conservata.</p>
+      <p>Aggiornare i prezzi da uno scontrino fa parte di Dough Math Pro.</p>
+    </section>
+    <section class="topic">
+      <h2>Incolla prezzi</h2>
+      <p>Righe con nome, quantità, unità e prezzo.</p>
+    </section>
+    <section class="topic">
+      <h2>Condividi preventivo</h2>
+      <p>Aggiungi un ordine per calcolarne il prezzo dalle tue ricette e inviare un preventivo al cliente.</p>
+    </section>
+    <section class="topic">
+      <h2>Invia diagnostica</h2>
+      <p>Solo gli errori, con la data e la versione dell'app. Nessun cliente, ordine o ricetta.</p>
+    </section>
+    <section class="topic">
+      <h2>Come ripristino un acquisto?</h2>
+      <p>In Google Play seleziona l’Account Google usato per l’acquisto. Torna nell’app e segui questo percorso.</p>
+      <p>Impostazioni › Vedi i piani Pro › Ripristina acquisti</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=it">Come richiedere un rimborso su Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Gestisci o annulla gli abbonamenti</h2>
+      <p>Impostazioni › Gestisci abbonamento</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=it">Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Contatti</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone e iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Dispensa</h2>
       <p>Aggiungi un ingrediente che usi, come lo compri. Ogni ricetta è calcolata da questi prezzi.</p>
@@ -139,6 +208,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Dough Math</a></li>

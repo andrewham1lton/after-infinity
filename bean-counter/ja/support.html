@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,45 @@
     <h1>ヘルプとサポート</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>別の端末にカウンターを移すには？</h2>
+      <p>Android では端末間の自動同期はありません。直近14日分のバックアップが端末内に保存されます。別の場所に保存するには「設定」›「バックアップファイルを保存」を選びます。</p>
+      <p>新しい端末で「設定」›「バックアップから復元」›「ファイルを選択…」を選びます。ファイルは iPhone と Android の間でも使えます。古い端末を消去する前に件数を確認してください。</p>
+    </section>
+    <section class="topic">
+      <h2>ホーム画面から数えるには？</h2>
+      <p>カウンターのメニューで「ホーム画面に追加」を選びます。ホーム画面にウィジェットを追加するか、クイック設定にカウント用のタイルを追加することもできます。</p>
+    </section>
+    <section class="topic">
+      <h2>減らす</h2>
+      <p>逆方向に1ステップカウントします。</p>
+    </section>
+    <section class="topic">
+      <h2>最近削除した項目</h2>
+      <p>削除したカウンターは「設定」›「最近削除した項目」に30日間残ります。</p>
+    </section>
+    <section class="topic">
+      <h2>Bean Counter Pro</h2>
+      <p>買い切り。サブスクリプションなし。</p>
+    </section>
+    <section class="topic">
+      <h2>購入を復元するには？</h2>
+      <p>Google Play で購入時と同じ Google アカウントに切り替え、アプリで次の順にタップします。</p>
+      <p>設定 › 購入を復元</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play で払い戻しを申請する方法</a></p>
+    </section>
+    <section class="topic">
+      <h2>サポート</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone・iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>減らす</h2>
       <p>逆方向に1ステップカウントします。</p>
@@ -122,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Bean Counter</a></li>

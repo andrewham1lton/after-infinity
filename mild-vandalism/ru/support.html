@@ -70,6 +70,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -86,7 +90,50 @@
     <h1>Помощь и поддержка</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Как сохранить прогресс и поделиться рисунком?</h2>
+      <p>Прогресс хранится на устройстве без автоматической синхронизации. При удалении приложения можно потерять рисунки. Если включено резервное копирование Android, перенесите прогресс на новый телефон через аккаунт Google.</p>
+      <p>Закончив рисунок, нажмите «Поделиться» и выберите приложение для фотографий или файлов.</p>
+    </section>
+    <section class="topic">
+      <h2>Реклама и конфиденциальность</h2>
+      <p>Откройте справку, нажав на знак вопроса. Если в вашем регионе доступен пункт «Настройки конфиденциальности», там можно изменить свой выбор. Восстановить покупку для отключения рекламы можно на том же экране справки.</p>
+    </section>
+    <section class="topic">
+      <h2>Прогресс</h2>
+      <p>Отменяйте любое касание. Прогресс сохраняется по ходу работы, так что можно выйти в любой момент.</p>
+    </section>
+    <section class="topic">
+      <h2>Раскрашивайте где угодно</h2>
+      <p>Выбирать цвет заранее не нужно. Выбранный цвет только подсвечивает свои участки; коснитесь другого участка, и палитра последует за вами.</p>
+    </section>
+    <section class="topic">
+      <h2>Найти</h2>
+      <p>«Найти» приближает нераскрашенный участок, начиная с выбранного цвета.</p>
+    </section>
+    <section class="topic">
+      <h2>Убрать Рекламу</h2>
+      <p>После первой готовой картинки при нажатии «Готово» иногда появляется реклама. Во время раскрашивания — никогда.</p>
+      <p>Реклама появляется только после готовых картинок. Заплатите один раз, чтобы убрать её навсегда.</p>
+    </section>
+    <section class="topic">
+      <h2>Как восстановить покупку?</h2>
+      <p>В Google Play выберите аккаунт Google, с которого вы совершили покупку. Вернитесь в приложение и выполните следующие действия.</p>
+      <p>? › Восстановить Покупку</p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ru">Как запросить возврат средств в Google Play</a></p>
+    </section>
+    <section class="topic">
+      <h2>Связаться с нами</h2>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone и iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Прогресс</h2>
       <p>Отменяйте любое касание. Прогресс сохраняется по ходу работы, так что можно выйти в любой момент.</p>
@@ -117,6 +164,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">Mild Vandalism</a></li>
