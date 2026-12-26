@@ -71,6 +71,10 @@
   .topic h2 + p { margin-top: 0; }
   .topic.plain p:first-child { margin-top: 0; color: var(--ink); }
   .note { color: var(--mute); }
+  details { margin-top: 24px; border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-size: 1.5rem; padding-block: 16px; }
+  details .topics { margin-top: 10px; padding-bottom: 20px; }
+  .topic a { overflow-wrap: anywhere; text-underline-offset: 4px; color: var(--ink); }
   @media (max-width: 700px) {
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
@@ -87,7 +91,66 @@
     <h1>Hilfe und Support</h1>
   </section>
 
-  <div class="topics">
+  <details id="android" name="platform">
+    <summary>Android</summary>
+    <div class="topics">
+    <section class="topic">
+      <h2>Wie trage ich eine Migräneattacke ein?</h2>
+      <p>Ab Version 1.3 speichert „Jetzt starten“ sofort die Startzeit. Du musst die Schmerzstärke dafür nicht angeben.</p>
+      <p>Um beides einzutragen, tippe auf „Migräne eintragen“, wähle die Uhrzeit und einen Wert von 1 bis 10 und tippe auf „Speichern &amp; ausruhen“. Ergänze Notizen oder die Schmerzstärke während der Attacke unter „Details“ oder später im Bereich „Verlauf“.</p>
+    </section>
+    <section class="topic">
+      <h2>Was bedeutet „Wetter nicht verfügbar“?</h2>
+      <p>Dein Eintrag wurde gespeichert. LowLight konnte die Wetterdaten nicht abrufen. Prüfe die Internetverbindung und öffne in den Android-Einstellungen Apps › LowLight › Berechtigungen › Standort.</p>
+      <p>Tippe in LowLight auf „Luftdruck anzeigen“, wenn du deinen ungefähren Standort für die Wetterabfrage an MET Norway senden möchtest. Das Tagebuch funktioniert auch ohne Standortfreigabe.</p>
+    </section>
+    <section class="topic">
+      <h2>Wo finde ich die Luftdruckvorhersage?</h2>
+      <p>Tippe ab Version 1.3 auf den Luftdruck auf der Startseite oder in den Einstellungen neben „Wetter“ auf „Luftdruck-Ausblick“.</p>
+      <p>Zuerst siehst du die nächsten 72 Stunden. Wähle 7 Tage für die ganze Woche. Die Punkte liegen sechs Stunden auseinander. Lücken bedeuten, dass für diesen Zeitraum keine Vorhersage vorliegt. Die Vorhersage ist auch ohne Hinweise kostenlos.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie aktiviere ich Hinweise?</h2>
+      <p>Aktiviere unter „Einstellungen“ die Option „Luftdruck-Hinweis“. Erlaube Benachrichtigungen und den Standortzugriff. Wähle einen Druckabfall von 3, 6 oder 9 hPa innerhalb von 6, 12 oder 24 Stunden.</p>
+      <p>LowLight plant höchstens einen Hinweis pro Tag zwischen 8 und 17 Uhr Ortszeit. Während einer Attacke und eine Stunde danach pausieren die Hinweise. Die Zustellung hängt von der Vorhersage und den Android-Einstellungen für Benachrichtigungen und Hintergrundaktivität ab.</p>
+    </section>
+    <section class="topic">
+      <h2>Warum fehlen nach dem Update Hinweise?</h2>
+      <p>Beim ersten Start nach einem Update von einer Version vor 1.3 deaktiviert LowLight frühere Hinweise und löscht den gespeicherten Standort. Tippe in den Einstellungen auf „Luftdruck anzeigen“. Wenn du der Standortfreigabe zustimmst, kannst du die Hinweise kostenlos wieder einschalten.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie finde oder lösche ich einen Eintrag?</h2>
+      <p>Öffne Verlauf › Ältere Einträge und wähle ein Datum. Tippe auf „Diesen Eintrag löschen“ und bestätige. Mit „Behalten“ bleibt der Eintrag erhalten.</p>
+      <p>Ab Version 1.3 kannst du alle Einträge kostenlos lesen und löschen. Suchen und Bearbeiten sind für die letzten 30 Tage kostenlos, mit LowLight Pro für das ganze Tagebuch. Auch nach Ablauf des Abos bleiben deine Einträge auf dem Gerät.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie exportiere ich mein Tagebuch?</h2>
+      <p>Öffne Muster › Meine Übersicht. Wähle „PDF teilen“ zum Ausdrucken oder „CSV teilen“ für eine Tabelle.</p>
+      <p>Ab Version 1.3 ist die Übersicht für 30 Tage kostenlos. Mit Pro kannst du auch 90 oder 365 Tage auswählen. „Alle Einträge als CSV teilen“ exportiert kostenlos das ganze Tagebuch, einschließlich einer laufenden Attacke.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie stelle ich Käufe wieder her oder kündige ein Abo?</h2>
+      <p>Verwende in Google Play dasselbe Google-Konto wie beim Kauf. Tippe in den Einstellungen von LowLight auf „Käufe wiederherstellen“.</p>
+      <p>Zum Kündigen tippe neben LowLight Pro auf „Verwalten“ oder öffne deine Abos bei Google Play. Erstattungen bearbeitet Google Play.</p>
+      <p><a href="https://play.google.com/store/account/subscriptions?hl=de">Abos bei Google Play</a></p>
+      <p><a href="https://support.google.com/googleplay/answer/2479637?hl=de">Erstattung bei Google Play beantragen</a></p>
+    </section>
+    <section class="topic">
+      <h2>Wie ändere ich meine Datenschutzeinstellungen?</h2>
+      <p>Dein Tagebuch bleibt auf dem Gerät. Bei aktiven Hinweisen ruft LowLight das Wetter auch im Hintergrund ab. Die Standortfreigabe beendest du unter Einstellungen › Datenschutz › Wetter.</p>
+      <p>„Nutzungsstatistiken teilen“ ist standardmäßig ausgeschaltet. Du kannst die Option in den Einstellungen ändern.</p>
+    </section>
+    <section class="topic">
+      <h2>Wie erreiche ich den Support?</h2>
+      <p>Beschreibe kurz, was passiert ist. Nenne die App-Version, die Build-Nummer und die Android-Version. Bitte sende keine Tagebucheinträge oder Kartendaten.</p>
+      <p>LowLight ist ein persönliches Tagebuch. Bei gesundheitlichen Fragen wende dich an deine Ärztin oder deinen Arzt.</p>
+      <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
+    </section>
+  </div>
+  </details>
+  <details id="ios" name="platform">
+    <summary>iPhone und iPad</summary>
+    <div class="topics">
     <section class="topic">
       <h2>Verlauf</h2>
       <p>Erfassen, Lesen und Löschen sind kostenlos. Suche und bearbeite Einträge der letzten 30 Tage.</p>
@@ -122,6 +185,7 @@
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
+  </details>
 
   <ul class="more">
     <li><a href="./">LowLight</a></li>
