@@ -40,10 +40,11 @@ body {
   font-variant-numeric: tabular-nums;
 }
 .counter { max-width: 600px; margin: 0 auto; padding: 24px 16px 64px; }
-nav { display: flex; gap: 20px; align-items: baseline; padding: 0 18px 14px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; padding: 0 18px 14px; }
 nav a { color: var(--counter-print); text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
 nav .name { font-weight: 700; margin-right: auto; }
+@media (max-width: 390px) { nav .name { flex-basis: 100%; } }
 .slot { height: 8px; background: var(--slot); }
 .slip { background: var(--paper); padding: 28px 18px 36px; }
 .tear {
