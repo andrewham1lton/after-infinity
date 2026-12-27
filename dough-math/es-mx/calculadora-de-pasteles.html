@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de precios de pasteles en pesos mexicanos | Dough Math</title>
+<meta name="description" content="Calcula cuánto cobrar por un pastel y por rebanada. Incluye ingredientes, mano de obra, empaque, gastos indirectos y el margen que elijas. Gratis y en pesos mexicanos.">
+<link rel="canonical" href="https://afterinfinityapps.com/dough-math/es-mx/calculadora-de-pasteles.html">
+<link rel="stylesheet" href="../style.css">
+<style>
+nav, footer { color: var(--counter-print); }
+nav .name { flex-basis: auto; }
+nav { justify-content: space-between; gap: 8px; }
+.calc fieldset { min-width: 0; }
+.line .fig { white-space: normal; max-width: 55%; }
+a.store { margin-bottom: 8px; }
+.field label, h1, h2, .fig, .big { overflow-wrap: anywhere; }
+.band .big { display: block; font-size: clamp(36px, 11vw, 68px); white-space: normal; line-height: 1.16; }
+.band { margin-bottom: 24px; }
+.hint:empty { display: none; }
+.field { margin-top: 14px; }
+button { font: inherit; color: inherit; background: transparent; border: 0; text-decoration: underline; cursor: pointer; padding: 10px 0; }
+.slip h1 { font-size: clamp(32px, 8vw, 54px); line-height: 1.05; }
+</style>
+<script src="/count.js" defer></script>
+</head>
+<body>
+<div class="counter">
+<nav><a class="name" href="./">Dough Math</a><span>México · MXN</span>
+</nav>
+<div class="slot"></div>
+<main class="slip">
+<h1>¿Cuánto cobrar por un pastel?</h1>
+<p class="lede">Prueba con este pastel de chocolate o cambia los datos por los tuyos. Todos los importes están en pesos mexicanos.</p>
+<section class="band" aria-live="polite">
+<p id="o-price-name"></p>
+<strong class="big" id="o-price"></strong>
+<p id="o-piece"></p>
+</section>
+<noscript>Activa JavaScript para calcular el precio o usa la fórmula del ejemplo.</noscript>
+<form class="calc" id="calc">
+<fieldset>
+<legend>Tu pastel</legend>
+<div class="field">
+<label for="ingredients">Ingredientes ($)</label>
+<input id="ingredients" value="85.90" inputmode="decimal" aria-describedby="h-ingredients">
+</div>
+<p class="hint" id="h-ingredients">Usa el punto para los centavos.</p>
+<div class="field">
+<label for="minutes">Tiempo (min)</label>
+<input id="minutes" value="45" inputmode="numeric" aria-describedby="h-minutes">
+</div>
+<p class="hint" id="h-minutes"></p>
+<div class="field">
+<label for="rate">Tu tarifa por hora ($)</label>
+<input id="rate" value="180" inputmode="decimal" aria-describedby="h-rate">
+</div>
+<p class="hint" id="h-rate"></p>
+<div class="field">
+<label for="packaging">Empaque ($)</label>
+<input id="packaging" value="18" inputmode="decimal" aria-describedby="h-packaging">
+</div>
+<p class="hint" id="h-packaging"></p>
+<div class="field">
+<label for="overhead">Gastos indirectos (%)</label>
+<input id="overhead" value="10" inputmode="decimal" aria-describedby="h-overhead">
+</div>
+<p class="hint" id="h-overhead">Se calculan sobre ingredientes y mano de obra.</p>
+<div class="field">
+<label for="margin">Margen deseado (%)</label>
+<input id="margin" value="50" inputmode="decimal" aria-describedby="h-margin">
+</div>
+<p class="hint" id="h-margin">Es la parte del precio que queda después de cubrir tus costos.</p>
+<div class="field">
+<label for="pieces">Porciones</label>
+<input id="pieces" value="12" inputmode="numeric" aria-describedby="h-pieces">
+</div>
+<p class="hint" id="h-pieces"></p>
+</fieldset>
+<button type="reset">Restablecer el ejemplo</button>
+</form>
+<h2>¿Cuánto te cuesta?</h2>
+<p class="line"><span>Ingredientes</span><span class="lead"></span><output class="fig" id="o-ing"></output></p>
+<p class="line"><span><span id="o-labor-name"></span><br><small id="o-labor-note"></small></span><span class="lead"></span><output class="fig" id="o-labor"></output></p>
+<p class="line"><span>Empaque</span><span class="lead"></span><output class="fig" id="o-pack"></output></p>
+<p class="line"><span><span id="o-oh-name"></span></span><span class="lead"></span><output class="fig" id="o-oh"></output></p>
+<p class="line"><span>Costo total</span><span class="lead"></span><output class="fig" id="o-total"></output></p>
+<p class="line"><strong>Precio sugerido</strong><span class="lead"></span><strong class="fig" id="repeat"></strong></p><p>Para calcular el precio, resta el margen del 100% y divide el costo entre el porcentaje restante. Si tu costo es de $260.99 y buscas un margen del 50%, divide $260.99 entre 0.50 para obtener $521.98.</p>
+<h2>¿Vas a cotizar otro pastel?</h2>
+<div class="fits"><p>Guarda tu receta en Dough Math. Si sube la mantequilla, cambia su precio una vez y se actualizará el costo de todas tus recetas. Los pedidos anteriores conservan el precio acordado.</p>
+<p><a class="store" href="https://apps.apple.com/mx/app/id6837884777?pt=128607626&amp;ct=site-pastel-mx&amp;mt=8">App Store</a> <a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.doughmath&amp;hl=es_MX&amp;gl=MX&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-pastel-mx" data-app="6837884777">Google Play</a></p>
+</div>
+</main>
+<div class="tear"></div>
+<footer>Los cálculos se hacen en este navegador. Tú decides el precio final.<nav><a href="support.html">Ayuda</a><a href="../privacy.html">Privacidad</a>
+</nav>
+</footer>
+</div>
+<script>
+(function () {
+  "use strict";
+  // The formulas of Dough Math's CostingCalculator (spec section 5), in whole cents with exact fractions.
+  var HUNDRED = BigInt(100);
+  var form = document.getElementById("calc");
+  var kinds = {
+    ingredients: "money", minutes: "whole", rate: "money", packaging: "money",
+    overhead: "percent", margin: "percent", pieces: "whole"
+  };
+  var problems = {
+    money: "Escribe un importe, por ejemplo 12.50.",
+    whole: "Escribe un número entero.",
+    percent: "Escribe un porcentaje válido."
+  };
+  var inputs = {}, hints = {};
+  Object.keys(kinds).forEach(function (id) {
+    inputs[id] = document.getElementById(id);
+    hints[id] = document.getElementById("h-" + id);
+    hints[id].setAttribute("data-hint", hints[id].textContent);
+  });
+  function show(id, text) {
+    document.getElementById(id).textContent = text;
+    if (id === "o-price") document.getElementById("repeat").textContent = text;
+  }
+
+  // A typed number as an exact fraction {num, den, places}; {num: 0} when blank; null when it isn't a number.
+  function parse(text, kind) {
+    if ((kind !== "money" && text.includes("$")) || (kind !== "percent" && text.includes("%"))) return null;
+    if (text.includes(",") && !/^[$ ]?\d{1,3}(,\d{3})+(\.\d+)?$/.test(text.trim())) return null;
+    var clean = text.trim().replace(/^\$/, "").replace(/%$/, "").replace(/,/g, "");
+    if (clean === "" && text.trim()) return null;
+    if (clean === "") {
+      return { num: BigInt(0), den: BigInt(1), places: 0, blank: true };
+    }
+    var match = /^(\d{0,9})(?:\.(\d{0,6}))?$/.exec(clean);
+    if (!match || (match[1] === "" && !match[2])) {
+      return null;
+    }
+    var decimals = match[2] || "";
+    if (kind === "whole" && /[1-9]/.test(decimals)) {
+      return null;
+    }
+    var den = BigInt(1);
+    for (var i = 0; i < decimals.length; i += 1) {
+      den *= BigInt(10);
+    }
+    return { num: BigInt((match[1] || "0") + decimals), den: den, places: decimals.length };
+  }
+  function nearest(num, den) {
+    return (BigInt(2) * num + den) / (BigInt(2) * den);
+  }
+  function roundUp(num, den) {
+    return (num + den - BigInt(1)) / den;
+  }
+  function dollars(cents) {
+    var text = cents.toString();
+    while (text.length < 3) {
+      text = "0" + text;
+    }
+    var whole = text.slice(0, -2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return "$" + whole + "." + text.slice(-2);
+  }
+  function percent(value) {
+    var text = value.num.toString();
+    if (value.places > 0) {
+      while (text.length <= value.places) {
+        text = "0" + text;
+      }
+      text = (text.slice(0, -value.places) + "." + text.slice(-value.places)).replace(/\.?0+$/, "");
+    }
+    return text + "%";
+  }
+
+  function update() {
+    var values = {}, broken = false;
+    Object.keys(kinds).forEach(function (id) {
+      var value = parse(inputs[id].value, kinds[id]);
+      if (value === null) {
+        broken = true;
+        inputs[id].setAttribute("aria-invalid", "true");
+        hints[id].textContent = problems[kinds[id]];
+        hints[id].className = "hint problem";
+      } else {
+        inputs[id].removeAttribute("aria-invalid");
+        hints[id].textContent = hints[id].getAttribute("data-hint");
+        hints[id].className = "hint";
+      }
+      values[id] = value;
+    });
+    if (broken) {
+      show("o-price-name", "Precio pendiente");
+      show("o-labor-name", "Mano de obra");
+      show("o-labor-note", "");
+      show("o-oh-name", "Gastos indirectos");
+      ["o-ing", "o-labor", "o-pack", "o-oh", "o-total", "o-price"].forEach(function (id) {
+        show(id, "?");
+      });
+      show("o-piece", "Revisa los datos marcados.");
+      return;
+    }
+
+    var ingredients = nearest(values.ingredients.num * HUNDRED, values.ingredients.den);
+    var minutes = values.minutes.num / values.minutes.den;
+    var labor = nearest(minutes * values.rate.num * HUNDRED, BigInt(60) * values.rate.den);
+    var packaging = nearest(values.packaging.num * HUNDRED, values.packaging.den);
+    var overhead = nearest((ingredients + labor) * values.overhead.num, values.overhead.den * HUNDRED);
+    var total = ingredients + labor + packaging + overhead;
+
+    var margin = values.margin;
+    var clamped = margin.num >= BigInt(95) * margin.den;
+    if (clamped) {
+      margin = { num: BigInt(949), den: BigInt(10), places: 1 };
+    }
+    var keep = HUNDRED * margin.den - margin.num;
+    var price = roundUp(total * HUNDRED * margin.den, keep);
+
+    show("o-ing", dollars(ingredients));
+    show("o-labor-name", "Mano de obra, " + minutes.toString() + " min");
+    show("o-labor-note", "A " + dollars(nearest(values.rate.num * HUNDRED, values.rate.den)) + " por hora");
+    show("o-labor", dollars(labor));
+    show("o-pack", dollars(packaging));
+    show("o-oh-name", "Gastos indirectos, " + percent(values.overhead));
+    show("o-oh", dollars(overhead));
+    show("o-total", dollars(total));
+    show("o-price-name", "Precio con " + percent(margin) + " de margen");
+    show("o-price", dollars(price));
+    if (clamped) {
+      hints.margin.textContent = "Se aplicó el límite de 94.9%.";
+    }
+
+    var pieces = values.pieces.num / values.pieces.den;
+    if (pieces > BigInt(0)) {
+      var each = roundUp(total * HUNDRED * margin.den, keep * pieces);
+      show("o-piece", dollars(each) + " por porción. Costo por porción de " +
+        dollars(nearest(total, pieces)) + ".");
+    } else {
+      show("o-piece", "Agrega las porciones para ver el precio de cada una.");
+    }
+  }
+
+  form.addEventListener("reset", () => setTimeout(update, 0));
+  form.addEventListener("input", update);
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+  });
+  update();
+})();
+</script>
+<script data-utility-campaign>(function utilityCampaigns(doc, search, resolve = bioSource) {
+  const source = resolve(search, doc.referrer);
+  if (!['tiktok','youtube','instagram','facebook'].includes(source)) return;
+  for (const link of doc.querySelectorAll('a[href]')) {
+    const url = new URL(link.href);
+    if (url.origin === 'https://apps.apple.com' && url.searchParams.get('pt') === '128607626') {
+      url.searchParams.set('ct',source+'-bio');
+    } else if (url.origin === 'https://play.google.com' && url.pathname === '/store/apps/details') {
+      const ref = new URLSearchParams(url.searchParams.get('referrer'));
+      if (ref.get('utm_source') !== 'afterinfinityapps.com') continue;
+      ref.set('utm_campaign',source+'-bio');
+      url.searchParams.set('referrer',ref.toString());
+    } else continue;
+    link.href=url.href;
+  }
+})(document,location.search,function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+});</script>
+</body>
+</html>
