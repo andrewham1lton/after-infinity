@@ -13,11 +13,31 @@
 <meta property="og:description" content="A free paced-breathing timer in your browser. Breathe at six breaths a minute, or set your own pace from 4.5 to 7 and how long each out-breath lasts. Nothing to install.">
 <meta property="og:url" content="https://afterinfinityapps.com/simmer-down/breathing-timer.html">
 <link rel="stylesheet" href="style.css">
+<style>
+  .guide header { flex-wrap: wrap; justify-content: space-between; }
+  .timer-locale { display: flex; gap: 8px; align-items: center; font-size: 15px; }
+  .timer-locale select { font: inherit; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 6px; min-height: 44px; }
+  .timer .controls { grid-template-columns: minmax(0, 1fr); }
+  .timer select { min-width: 0; }
+  .timer:lang(ko), h1:lang(ko) { word-break: keep-all; }
+  @media (max-width: 400px) {
+    .timer.card { padding: 16px 12px; }
+    .timer .controls select { font-size: 16px; padding-inline: 5px; }
+  }
+</style>
 <script src="/count.js" defer></script>
 </head>
 <body>
 <main class="guide">
-  <header><a href="./">Simmer Down</a></header>
+  <header><a href="./">Simmer Down</a><label class="timer-locale"><span>Language</span>
+    <select id="timer-language">
+      <option lang="en" value="en">English</option>
+      <option lang="nl" value="nl">Nederlands</option>
+      <option lang="de" value="de">Deutsch</option>
+      <option lang="ja" value="ja">日本語</option>
+      <option lang="ko" value="ko">한국어</option>
+    </select>
+  </label></header>
   <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>A breathing timer at six breaths a minute</h1>
 
@@ -63,6 +83,7 @@
     <a lang="nl" href="ademhalingsoefeningen.html">Nederlands</a>
     <a lang="de" href="atemuebungen.html">Deutsch</a>
     <a lang="ja" href="kokyuho.html">日本語</a>
+    <a lang="ko" href="hoheup.html">한국어</a>
   </nav>
   <h2>How to use it</h2>
   <ol>
@@ -113,12 +134,57 @@
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
   var running = false, frame = 0, start = 0, breathStart = 0, breath = null, phase = "", shown = -1, clock = "";
 
+  var statusKey = "ready";
+  var copy = (function timerLanguage(catalog, refresh) {
+  const select = document.getElementById("timer-language");
+  const url = new URL(location.href);
+  const requested = url.searchParams.get("lang");
+  select.value = Object.hasOwn(catalog, requested) ? requested : "en";
+  const card = document.querySelector(".timer");
+  const title = document.querySelector("main h1");
+  const intro = title.nextElementSibling;
+  function apply() {
+    const lang = select.value;
+    const copy = catalog[lang];
+    for (const el of [card, title, intro, select.parentElement]) el.lang = lang;
+    title.textContent = copy.title;
+    intro.textContent = copy.intro;
+    select.parentElement.querySelector("span").textContent = copy.language;
+    card.setAttribute("aria-label", copy.timer);
+    card.querySelector("figcaption").textContent = copy.example;
+    card.querySelector(".still-note").textContent = copy.still;
+    card.querySelector('label[for="pace"]').firstChild.nodeValue = copy.pace;
+    for (const key of ["ratio", "length"]) {
+      card.querySelector('label[for="' + key + '"]').textContent = copy[key];
+      const options = document.getElementById(key).options;
+      Array.from(options).forEach((option, i) => { option.textContent = copy[key + "s"][i]; });
+    }
+    const decimal = new Intl.NumberFormat(lang, {maximumFractionDigits: 1});
+    return { ...copy, number: decimal.format };
+  }
+  select.addEventListener("change", () => {
+    refresh(apply());
+    url.searchParams.set("lang", select.value);
+    if (location.protocol === "https:" || location.protocol === "http:") history.replaceState(history.state, "", url);
+  });
+  return apply();
+})({"en":{"language":"Language","title":"A breathing timer at six breaths a minute","timer":"Breathing timer","intro":"Press Begin. Breathe in as the circle grows and out as it shrinks. Adjust the pace below if you like.","ready":"Press Begin when you're ready.","begin":"Begin","end":"End session","inhale":"Breathe in","exhale":"Breathe out","second":" second","seconds":" seconds","ended":"Session ended. Breathe normally for a moment.","finished":"That's the session. Breathe normally for a moment.","example":"Example heart rate rising on the in-breath and falling on the out-breath. This timer doesn’t measure your pulse.","still":"Reduce Motion is on, so the circle stays still and the words lead.","pace":"Pace: ","rate":"{n} breaths a minute","ratio":"In-breath and out-breath","length":"Length","ratios":["The same length","Out-breath a little longer","Out-breath twice as long"],"lengths":["1 minute","2 minutes","5 minutes","10 minutes","Until you end it"],"summary":"{total} seconds a breath: {in} in, {out} out.","change":" A change starts with the next breath.","of":" of "},"nl":{"language":"Taal","title":"Ademtimer voor zes ademhalingen per minuut","timer":"Ademtimer","intro":"Druk op Start. Adem in als de cirkel groter wordt en uit als hij kleiner wordt. Je kunt het tempo hieronder aanpassen.","ready":"Druk op Start als je klaar bent.","begin":"Start","end":"Oefening stoppen","inhale":"Adem in","exhale":"Adem uit","second":" seconde","seconds":" seconden","ended":"Oefening gestopt. Adem even rustig verder.","finished":"Klaar! Adem weer in je eigen tempo.","example":"Voorbeeld van een hartslag die bij het inademen stijgt en bij het uitademen daalt. Deze timer meet je hartslag niet.","still":"Minder beweging staat aan. De cirkel blijft stil. Volg de aanwijzingen in de tekst.","pace":"Tempo: ","rate":"{n} ademhalingen per minuut","ratio":"In- en uitademen","length":"Duur","ratios":["Even lang","Iets langer uit","Dubbel zo lang uit"],"lengths":["1 minuut","2 minuten","5 minuten","10 minuten","Tot je stopt"],"summary":"{total} seconden per ademhaling: {in} seconden in, {out} seconden uit.","change":" Een wijziging gaat in bij de volgende ademhaling.","of":" van "},"de":{"language":"Sprache","title":"Atemtimer für sechs Atemzüge pro Minute","timer":"Atemtimer","intro":"Tippe auf Start. Atme ein, wenn der Kreis größer wird, und aus, wenn er kleiner wird. Unten kannst du das Tempo anpassen.","ready":"Tippe auf Start, wenn du bereit bist.","begin":"Start","end":"Übung beenden","inhale":"Einatmen","exhale":"Ausatmen","second":" Sekunde","seconds":" Sekunden","ended":"Übung beendet. Atme kurz normal weiter.","finished":"Geschafft! Atme im eigenen Tempo weiter.","example":"Das Beispiel zeigt, wie der Puls beim Einatmen steigt und beim Ausatmen sinkt. Der Timer misst deinen Puls nicht.","still":"Bewegung ist reduziert. Der Kreis bleibt stehen. Folge den Texthinweisen.","pace":"Tempo: ","rate":"{n} Atemzüge pro Minute","ratio":"Ein- und Ausatmen","length":"Dauer","ratios":["Gleich lang","Etwas länger aus","Doppelt so lange aus"],"lengths":["1 Minute","2 Minuten","5 Minuten","10 Minuten","Bis du stoppst"],"summary":"{total} Sekunden pro Atemzug: {in} Sekunden ein, {out} Sekunden aus.","change":" Änderungen gelten ab dem nächsten Atemzug.","of":" von "},"ja":{"language":"言語","title":"1分間に6回のペースで練習する呼吸タイマー","timer":"呼吸タイマー","intro":"「開始」を押します。円が大きくなる間に息を吸い、小さくなる間に吐きます。下の設定でペースを調整できます。","ready":"準備ができたら「開始」を押してください。","begin":"開始","end":"練習を終了","inhale":"吸って","exhale":"吐いて","second":"秒","seconds":"秒","ended":"練習を終了しました。いつもの呼吸に戻しましょう。","finished":"練習が終わりました。いつもの呼吸に戻しましょう。","example":"息を吸うと心拍数が上がり、吐くと下がる様子を示す例です。このタイマーは脈拍を測定しません。","still":"動きを減らす設定が有効です。円は動かないので、文字の案内に合わせてください。","pace":"ペース：","rate":"1分間に{n}回","ratio":"吸う時間と吐く時間","length":"練習時間","ratios":["同じ長さ","少し長く吐く","吸う時間の2倍吐く"],"lengths":["1分","2分","5分","10分","終了するまで"],"summary":"ひと呼吸は{total}秒。{in}秒吸って、{out}秒吐きます。","change":"変更は次の呼吸から反映されます。","of":" / "},"ko":{"language":"언어","title":"1분에 여섯 번 숨 쉬는 호흡 타이머","timer":"호흡 타이머","intro":"시작을 누르세요. 원이 커질 때 숨을 들이쉬고 작아질 때 내쉬세요. 아래에서 속도를 조절할 수 있어요.","ready":"준비되면 시작을 누르세요.","begin":"시작","end":"연습 종료","inhale":"들이쉬세요","exhale":"내쉬세요","second":"초","seconds":"초","ended":"연습을 중단했어요. 잠시 평소처럼 호흡하세요.","finished":"연습이 끝났어요. 잠시 평소처럼 호흡하세요.","example":"숨을 들이쉴 때 심박수가 올라가고 내쉴 때 내려가는 모습을 보여 주는 예시예요. 이 타이머는 맥박을 측정하지 않아요.","still":"동작 줄이기가 켜져 있어 원이 움직이지 않아요. 화면의 글자에 맞춰 호흡하세요.","pace":"호흡 속도: ","rate":"분당 {n}회","ratio":"들숨과 날숨","length":"연습 시간","ratios":["같은 길이","날숨을 조금 더 길게","날숨을 들숨의 두 배로"],"lengths":["1분","2분","5분","10분","직접 종료할 때까지"],"summary":"한 호흡은 {total}초예요. {in}초 들이쉬고 {out}초 내쉬세요.","change":" 다음 호흡부터 바뀐 설정이 적용돼요.","of":" / "}}, function (next) {
+    copy = next;
+    toggle.textContent = running ? copy.end : copy.begin;
+    cue.textContent = copy[running ? (phase || "inhale") : statusKey];
+    shown = -1;
+    clock = "";
+    describe();
+  });
+  cue.textContent = copy.ready;
+  toggle.textContent = copy.begin;
+
   function settings() {
     var period = 60 / parseFloat(pace.value), share = parseFloat(ratio.value);
     return { period: period, inhale: period * share, exhale: period * (1 - share) };
   }
   function seconds(value) {
-    return String(Math.round(value * 10) / 10);
+    return copy.number(value);
   }
   function minutes(value) {
     var whole = Math.floor(value);
@@ -126,11 +192,11 @@
   }
   function describe() {
     if (!running) trace(settings());
-    var s = settings(), words = pace.value + " breaths a minute";
+    var s = settings(), words = copy.rate.replace("{n}", seconds(Number(pace.value)));
     paceOut.textContent = words;
     pace.setAttribute("aria-valuetext", words);
-    summary.textContent = seconds(s.period) + " seconds a breath: " + seconds(s.inhale) + " in, " +
-      seconds(s.exhale) + " out." + (running ? " A change starts with the next breath." : "");
+    summary.textContent = copy.summary.replace("{total}", seconds(s.period)).replace("{in}", seconds(s.inhale))
+      .replace("{out}", seconds(s.exhale)) + (running ? copy.change : "");
   }
   function ease(x) {
     return 0.5 - 0.5 * Math.cos(Math.PI * x);
@@ -161,7 +227,7 @@
     while (t >= breath.period) {
       breathStart += breath.period * 1000;
       if (limit && (breathStart - start) / 1000 >= limit - 0.05) {
-        stop("That's the session. Breathe normally for a moment.");
+        stop("finished");
         return;
       }
       breath = settings();
@@ -171,17 +237,17 @@
     }
     var inhaling = t < breath.inhale;
     draw(inhaling ? ease(t / breath.inhale) : 1 - ease((t - breath.inhale) / breath.exhale), t / breath.period);
-    var name = inhaling ? "Breathe in" : "Breathe out";
+    var name = inhaling ? "inhale" : "exhale";
     if (name !== phase) {
       phase = name;
-      cue.textContent = name;
+      cue.textContent = copy[name];
     }
     var left = Math.max(1, Math.ceil((inhaling ? breath.inhale : breath.period) - t));
     if (left !== shown) {
       shown = left;
-      count.textContent = left + (left === 1 ? " second" : " seconds");
+      count.textContent = left + (left === 1 ? copy.second : copy.seconds);
     }
-    var elapsed = (now - start) / 1000, text = minutes(elapsed) + (limit ? " of " + minutes(limit) : "");
+    var elapsed = (now - start) / 1000, text = minutes(elapsed) + (limit ? copy.of + minutes(limit) : "");
     if (text !== clock) {
       clock = text;
       time.textContent = text;
@@ -196,15 +262,16 @@
     phase = "";
     shown = -1;
     clock = "";
-    toggle.textContent = "End session";
+    toggle.textContent = copy.end;
     describe();
     frame = window.requestAnimationFrame(tick);
   }
   function stop(message) {
     running = false;
     window.cancelAnimationFrame(frame);
-    toggle.textContent = "Begin";
-    cue.textContent = message;
+    toggle.textContent = copy.begin;
+    statusKey = message;
+    cue.textContent = copy[statusKey];
     count.innerHTML = "&nbsp;";
     time.innerHTML = "&nbsp;";
     draw(0, 0);
@@ -212,7 +279,7 @@
   }
   toggle.addEventListener("click", function () {
     if (running) {
-      stop("Session ended. Breathe normally for a moment.");
+      stop("ended");
     } else {
       begin();
     }
