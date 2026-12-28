@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>携帯電話のカメラが指先から脈拍を読み取る仕組み | Simmer Down</title>
+<meta name="description" content="携帯電話の背面カメラとフラッシュライトを指先で覆い、フラッシュライトをオンにすると、カメラの画像が赤く光ります。その赤色光は皮膚を通過してきたのです。心拍ごとに少しずつ血液が指先に押し込まれ、血液が光を吸収するため、画像は心拍ごとにわずかに暗くなり、心拍の間に再び明るくなります。ソフトウェアはそのちらつきを追跡し、各ビートを検出します。">
+<link rel="canonical" href="https://afterinfinityapps.com/simmer-down/ja/phone-camera-pulse.html">
+<link rel="alternate" hreflang="en" href="https://afterinfinityapps.com/simmer-down/phone-camera-pulse.html">
+<link rel="alternate" hreflang="de" href="https://afterinfinityapps.com/simmer-down/de/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ja" href="https://afterinfinityapps.com/simmer-down/ja/phone-camera-pulse.html">
+<link rel="alternate" hreflang="nl" href="https://afterinfinityapps.com/simmer-down/nl/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ko" href="https://afterinfinityapps.com/simmer-down/ko/phone-camera-pulse.html">
+<link rel="alternate" hreflang="es-MX" href="https://afterinfinityapps.com/simmer-down/es-mx/phone-camera-pulse.html">
+<link rel="alternate" hreflang="fr" href="https://afterinfinityapps.com/simmer-down/fr/phone-camera-pulse.html">
+<link rel="alternate" hreflang="it" href="https://afterinfinityapps.com/simmer-down/it/phone-camera-pulse.html">
+<link rel="alternate" hreflang="pt-BR" href="https://afterinfinityapps.com/simmer-down/pt-br/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ar" href="https://afterinfinityapps.com/simmer-down/ar/phone-camera-pulse.html">
+<link rel="alternate" hreflang="bn" href="https://afterinfinityapps.com/simmer-down/bn/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ca" href="https://afterinfinityapps.com/simmer-down/ca/phone-camera-pulse.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://afterinfinityapps.com/simmer-down/zh-hans/phone-camera-pulse.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://afterinfinityapps.com/simmer-down/zh-hant/phone-camera-pulse.html">
+<link rel="alternate" hreflang="hr" href="https://afterinfinityapps.com/simmer-down/hr/phone-camera-pulse.html">
+<link rel="alternate" hreflang="cs" href="https://afterinfinityapps.com/simmer-down/cs/phone-camera-pulse.html">
+<link rel="alternate" hreflang="da" href="https://afterinfinityapps.com/simmer-down/da/phone-camera-pulse.html">
+<link rel="alternate" hreflang="fi" href="https://afterinfinityapps.com/simmer-down/fi/phone-camera-pulse.html">
+<link rel="alternate" hreflang="el" href="https://afterinfinityapps.com/simmer-down/el/phone-camera-pulse.html">
+<link rel="alternate" hreflang="gu" href="https://afterinfinityapps.com/simmer-down/gu/phone-camera-pulse.html">
+<link rel="alternate" hreflang="he" href="https://afterinfinityapps.com/simmer-down/he/phone-camera-pulse.html">
+<link rel="alternate" hreflang="hi" href="https://afterinfinityapps.com/simmer-down/hi/phone-camera-pulse.html">
+<link rel="alternate" hreflang="hu" href="https://afterinfinityapps.com/simmer-down/hu/phone-camera-pulse.html">
+<link rel="alternate" hreflang="id" href="https://afterinfinityapps.com/simmer-down/id/phone-camera-pulse.html">
+<link rel="alternate" hreflang="kn" href="https://afterinfinityapps.com/simmer-down/kn/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ms" href="https://afterinfinityapps.com/simmer-down/ms/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ml" href="https://afterinfinityapps.com/simmer-down/ml/phone-camera-pulse.html">
+<link rel="alternate" hreflang="mr" href="https://afterinfinityapps.com/simmer-down/mr/phone-camera-pulse.html">
+<link rel="alternate" hreflang="nb" href="https://afterinfinityapps.com/simmer-down/nb/phone-camera-pulse.html">
+<link rel="alternate" hreflang="or" href="https://afterinfinityapps.com/simmer-down/or/phone-camera-pulse.html">
+<link rel="alternate" hreflang="pl" href="https://afterinfinityapps.com/simmer-down/pl/phone-camera-pulse.html">
+<link rel="alternate" hreflang="pa" href="https://afterinfinityapps.com/simmer-down/pa/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ro" href="https://afterinfinityapps.com/simmer-down/ro/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ru" href="https://afterinfinityapps.com/simmer-down/ru/phone-camera-pulse.html">
+<link rel="alternate" hreflang="sk" href="https://afterinfinityapps.com/simmer-down/sk/phone-camera-pulse.html">
+<link rel="alternate" hreflang="sl" href="https://afterinfinityapps.com/simmer-down/sl/phone-camera-pulse.html">
+<link rel="alternate" hreflang="sv" href="https://afterinfinityapps.com/simmer-down/sv/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ta" href="https://afterinfinityapps.com/simmer-down/ta/phone-camera-pulse.html">
+<link rel="alternate" hreflang="te" href="https://afterinfinityapps.com/simmer-down/te/phone-camera-pulse.html">
+<link rel="alternate" hreflang="th" href="https://afterinfinityapps.com/simmer-down/th/phone-camera-pulse.html">
+<link rel="alternate" hreflang="tr" href="https://afterinfinityapps.com/simmer-down/tr/phone-camera-pulse.html">
+<link rel="alternate" hreflang="uk" href="https://afterinfinityapps.com/simmer-down/uk/phone-camera-pulse.html">
+<link rel="alternate" hreflang="ur" href="https://afterinfinityapps.com/simmer-down/ur/phone-camera-pulse.html">
+<link rel="alternate" hreflang="vi" href="https://afterinfinityapps.com/simmer-down/vi/phone-camera-pulse.html">
+<link rel="alternate" hreflang="en-AU" href="https://afterinfinityapps.com/simmer-down/en-au/phone-camera-pulse.html">
+<link rel="alternate" hreflang="en-CA" href="https://afterinfinityapps.com/simmer-down/en-ca/phone-camera-pulse.html">
+<link rel="alternate" hreflang="en-GB" href="https://afterinfinityapps.com/simmer-down/en-gb/phone-camera-pulse.html">
+<link rel="alternate" hreflang="es-ES" href="https://afterinfinityapps.com/simmer-down/es-es/phone-camera-pulse.html">
+<link rel="alternate" hreflang="pt-PT" href="https://afterinfinityapps.com/simmer-down/pt-pt/phone-camera-pulse.html">
+<link rel="alternate" hreflang="fr-CA" href="https://afterinfinityapps.com/simmer-down/fr-ca/phone-camera-pulse.html">
+<link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/simmer-down/phone-camera-pulse.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="携帯電話のカメラが指先から脈拍を読み取る仕組み | Simmer Down">
+<meta property="og:description" content="携帯電話の背面カメラとフラッシュライトを指先で覆い、フラッシュライトをオンにすると、カメラの画像が赤く光ります。その赤色光は皮膚を通過してきたのです。心拍ごとに少しずつ血液が指先に押し込まれ、血液が光を吸収するため、画像は心拍ごとにわずかに暗くなり、心拍の間に再び明るくなります。ソフトウェアはそのちらつきを追跡し、各ビートを検出します。">
+<meta property="og:url" content="https://afterinfinityapps.com/simmer-down/ja/phone-camera-pulse.html">
+<link rel="stylesheet" href="../style.css">
+<style>main { overflow-wrap: anywhere; hyphens: auto; } .guide table { table-layout: fixed; } .guide :is(th,td) { text-align:start; padding-inline:0 6px; } .langs { font-size: .9em; gap: 6px 18px; }</style>
+<script src="/count.js" defer></script>
+</head>
+<body>
+<main class="guide">
+<header><a href="./">Simmer Down</a></header>
+<nav><a href="../kokyuho.html">呼吸法の練習</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
+<h1>携帯電話のカメラが指先から脈拍を読み取る仕組み</h1>
+
+  <p>携帯電話の背面カメラとフラッシュライトを指先で覆い、フラッシュライトをオンにすると、カメラの画像が赤く光ります。その赤色光は皮膚を通過してきたのです。心拍ごとに少しずつ血液が指先に押し込まれ、血液が光を吸収するため、画像は心拍ごとにわずかに暗くなり、心拍の間に再び明るくなります。ソフトウェアはそのちらつきを追跡し、各ビートを検出します。</p>
+  <p>この方法は、フォトプレチスモグラフィー、または略して PPG と呼ばれます。多くの時計やフィットネス バンドも同じアイデアを採用しており、背面に独自の小さなライトが付いています。</p>
+
+  <h2>懐中電灯が点灯している理由</h2>
+  <p>カメラには皮膚の背後にある明るく変化しない光が必要です。懐中電灯はレンズの隣にあります。その光は指先を通して広がり、その一部はレンズ越しに戻ってきます。部屋の明かりは指先を照らすには暗すぎるし、動くと光が変化してビートが隠れてしまいます。</p>
+
+  <h2>なぜ写真が赤いのか</h2>
+  <p>赤色光は、緑色や青色よりも皮膚内をより遠くに到達し、レンズまで到達するほとんどの光は赤色になります。各ビートの変化は、目で見るには小さすぎます。ソフトウェアは、画像の明るさを 1 秒間に何度も比較することで検出します。</p>
+
+  <h2>なぜ静けさが重要なのか</h2>
+  <p>心拍によって明るさが少しだけ変わります。指や携帯電話を動かすと、音の変化がさらに大きくなり、ビートがかき消されます。手と携帯電話をテーブル、膝、または椅子の肘掛けの上に置き、セッション中ずっと同じタッチを保ちます。</p>
+
+  <h2>軽い圧力が重要な理由</h2>
+  <p>強く押すと指先から血液が絞り出され、ちらつきが平らになります。レンズとライトを覆う程度に指の腹を軽く置きます。測定値が下がった場合は、他のことを試す前に少し落ち着かせてください。</p>
+
+  <h2>その他役立つこと</h2>
+  <ul>
+    <li>温かい手。寒さにより指先の小さな血管が狭くなり、ちらつきが弱まります。まず両手をこすり合わせるか、温かいマグカップを持ちましょう。</li>
+    <li>レンズを完全に覆います。指の周りに漏れる光が独自のちらつきを加えます。</li>
+    <li>正しいレンズ。複数の背面カメラを備えた携帯電話では、通常、懐中電灯に最も近いカメラが最も多くの光を受け取ります。</li>
+    <li>懐中電灯は携帯電話の背面を温める可能性があります。暑すぎると感じた場合は、セッションの間に休憩を取ってください。</li>
+  </ul>
+
+  <h2>カメラ読み取りの目的</h2>
+  <p>携帯電話での指先の読み取りは、呼吸練習のガイドとなります。移動すると外れてしまう可能性があり、他のものに依存すべきではない測定値です。ゆっくりとした呼吸中に何が表示されるかを確認するには、息を吸うと心拍数が上昇する理由を読んでください。<br><a href="heart-rate-and-breathing.html">呼吸すると心拍数が変化するのはなぜですか?</a></p>
+
+  <h2>Simmer Downの使い方</h2>
+  <div class="card">
+    <p>Simmer Downはこの方法で脈拍を読み取ります。数拍が連続して一致するまで待ってから数値を表示し、携帯電話が脈拍を検出できない場合は、ハンズフリーで続行することを提案します。</p>
+    <p>iPhone 15 Pro Maxで指先脈拍測定をテストしました。 Android の場合、結果は携帯電話によって異なります。携帯電話はカメラ画像を保存したり送信したりせずにすぐに処理します。</p>
+    <p><a class="store" href="https://apps.apple.com/app/apple-store/id6835202432?pt=128607626&amp;ct=site-camera-pulse&amp;mt=8">App StoreでSimmer Downを入手</a></p>
+<p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.simmerdown&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-camera-pulse" data-app="6835202432">Google PlayでSimmer Downを入手</a></p>
+  </div>
+<footer><p>Simmer Downはリラックスと呼吸の練習のためのアプリです。医療機器ではありません。</p><p>AppleおよびiPhoneはApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p></footer>
+<details class="language-menu"><summary style="cursor:pointer;margin-block:24px 8px">言語 · 日本語</summary><nav class="langs" aria-label="言語"><a href="https://afterinfinityapps.com/simmer-down/phone-camera-pulse.html" lang="en" hreflang="en">English</a><a href="https://afterinfinityapps.com/simmer-down/de/phone-camera-pulse.html" lang="de" hreflang="de">Deutsch</a><span lang="ja" aria-current="page">日本語</span><a href="https://afterinfinityapps.com/simmer-down/nl/phone-camera-pulse.html" lang="nl" hreflang="nl">Nederlands</a><a href="https://afterinfinityapps.com/simmer-down/ko/phone-camera-pulse.html" lang="ko" hreflang="ko">한국어</a><a href="https://afterinfinityapps.com/simmer-down/es-mx/phone-camera-pulse.html" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="https://afterinfinityapps.com/simmer-down/fr/phone-camera-pulse.html" lang="fr" hreflang="fr">Français</a><a href="https://afterinfinityapps.com/simmer-down/it/phone-camera-pulse.html" lang="it" hreflang="it">Italiano</a><a href="https://afterinfinityapps.com/simmer-down/pt-br/phone-camera-pulse.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="https://afterinfinityapps.com/simmer-down/ar/phone-camera-pulse.html" lang="ar" hreflang="ar">العربية</a><a href="https://afterinfinityapps.com/simmer-down/bn/phone-camera-pulse.html" lang="bn" hreflang="bn">বাংলা</a><a href="https://afterinfinityapps.com/simmer-down/ca/phone-camera-pulse.html" lang="ca" hreflang="ca">Català</a><a href="https://afterinfinityapps.com/simmer-down/zh-hans/phone-camera-pulse.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="https://afterinfinityapps.com/simmer-down/zh-hant/phone-camera-pulse.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="https://afterinfinityapps.com/simmer-down/hr/phone-camera-pulse.html" lang="hr" hreflang="hr">Hrvatski</a><a href="https://afterinfinityapps.com/simmer-down/cs/phone-camera-pulse.html" lang="cs" hreflang="cs">Čeština</a><a href="https://afterinfinityapps.com/simmer-down/da/phone-camera-pulse.html" lang="da" hreflang="da">Dansk</a><a href="https://afterinfinityapps.com/simmer-down/fi/phone-camera-pulse.html" lang="fi" hreflang="fi">Suomi</a><a href="https://afterinfinityapps.com/simmer-down/el/phone-camera-pulse.html" lang="el" hreflang="el">Ελληνικά</a><a href="https://afterinfinityapps.com/simmer-down/gu/phone-camera-pulse.html" lang="gu" hreflang="gu">ગુજરાતી</a><a href="https://afterinfinityapps.com/simmer-down/he/phone-camera-pulse.html" lang="he" hreflang="he">עברית</a><a href="https://afterinfinityapps.com/simmer-down/hi/phone-camera-pulse.html" lang="hi" hreflang="hi">हिन्दी</a><a href="https://afterinfinityapps.com/simmer-down/hu/phone-camera-pulse.html" lang="hu" hreflang="hu">Magyar</a><a href="https://afterinfinityapps.com/simmer-down/id/phone-camera-pulse.html" lang="id" hreflang="id">Bahasa Indonesia</a><a href="https://afterinfinityapps.com/simmer-down/kn/phone-camera-pulse.html" lang="kn" hreflang="kn">ಕನ್ನಡ</a><a href="https://afterinfinityapps.com/simmer-down/ms/phone-camera-pulse.html" lang="ms" hreflang="ms">Bahasa Melayu</a><a href="https://afterinfinityapps.com/simmer-down/ml/phone-camera-pulse.html" lang="ml" hreflang="ml">മലയാളം</a><a href="https://afterinfinityapps.com/simmer-down/mr/phone-camera-pulse.html" lang="mr" hreflang="mr">मराठी</a><a href="https://afterinfinityapps.com/simmer-down/nb/phone-camera-pulse.html" lang="nb" hreflang="nb">Norsk bokmål</a><a href="https://afterinfinityapps.com/simmer-down/or/phone-camera-pulse.html" lang="or" hreflang="or">ଓଡ଼ିଆ</a><a href="https://afterinfinityapps.com/simmer-down/pl/phone-camera-pulse.html" lang="pl" hreflang="pl">Polski</a><a href="https://afterinfinityapps.com/simmer-down/pa/phone-camera-pulse.html" lang="pa" hreflang="pa">ਪੰਜਾਬੀ</a><a href="https://afterinfinityapps.com/simmer-down/ro/phone-camera-pulse.html" lang="ro" hreflang="ro">Română</a><a href="https://afterinfinityapps.com/simmer-down/ru/phone-camera-pulse.html" lang="ru" hreflang="ru">Русский</a><a href="https://afterinfinityapps.com/simmer-down/sk/phone-camera-pulse.html" lang="sk" hreflang="sk">Slovenčina</a><a href="https://afterinfinityapps.com/simmer-down/sl/phone-camera-pulse.html" lang="sl" hreflang="sl">Slovenščina</a><a href="https://afterinfinityapps.com/simmer-down/sv/phone-camera-pulse.html" lang="sv" hreflang="sv">Svenska</a><a href="https://afterinfinityapps.com/simmer-down/ta/phone-camera-pulse.html" lang="ta" hreflang="ta">தமிழ்</a><a href="https://afterinfinityapps.com/simmer-down/te/phone-camera-pulse.html" lang="te" hreflang="te">తెలుగు</a><a href="https://afterinfinityapps.com/simmer-down/th/phone-camera-pulse.html" lang="th" hreflang="th">ไทย</a><a href="https://afterinfinityapps.com/simmer-down/tr/phone-camera-pulse.html" lang="tr" hreflang="tr">Türkçe</a><a href="https://afterinfinityapps.com/simmer-down/uk/phone-camera-pulse.html" lang="uk" hreflang="uk">Українська</a><a href="https://afterinfinityapps.com/simmer-down/ur/phone-camera-pulse.html" lang="ur" hreflang="ur">اردو</a><a href="https://afterinfinityapps.com/simmer-down/vi/phone-camera-pulse.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="https://afterinfinityapps.com/simmer-down/en-au/phone-camera-pulse.html" lang="en-AU" hreflang="en-AU">English (Australia)</a><a href="https://afterinfinityapps.com/simmer-down/en-ca/phone-camera-pulse.html" lang="en-CA" hreflang="en-CA">English (Canada)</a><a href="https://afterinfinityapps.com/simmer-down/en-gb/phone-camera-pulse.html" lang="en-GB" hreflang="en-GB">English (UK)</a><a href="https://afterinfinityapps.com/simmer-down/es-es/phone-camera-pulse.html" lang="es-ES" hreflang="es-ES">Español (España)</a><a href="https://afterinfinityapps.com/simmer-down/pt-pt/phone-camera-pulse.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="https://afterinfinityapps.com/simmer-down/fr-ca/phone-camera-pulse.html" lang="fr-CA" hreflang="fr-CA">Français (Canada)</a></nav></details>
+</main>
+</body>
+</html>
