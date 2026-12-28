@@ -320,6 +320,7 @@ summary::marker{color:var(--ember)}
         <button data-ticket="68"><b>68</b>Dove</button>
       </div>
       <p id="reply" role="status"></p>
+      <a class="link" href="#settings" id="make-team-plan" hidden>Make a plan for my team</a>
       <noscript><details><summary>Check your answer</summary>68 is even, the dove is a bird, and 8 is larger than 6.</details></noscript>
     </div>
   </section>
@@ -447,7 +448,7 @@ summary::marker{color:var(--ember)}
     $('result').focus({preventScroll:true});
     $('plan').scrollIntoView({block:'start'});
   });
-  $('change').onclick=e=>{
+  $('make-team-plan').onclick=$('change').onclick=e=>{
     e.preventDefault();
     players.focus();
     form.scrollIntoView({block:'center'});
@@ -474,6 +475,7 @@ summary::marker{color:var(--ember)}
       const number=button.dataset.ticket;
       document.querySelectorAll('[data-ticket]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
       $('reply').textContent=feedback[number];
+      $('make-team-plan').hidden=number!=='68';
       if(number==='68') signal('solve');
     };
   });
