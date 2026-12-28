@@ -27,6 +27,7 @@
   <form id="month" autocomplete="off">
     <label for="dates">Dates in the month with a migraine, separated by commas or spaces</label>
     <input id="dates" type="text" inputmode="numeric" placeholder="3, 4, 11, 18, 19, 27" style="max-width: 100%">
+    <button type="button" data-separate="dates" style="display:block;min-height:44px;margin-top:6px;padding:0 12px;background:transparent;border:1px solid currentColor;border-radius:6px;color:var(--mark);font:inherit">+ Next date</button>
     <label for="length">Days in the month</label>
     <select id="length">
       <option value="28">28</option>
@@ -42,6 +43,7 @@
   <form id="average" autocomplete="off">
     <label for="counts">Migraine days in each month, separated by commas or spaces</label>
     <input id="counts" type="text" inputmode="numeric" placeholder="6, 8, 5" style="max-width: 100%">
+    <button type="button" data-separate="counts" style="display:block;min-height:44px;margin-top:6px;padding:0 12px;background:transparent;border:1px solid currentColor;border-radius:6px;color:var(--mark);font:inherit">+ Next month</button>
   </form>
   <p class="answer" id="averageAnswer" aria-live="polite">Enter two or more months.</p>
   <p class="quiet">Nothing you type leaves this page.</p>
@@ -58,13 +60,26 @@
   <p>Count these the same way: different dates on which you took anything for an attack. Many people keep this count beside their migraine days, and it is worth having on your <a href="migraine-diary-summary.html">one-page summary</a>.</p>
   <script>
     (function () {
+      document.querySelectorAll('[data-separate]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          var field = document.getElementById(button.dataset.separate);
+          if (/\d$/.test(field.value)) field.value += ', ';
+          field.focus();
+          field.setSelectionRange(field.value.length, field.value.length);
+        });
+      });
       function numbers(text) {
         return (text.match(/\d+/g) || []).map(Number);
       }
       function countMonth() {
         var length = Number(document.getElementById("length").value);
         var seen = {};
-        numbers(document.getElementById("dates").value).forEach(function (day) {
+        var dates = numbers(document.getElementById("dates").value);
+        if (dates.some(day => day > 31 || day < 1)) {
+          document.getElementById("monthAnswer").textContent = "Enter one date at a time, from 1 to 31. Tap Next date between entries.";
+          return;
+        }
+        dates.forEach(function (day) {
           if (day >= 1 && day <= length) { seen[day] = true; }
         });
         var days = Object.keys(seen).length;
@@ -75,6 +90,10 @@
       }
       function averageMonths() {
         var counts = numbers(document.getElementById("counts").value);
+        if (counts.some(count => count > 31)) {
+          document.getElementById("averageAnswer").textContent = "Enter 0 to 31 days per month. Tap Next month between entries.";
+          return;
+        }
         var out = "Enter two or more months.";
         if (counts.length >= 2) {
           var total = counts.reduce(function (sum, value) { return sum + value; }, 0);
