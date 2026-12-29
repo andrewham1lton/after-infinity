@@ -15,7 +15,7 @@
   <header><img src="icon.png" alt=""><a href="./">Bean Counter</a></header>
   <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>A free online tally counter.</h1>
-  <p>Click the big button, or press the space bar, to add one. The count stays in this page only: nothing is saved or sent anywhere, so it starts again at zero when you reload.</p>
+  <p>Click the big button or press Space to add the amount in “Count by”. The count stays in this page only: nothing is saved or sent anywhere, so it starts again at zero when you reload.</p>
   <div class="tool" role="group" aria-label="Tally counter">
     <output id="count" aria-live="polite">0</output>
     <div class="row">
@@ -48,6 +48,14 @@
   const out = document.getElementById("count"), step = document.getElementById("step");
   let n = 0;
   const by = () => Math.max(1, Math.floor(Number(step.value) || 1));
+  function labelTallyStep() {
+    const amount = by().toLocaleString();
+    document.getElementById("up").textContent = "+" + amount;
+    document.getElementById("down").textContent = "−" + amount;
+  }
+  step.addEventListener("input", labelTallyStep);
+  window.addEventListener("pageshow", labelTallyStep);
+  labelTallyStep();
   const show = () => { out.textContent = n.toLocaleString(); };
   const add = (d) => { n += d; show(); };
   document.getElementById("up").onclick = () => add(by());
