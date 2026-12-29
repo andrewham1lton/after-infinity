@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free printable cold case game | The Last Crossing | After Infinity</title>
 <link rel="canonical" href="https://afterinfinityapps.com/cold-case-game/">
-<meta name="description" content="Free printable cold case game for one or two. A sailing boat carried a stolen painting out of the harbour. Years later, a recovered harbour camera shows its wake. Which boat carried the painting? Play online or print a clue sheet. No sign-up.">
+<meta name="description" content="Use a harbour log and a camera repair note to trace a stolen painting in The Last Crossing. Play the free cold case online or print the evidence.">
 <style>:root{--ink:#112c34;--red:#a8361c;--gold:#ff9a70}
 
 *{box-sizing:border-box}
@@ -60,26 +60,26 @@ main.wrap{max-width:none}
 </head><body>
 <header><div class="wrap"><section><small>After Infinity &nbsp; / &nbsp; Blackwater Files</small><h1>The Last Crossing</h1></section><img src="plate.webp" alt=""></div></header>
 <main class="wrap"><div class="bar"><div class="label">Free printable cold case game</div><button onclick="window.print()">Print clues</button></div>
-<p>A sailing boat carried a stolen painting out of the harbour. Years later, a recovered harbour camera shows its wake. Which boat carried the painting?</p><h2>The evidence</h2><ol>
-<li>The camera stamped the crossing 21:18. Its clock was four minutes fast.</li>
-<li>The painting left on a boat with two masts.</li>
-<li>Every boat goes straight from its berth to the camera. The log shows departure time and minutes to reach it.</li></ol>
-<h2>Choose a boat</h2><p>Play solo or in pairs. Compare your reasoning before you choose.</p>
+<p>For twelve years we had Tern down as the boat that carried the painting out of the harbour. Yesterday I found the repair slip for the camera on the pier.</p><h2>From the harbour file</h2><ol>
+<li>The last photograph of the painting shows the crate going past the pier at 21:18, according to the camera.</li>
+<li>The technician wrote “four minutes fast” on the slip. He set the clock right the following morning.</li>
+<li>The name on the stern is lost in the glare. You can still make out both masts.</li></ol>
+<h2>Departure log</h2><p>The log gives the time each boat left its berth and how long it took to reach the pier. Which name belongs in the report?</p>
 <div class="grid">
 <button aria-pressed="false">Finch<span>21:06 + 8 min · One mast</span></button>
 <button aria-pressed="false">Gannet<span>21:05 + 9 min · Two masts</span></button>
 <button aria-pressed="false">Tern<span>21:09 + 9 min · Two masts</span></button>
 <button aria-pressed="false">Swift<span>21:10 + 12 min · Two masts</span></button></div>
 <div id="feedback" role="status"></div>
-<details><summary>Give me a hint</summary><p>Correct the camera time first. A fast clock shows a later time than the real one.</p></details>
-<details id="answer"><summary>Show the solution</summary><p>The camera saw the boat at 21:14. Finch and Gannet both crossed then, but only Gannet had two masts. Tern crossed at 21:18 and Swift at 21:22.</p></details>
-<h2>Discuss together</h2><p>If the camera clock were accurate, which boat would you investigate instead?</p><div class="actions"><button id="reset">Start again</button></div>
-<footer><div class="label">A separate printable collection</div><h2>Blackwater Files</h2><p>Three coastal cold cases and a bonus finale for one or two players. Personal use. This free warm-up is separate.</p><a href="https://www.etsy.com/listing/4646486047/blackwater-files-cold-case-game-3" data-etsy="4646486047">View Blackwater Files on Etsy · US$5.95</a></footer></main>
+<details><summary>Give me a hint</summary><p>At nine o’clock that evening, the camera would have read 21:04.</p></details>
+<details id="answer"><summary>Show the solution</summary><p>Gannet passed the pier at 21:14, just as the camera ticked over to 21:18. Finch came through at the same time with only one mast. Tern arrived four minutes later.</p></details>
+<h2>Discuss together</h2><p>What would you have written in the report if you’d never seen the repair slip?</p><div class="actions"><button id="reset">Start again</button></div>
+<footer><div class="label">A separate printable collection</div><h2>Blackwater Files</h2><p>In Blackwater Files, you’ll piece together a strip of film and work out why a rescue began before the call for help. The printable set includes three cases for one or two players and a finale that uses your answers.</p><a href="https://www.etsy.com/listing/4646486047/blackwater-files-cold-case-game-3" data-etsy="4646486047">View Blackwater Files on Etsy · US$5.95</a></footer></main>
 <script>
 const choices=[...document.querySelectorAll('.grid button')],statusBox=document.querySelector('#feedback');
 choices.forEach((button,i)=>button.onclick=()=>{
  choices.forEach(b=>b.setAttribute('aria-pressed',b===button));
- statusBox.textContent=i===1?'Solved! The camera saw the boat at 21:14. Finch and Gannet both crossed then, but only Gannet had two masts. Tern crossed at 21:18 and Swift at 21:22.':'That choice conflicts with the evidence. Try another or open the hint.';
+ statusBox.textContent=i===1?document.querySelector("#answer p").textContent:["Finch passed at the right time, but look at the mast count.", "", "Tern passed at 21:18 harbour time. What would the camera have shown then?", "Swift reached the pier at 21:22. The camera would have read 21:26."][i];
 });
 document.querySelector('#reset').onclick=()=>{choices.forEach(b=>b.setAttribute('aria-pressed',false));statusBox.textContent='';document.querySelectorAll('details').forEach(d=>d.open=false);choices[0].focus()};
 </script></body></html>

@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free printable book club mystery | The Vanishing Chapter | After Infinity</title>
 <link rel="canonical" href="https://afterinfinityapps.com/book-club-mystery/">
-<meta name="description" content="Free printable book club mystery for one or two. A signed chapter disappeared during tea. A witness saw the thief leave through the only open door with a single book. Each guest carried their own loan. Which guest took it? Play online or print a clue sheet. No sign-up.">
+<meta name="description" content="Play The Vanishing Chapter at your next book club meeting. Use the library’s loan records to find a missing manuscript. Print a free copy for each pair.">
 <style>:root{--ink:#341c2b;--red:#973843;--gold:#ffab89}
 
 *{box-sizing:border-box}
@@ -60,26 +60,26 @@ main.wrap{max-width:none}
 </head><body>
 <header><div class="wrap"><section><small>After Infinity &nbsp; / &nbsp; Dead Letters</small><h1>The Vanishing Chapter</h1></section><img src="plate.webp" alt=""></div></header>
 <main class="wrap"><div class="bar"><div class="label">Free printable book club mystery</div><button onclick="window.print()">Print clues</button></div>
-<p>A signed chapter disappeared during tea. A witness saw the thief leave through the only open door with a single book. Each guest carried their own loan. Which guest took it?</p><h2>The evidence</h2><ol>
-<li>The thief’s book was borrowed before noon.</li>
-<li>The witness saw a ribbon hanging from the book.</li>
-<li>A torn scrap caught on the door was red cloth from the cover.</li></ol>
-<h2>Choose a guest</h2><p>Play solo or in pairs. Compare your reasoning before you choose.</p>
+<p>“Would you mind checking inside your library books when you get home? I seem to have lent one of you the last chapter of my novel.”</p><h2>What the librarian pieced together</h2><ol>
+<li>The author had used a library book to keep her loose pages flat. She put it back on the lending table just before the morning loans went out.</li>
+<li>She remembers tucking the last chapter under the book’s ribbon bookmark.</li>
+<li>It was one of the red cloth editions. By noon, the copy she’d used was gone.</li></ol>
+<h2>Loan records</h2><p>Here’s everyone who borrowed a book that day. Who should the librarian ring first?</p>
 <div class="grid">
 <button aria-pressed="false">Ada<span>11:15 · Red cloth · No ribbon</span></button>
 <button aria-pressed="false">Bea<span>11:45 · Blue cloth · Ribbon</span></button>
 <button aria-pressed="false">Kit<span>11:30 · Red cloth · Ribbon</span></button>
 <button aria-pressed="false">Lou<span>12:15 · Red cloth · Ribbon</span></button></div>
 <div id="feedback" role="status"></div>
-<details><summary>Give me a hint</summary><p>The ribbon belongs to the book. Its colour is irrelevant. Look at the cover.</p></details>
-<details id="answer"><summary>Show the solution</summary><p>Only Kit had a red cloth book with a ribbon before noon. Ada had no ribbon, Bea had a blue cover, and Lou borrowed too late.</p></details>
-<h2>Discuss together</h2><p>Which detail would you remove to make a second guest look guilty? Defend that guest’s innocence.</p><div class="actions"><button id="reset">Start again</button></div>
-<footer><div class="label">A separate printable collection</div><h2>Dead Letters</h2><p>Three gothic mysteries with discussion prompts and a bonus finale for one or two players. Personal use. This free warm-up is separate.</p><a href="https://www.etsy.com/listing/4646475370/dead-letters-book-club-games-3-printable" data-etsy="4646475370">View Dead Letters on Etsy · US$5.95</a></footer></main>
+<details><summary>Give me a hint</summary><p>Cross off anyone who came in after lunch, then check the bookmarks.</p></details>
+<details id="answer"><summary>Show the solution</summary><p>Kit borrowed the red book with the ribbon at 11:30. Lou took home a very similar book, but that was after lunch.</p></details>
+<h2>Discuss together</h2><p>If the author had only noticed the book was gone at half past twelve, who else would you call?</p><div class="actions"><button id="reset">Start again</button></div>
+<footer><div class="label">A separate printable collection</div><h2>Dead Letters</h2><p>In Dead Letters, a letter in Aunt Nell’s handwriting turns up at her funeral. Play the three cases alone or with a partner, then use your answers to solve the finale. Each case includes a question to discuss.</p><a href="https://www.etsy.com/listing/4646475370/dead-letters-book-club-games-3-printable" data-etsy="4646475370">View Dead Letters on Etsy · US$5.95</a></footer></main>
 <script>
 const choices=[...document.querySelectorAll('.grid button')],statusBox=document.querySelector('#feedback');
 choices.forEach((button,i)=>button.onclick=()=>{
  choices.forEach(b=>b.setAttribute('aria-pressed',b===button));
- statusBox.textContent=i===2?'Solved! Only Kit had a red cloth book with a ribbon before noon. Ada had no ribbon, Bea had a blue cover, and Lou borrowed too late.':'That choice conflicts with the evidence. Try another or open the hint.';
+ statusBox.textContent=i===2?document.querySelector("#answer p").textContent:["Ada’s book didn’t have a ribbon.", "Bea borrowed the blue book.", "", "The book was already gone when Lou came in at 12:15."][i];
 });
 document.querySelector('#reset').onclick=()=>{choices.forEach(b=>b.setAttribute('aria-pressed',false));statusBox.textContent='';document.querySelectorAll('details').forEach(d=>d.open=false);choices[0].focus()};
 </script></body></html>
