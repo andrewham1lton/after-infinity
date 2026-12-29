@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free printable book club mystery | The Vanishing Chapter | After Infinity</title>
+<link rel="canonical" href="https://afterinfinityapps.com/book-club-mystery/">
+<meta name="description" content="Free printable book club mystery for one or two. A signed chapter disappeared during tea. A witness saw the thief leave through the only open door with a single book. Each guest carried their own loan. Which guest took it? Play online or print a clue sheet. No sign-up.">
+<style>:root{--ink:#341c2b;--red:#973843;--gold:#ffab89}
+
+*{box-sizing:border-box}
+body{margin:0;background:#faf4e7;color:var(--ink);font:18px/1.48 Georgia,serif}
+header{background:var(--ink);color:#fff5df}
+.wrap{max-width:1020px;padding:24px 5%;margin:auto}
+header .wrap{display:grid;grid-template-columns:1fr 46%;align-items:center;gap:15px}
+img{width:100%;display:block}
+small,.label,button,a{font: bold 14px/1.4 Arial,sans-serif}
+small,.label{letter-spacing:1.7px;text-transform:uppercase}
+small{color:var(--gold);font-size:12px}
+h1{font:normal clamp(38px,5vw,66px)/1 Georgia;margin:14px 0}
+h2{font-size:27px;margin:12px 0}
+.label,a{color:var(--red)}
+main.wrap{max-width:790px;padding-top:20px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
+button,a{cursor:pointer;min-height:46px;padding:11px 14px;color:var(--ink);background:transparent;border:1px solid currentColor;border-radius:3px}
+a{display:inline-block}
+ol{padding-left:23px}
+li{padding-left:6px;margin:6px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid button{font-size:21px;text-align:left;font-family:Georgia}
+button span{display:block;font:15px/1.5 Arial}
+[aria-pressed=true],a{background:var(--ink);color:white}
+summary{cursor:pointer;padding:13px 0;font-weight:bold}
+#feedback:not(:empty){padding:16px;border-left:4px solid var(--red);background:#f1e5cf}
+:focus-visible{outline:3px solid #138795;outline-offset:3px}
+footer{border-top:1px solid;margin-top:24px;padding:15px 0 40px}
+details[open] p{animation:open .25s ease-out}
+@keyframes open{from{opacity:0;transform:translateY(-4px)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}
+}
+@media(max-width:650px){header .wrap{display:block;padding:0 5% 12px}
+img{width:100%;max-height:150px;object-fit:contain;margin:auto}
+header section{display:flex;flex-direction:column-reverse;align-items:center;text-align:center}
+header small{font-size:10px}
+h1{font-size:36px;margin:5px 0 10px}
+.grid{grid-template-columns:1fr}
+.label{font-size:11px}
+.grid button span{font-size:14px}
+body{font-size:17px}
+}
+
+@media print{header .wrap,main.wrap{display:block;padding:0}
+body,header,small,.label,.grid button{color:black!important;background:white!important;font-size:12pt}
+img,.bar button,details,footer,#feedback,.actions{display:none!important}
+.grid{grid-template-columns:1fr 1fr}
+h1{font-size:25pt}
+main.wrap{max-width:none}
+.grid button{break-inside:avoid}
+}
+</style><script src="/count.js" defer></script>
+</head><body>
+<header><div class="wrap"><section><small>After Infinity &nbsp; / &nbsp; Dead Letters</small><h1>The Vanishing Chapter</h1></section><img src="plate.webp" alt=""></div></header>
+<main class="wrap"><div class="bar"><div class="label">Free printable book club mystery</div><button onclick="window.print()">Print clues</button></div>
+<p>A signed chapter disappeared during tea. A witness saw the thief leave through the only open door with a single book. Each guest carried their own loan. Which guest took it?</p><h2>The evidence</h2><ol>
+<li>The thief’s book was borrowed before noon.</li>
+<li>The witness saw a ribbon hanging from the book.</li>
+<li>A torn scrap caught on the door was red cloth from the cover.</li></ol>
+<h2>Choose a guest</h2><p>Play solo or in pairs. Compare your reasoning before you choose.</p>
+<div class="grid">
+<button aria-pressed="false">Ada<span>11:15 · Red cloth · No ribbon</span></button>
+<button aria-pressed="false">Bea<span>11:45 · Blue cloth · Ribbon</span></button>
+<button aria-pressed="false">Kit<span>11:30 · Red cloth · Ribbon</span></button>
+<button aria-pressed="false">Lou<span>12:15 · Red cloth · Ribbon</span></button></div>
+<div id="feedback" role="status"></div>
+<details><summary>Give me a hint</summary><p>The ribbon belongs to the book. Its colour is irrelevant. Look at the cover.</p></details>
+<details id="answer"><summary>Show the solution</summary><p>Only Kit had a red cloth book with a ribbon before noon. Ada had no ribbon, Bea had a blue cover, and Lou borrowed too late.</p></details>
+<h2>Discuss together</h2><p>Which detail would you remove to make a second guest look guilty? Defend that guest’s innocence.</p><div class="actions"><button id="reset">Start again</button></div>
+<footer><div class="label">A separate printable collection</div><h2>Dead Letters</h2><p>Three gothic mysteries with discussion prompts and a bonus finale for one or two players. Personal use. This free warm-up is separate.</p><a href="https://www.etsy.com/listing/4646475370/dead-letters-book-club-games-3-printable" data-etsy="4646475370">View Dead Letters on Etsy · US$5.95</a></footer></main>
+<script>
+const choices=[...document.querySelectorAll('.grid button')],statusBox=document.querySelector('#feedback');
+choices.forEach((button,i)=>button.onclick=()=>{
+ choices.forEach(b=>b.setAttribute('aria-pressed',b===button));
+ statusBox.textContent=i===2?'Solved! Only Kit had a red cloth book with a ribbon before noon. Ada had no ribbon, Bea had a blue cover, and Lou borrowed too late.':'That choice conflicts with the evidence. Try another or open the hint.';
+});
+document.querySelector('#reset').onclick=()=>{choices.forEach(b=>b.setAttribute('aria-pressed',false));statusBox.textContent='';document.querySelectorAll('details').forEach(d=>d.open=false);choices[0].focus()};
+</script></body></html>
