@@ -10,6 +10,12 @@
   try {
     const parent = new URL(document.referrer);
     from = parent.hostname.replace(/^www\./, "");
+    // Only these two on-site transitions. Campaign tags still take priority.
+    if (parent.origin === location.origin) {
+      const guide = "/simmer-down/ademhalingsoefeningen.html";
+      if (parent.pathname === "/simmer-down/nl/" && location.pathname === guide) via = "site-nl-landing";
+      if (parent.pathname === guide && location.pathname === "/simmer-down/breathing-timer.html") via = "site-nl-guide";
+    }
     if (parent.origin === location.origin && location.pathname === "/team-building-planner/") {
       if (parent.pathname === "/team-building-planner/30-minute-staff-meeting/") via = "site-agenda";
       if (parent.pathname === "/team-building-planner/printable-office-mystery/") via = "site-mystery";
