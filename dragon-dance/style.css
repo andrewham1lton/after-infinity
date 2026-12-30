@@ -1,13 +1,27 @@
 * { box-sizing: border-box }
+html { min-height: 100%; background: #faf6ed; }
 body {
   margin: 0 auto;
   max-width: 66rem;
   padding: 0 clamp(1.25rem, 5vw, 4rem);
   color: #262823;
-  background: linear-gradient(#faf6ed85, #faf6ed85), #faf6ed url(paper.webp) center top / 38rem auto repeat;
+  min-height: 100vh;
+  position: relative;
+  isolation: isolate;
   font: 1.13rem/1.58 Georgia, serif;
   overflow-wrap: anywhere;
 }
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  background: linear-gradient(#faf6ed99, #faf6ed55), url(paper.webp) center bottom / max(100%, 42rem) auto no-repeat;
+  pointer-events: none;
+}
+html { overflow-x: clip }
 a { color: #893121; text-underline-offset: .2em }
 a:hover { color: #49160c }
 :focus-visible { outline: 2px solid; outline-offset: 4px }
@@ -30,12 +44,30 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin: .2em 0 .4em; letter-spacing: -
 h2 { font-size: 1.65rem; margin: 1.5em 0 .4em }
 p { margin: 0 0 .95em; text-wrap: pretty }
 .title { color: #893121; margin: 0 }
-.cover { display: grid; max-width: none; gap: 4%; grid-template-columns: 48% 48%; align-items: center; margin: clamp(3rem, 10vh, 7rem) auto }
+.cover { display: grid; max-width: none; gap: 0 4%; grid-template-columns: 48% 48%; align-items: center; margin: clamp(1.5rem, 4vh, 4rem) auto 0 }
 .cover h1 { margin: 0 0 .4em }
 .cover img { display: block; width: 100%; height: auto }
 .cover .lead { font-size: clamp(1.35rem, 2.5vw, 1.75rem); line-height: 1.35 }
 .store { color: #893121; font-style: italic }
+.store:has(a) { display:inline-block; margin:0 1.4rem 0 0 }
+.store .button { display:inline-block; padding:.65em 1.1em; background:#842d1b; color:#fffaf0; text-decoration:none; font-style:normal; border-radius:4px }
+.store .button:hover { background:#572113 }
+.home { color:#842d1b; font-weight:600 }
+.screens {
+  grid-column:1/-1;
+  display:flex;
+  justify-content:center;
+  gap:clamp(1rem, 5vw, 4rem);
+  border-top:1px solid #63574755;
+  margin-top:clamp(2rem, 5vw, 4rem);
+  padding:clamp(2rem, 4vw, 3rem) 0;
+}
+.screens figure { margin:0; width:min(46%, 17rem); text-align:center }
+.screens img { border-radius:6% / 3.4%; box-shadow:0 12px 32px #3b2c2220,0 0 0 1px #43332530 }
+.screens figcaption { margin-top:1rem; font-size:clamp(1.05rem, 2vw, 1.35rem); font-style:italic }
+footer { margin-top:0; padding-bottom:2rem }
 @media(max-width: 47rem) {
+  .screens { padding-bottom:0 }
   .cover { display: block; margin: .5rem auto 2rem; max-width: 26rem }
   .cover > img { width: min(75%, 32vh); margin: auto }
   .cover h1 { width: 94%; margin: .4em auto .55em }
