@@ -23,16 +23,16 @@
   :root {
     --paper: #0C0C0D; --ink: #F4F1EA; --mute: #9C9990; --rule: #2B2B2D; --ember: #FF4A1C;
     --gutter: clamp(20px, 5vw, 64px);
-    --mark-h: clamp(92px, 19vw, 208px);
+    --mark-h: clamp(64px, 10vw, 108px);
     --mark-w: calc(var(--mark-h) * 1.8608);
-    --icon: clamp(84px, 11vw, 128px);
+    --icon: clamp(46px, 6vw, 72px);
     --loop: calc(var(--icon) * 1.76);
     --type: "Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
   body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.5 var(--type); -webkit-font-smoothing: antialiased; overflow-x: clip; }
-  main { max-width: 1240px; margin: 0 auto; padding: clamp(28px, 6vw, 76px) var(--gutter) 56px; }
+  main { max-width: 1240px; margin: 0 auto; padding: clamp(22px, 3vw, 38px) var(--gutter) 56px; }
 
   .lockup { position: relative; }
   .lockup::before { content: ""; position: absolute; top: 0; left: 0; width: 100vw; height: var(--mark-h); background: var(--ink); -webkit-mask: url(mark-line-large.png) left center / auto 100% no-repeat; mask: url(mark-line-large.png) left center / auto 100% no-repeat; animation: reveal 1.5s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
@@ -41,85 +41,89 @@
   h1 { margin: calc(var(--mark-h) * 0.064) 0 0; width: calc(var(--mark-w) * 1.1436); aspect-ratio: 1330 / 205; background: var(--ink); -webkit-mask: url(wordmark.png) left center / contain no-repeat; mask: url(wordmark.png) left center / contain no-repeat; }
   h1 span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-  ul { list-style: none; margin: 0; padding: 0; }
-  .app { position: relative; }
-  .lasso { position: absolute; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); overflow: visible; pointer-events: none; }
-  .line { fill: none; stroke: var(--ink); stroke-linecap: butt; }
-  .spark { fill: var(--ember); opacity: 0; }
-  .row { position: relative; display: grid; grid-template-columns: var(--loop) minmax(0, 1fr) auto; grid-template-areas: "held title shots" "held about shots"; align-items: center; column-gap: clamp(22px, 3.6vw, 52px); row-gap: 18px; padding: clamp(52px, 8vw, 112px) 0; }
-  .app:nth-child(odd) .row { grid-template-columns: auto minmax(0, 1fr) var(--loop); grid-template-areas: "shots title held" "shots about held"; }
-  .held { grid-area: held; display: grid; place-items: center; width: var(--loop); height: var(--loop); }
-  .held img { display: block; width: var(--icon); height: var(--icon); border-radius: 22.5%; }
-  .title { grid-area: title; align-self: end; }
-  .about { grid-area: about; align-self: start; }
-  h2 { margin: 0; font-size: clamp(2.2rem, 4.4vw, 3.2rem); font-weight: 500; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
-  .kind { margin: 10px 0 0; font-size: clamp(1.15rem, 1.9vw, 1.5rem); line-height: 1.2; color: var(--mute); }
-  .does { margin: 0 0 20px; max-width: 30ch; font-size: clamp(1.1rem, 1.5vw, 1.25rem); line-height: 1.4; text-wrap: balance; }
-  .page { color: inherit; text-decoration: none; }
-  .page::after { content: ""; position: absolute; inset: 0; }
-  .get { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; padding: 13px 16px 13px 20px; background: var(--ink); color: var(--paper); font-size: 1.02rem; font-weight: 500; letter-spacing: 0.005em; white-space: nowrap; text-decoration: none; }
-  .get svg { width: 18px; height: 18px; transition: transform 0.18s ease; }
-  .get:hover svg { transform: translateX(5px); }
-  .page:focus-visible { outline: none; }
-  .page:focus-visible::after { outline: 3px solid var(--ink); outline-offset: 4px; }
-  .get:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
-  .shots { grid-area: shots; display: flex; gap: 14px; align-items: flex-start; }
-  .shots img { display: block; width: clamp(120px, 13.5vw, 184px); height: auto; border-radius: 13% / 6%; box-shadow: 0 0 0 1px var(--rule); background: var(--rule); }
-  .shots img + img { margin-top: clamp(18px, 2.6vw, 34px); }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; }
+  h2,h3,p { margin: 0; }
+  h2,h3,strong { font-weight: 500; line-height: 1.1; letter-spacing: -.025em; }
+  .shelves { margin: clamp(26px,4vw,46px) 0 0; display: flex; gap: 4%; border-block: 1px solid #575553; }
+  .shelves a { display:flex; flex:1; align-items:center; gap:14px; text-decoration:none; padding:24px 0; }
+  .shelves a:last-child { flex:1.55; }
+  .shelves a::after { content:"↓"; color:var(--ember); margin-left:auto; font-size:1.5rem; transition:transform .2s; }
+  .shelves a:hover::after { transform:translateY(4px); }
+  .shelves strong { font-size:clamp(1.25rem,2.25vw,2rem); }
+  .samples { display:flex; order:-1; }
+  .samples img { width:clamp(34px,3.5vw,52px); height:auto; border-radius:22%; box-shadow:0 0 0 2px var(--paper); }
+  .samples img+img { margin-left:-18px; }
+  .shelves a>img { width:clamp(64px,6vw,90px); order:-1; }
+  #catalog { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:6%; }
+  .app { position:relative; display:grid; border-bottom:1px solid var(--rule); }
+  .lasso { position:absolute; top:0; left:0; width:100%; height:100%; overflow:visible; pointer-events:none; }
+  .line { fill:none; stroke:var(--ink); }
+  .spark { fill:var(--ember); opacity:0; }
+  .js .line { stroke-dashoffset:var(--length); transition:stroke-dashoffset .75s ease; }
+  .js .on .line { stroke-dashoffset:0; }
+  .js .on .held img { animation:settle .45s ease; }
+  @keyframes settle { from { transform:scale(.88); } to { transform:scale(1); } }
+  .row { display:grid; grid-template-columns:var(--loop) minmax(0,1fr); grid-template-areas:"held title" "held about"; gap:7px clamp(15px,2.3vw,32px); padding:26px 0 17px; align-content:center; }
+  .app:nth-child(even) .row { grid-template-columns:minmax(0,1fr) var(--loop); grid-template-areas:"title held" "about held"; }
+  .held { grid-area:held; display:grid; place-items:center; align-self:center; height:var(--loop); }
+  .held img { width:var(--icon); height:var(--icon); border-radius:22.5%; }
+  .title { grid-area:title; }
+  .about { grid-area:about; }
+  .app h2 { font-size:clamp(1.55rem,2.35vw,2.2rem); overflow-wrap:anywhere; }
+  .page { text-decoration:none; }
+  .page::after { content:""; position:absolute; inset:0; }
+  .page:focus-visible::after { outline:2px solid var(--ember); }
+  .page:hover { text-decoration:underline; text-decoration-thickness:1px; }
+  .kind { color:#bdb9b1; margin-top:4px; font-size:1rem; }
+  .kind:empty { display:none; }
+  .does { font-size:1.04rem; line-height:1.32; max-width:42ch; }
+  .get { position:relative; display:inline-flex; min-height:44px; align-items:center; gap:6px; margin-right:14px; text-decoration:none; font-size:1rem; font-weight:500; }
+  .get svg { width:16px; height:16px; color:#ff7148; transform:rotate(-45deg); transition:transform .18s; }
+  .get:hover svg { transform:translate(2px,-2px) rotate(-45deg); }
+  .feature .get { background:var(--ink); color:var(--paper); }
+  #games { scroll-margin-top:14px; }
+  #games:target .page { text-decoration:underline; text-decoration-color:var(--ember); }
+  #mysteries { display:grid; grid-template-columns:1fr 1fr; gap:28px 6%; padding:48px 0; }
+  #mysteries h2 { grid-column:1/-1; font-size:clamp(2.1rem,4vw,3.6rem); }
+  #mysteries img,#mysteries svg { display:block; width:100%; height:auto; margin-bottom:20px; }
+  #mysteries small { color:#ff825e; font-size:1rem; }
+  #mysteries h3 { font-size:clamp(1.7rem,3vw,2.45rem); margin:6px 0 14px; }
+  #mysteries p { line-height:1.42; max-width:44ch; }
+  #mysteries p+p:not(:has(a)) { margin-top:10px; color:#c4c0b9; }
+  .shop-link { display:inline-flex; align-items:center; min-height:44px; padding:6px 0; }
+  article>a[data-etsy]:not([data-etsy="0"]) { background:var(--ink); color:var(--paper); padding:12px 18px; margin:15px 0; text-decoration:none; }
 
-  .js .line { stroke-dashoffset: var(--length); transition: stroke-dashoffset 1.3s cubic-bezier(0.65, 0, 0.2, 1); }
-  .js .on .line { stroke-dashoffset: 0; }
-  .js .held img { opacity: 0; transform: scale(0.8); transition: opacity 0.4s ease 0.62s, transform 0.55s cubic-bezier(0.2, 0.9, 0.2, 1.15) 0.62s; }
-  .js .on .held img { opacity: 1; transform: none; }
-
-  .shelves { margin: clamp(44px, 6vw, 80px) 0 0; }
-  .shelves a { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--rule); padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; }
-  .shelves a:last-child { border-bottom: 1px solid var(--rule); }
-  .shelves strong { display: block; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1; font-weight: 500; letter-spacing: -.035em; text-wrap: balance; }
-  .shelves strong::after { content: " ↘"; font-size: .62em; color: var(--ember); }
-  .shelves small { display: block; margin-top: 10px; color: var(--mute); font-size: clamp(1rem, 1.6vw, 1.3rem); }
-  .shelves a:hover small { color: var(--ink); }
-  .samples { display: flex; align-items: center; flex: none; padding-right: 3px; --size: clamp(52px, 7.6vw, 100px); }
-  .samples img { width: var(--size); height: var(--size); object-fit: cover; border-radius: 22%; outline: 3px solid var(--paper); }
-  .samples img + img { margin-left: calc(var(--size) * -.19); }
-  .prints img { border-radius: 50%; }
-  .prints img:last-child { object-position: 63% center; }
-  .shop-link { color: var(--ink); text-underline-offset: 6px; text-decoration-color: var(--ember); padding: 10px 0; }
-  .shop-link:hover { text-decoration-color: currentColor; }
-  @media(max-width:600px) {
-    .samples { --size: 13vw; }
-    .shelves strong { font-size: clamp(1.7rem, 8vw, 2.5rem); }
-    .shelves small { font-size: .92rem; }
+  footer { border-top:1px solid var(--rule); padding-top:24px; color:var(--mute); font-size:1rem; }
+  @media(max-width:920px) {
+    #catalog { grid-template-columns:1fr; }
+    .row { padding:18px 0 8px; gap:5px 18px; }
+    .app:nth-child(even) .row { grid-template-columns:var(--loop) minmax(0,1fr); grid-template-areas:"held title" "held about"; }
+    .does { max-width:58ch; }
+    .shelves a { gap:8px; }
+    .samples img+img { display:none; }
   }
-  #mysteries {border-block:1px solid var(--rule); padding:clamp(40px,7vw,92px) 0; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center}
-  #mysteries h2 {font-size:clamp(2.75rem,7vw,6rem); max-width:10ch}
-  #mysteries p {color:var(--mute); max-width:32ch}
-  #mysteries .office {margin-top:36px}
-  #mysteries .office h3 {font:500 clamp(1.35rem,2.4vw,1.8rem)/1.2 var(--type); margin:0}
-  #mysteries .office p {margin:10px 0 4px; max-width:39ch}
-  #mysteries .shop-link {display:inline-block; line-height:1.6}
-  .case-file {background:#eee7d7; color:#201f1e; padding:0}
-  .case-file img {display:block; width:100%; height:auto; border-bottom:5px solid var(--ember)}
-  .case-copy {padding:clamp(22px,3vw,40px)}
-  .case-file small {font:600 .8rem monospace; text-transform:uppercase; letter-spacing:.09em}
-  .case-file h3 {font:normal clamp(2rem,3.6vw,3.25rem)/1.05 Georgia,serif; margin:24px 0 12px}
-  .case-file a {color:inherit; display:inline-block; padding:14px 0; text-underline-offset:4px}
-  #mysteries .case-file p {color:inherit}
-  @media(max-width:760px){#mysteries {grid-template-columns:1fr}}
-  footer { margin-top: clamp(32px, 5vw, 64px); font-size: 0.95rem; color: var(--mute); }
-
-  @media (max-width: 860px) {
-    .row, .app:nth-child(odd) .row { align-items: center; padding: 40px 0; row-gap: 22px; }
-    .row { grid-template-columns: var(--loop) minmax(0, 1fr); grid-template-areas: "held title" "about about" "shots shots"; }
-    .app:nth-child(odd) .row { grid-template-columns: minmax(0, 1fr) var(--loop); grid-template-areas: "title held" "about about" "shots shots"; }
-    .title { align-self: center; }
-    .shots { gap: 12px; }
-    .shots img { width: min(calc(50% - 6px), 190px); }
-    .shots img + img { margin-top: 22px; }
+  @media(max-width:740px) {
+    .shelves { gap:6%; }
+    .shelves a,.shelves a:last-child { flex:0 1 auto; display:grid; grid-template-rows:40px auto; align-items:start; padding:14px 0; }
+    .shelves a:last-child { flex:1; }
+    .shelves a::after { display:none; }
+    .shelves strong { font-size:clamp(1.05rem,4.6vw,1.35rem); }
+    .samples img { width:40px; }
+    .shelves a>img { width:80px; }
+    #mysteries { grid-template-columns:1fr; padding:32px 0; }
+    .kind,.does,.get { font-size:.965rem; }
+    .get { margin-right:10px; gap:4px; }
+    .get:last-child { margin-right:0; }
+    .get svg { width:14px; }
+    .app h2 { font-size:1.45rem; }
+    .held { align-self:start; }
   }
-  @media (prefers-reduced-motion: reduce) {
-    .lockup::before { animation: none; }
-    .js .line, .js .held img, .get svg { transition: none; }
+  @media(max-width:365px) {
+    .row,.app:nth-child(even) .row { grid-template-areas:"held title" "about about"; align-items:center; }
+  }
+  @media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after { animation:none!important; transition:none!important; }
   }
 </style>
 <style>
@@ -143,8 +147,7 @@
 .posters span {display:block;white-space:nowrap}
 .from-film a:focus-visible,.posters button:focus-visible {outline:2px solid var(--ink);outline-offset:1px}
 .social .shelves {max-width:760px;margin:12px auto 0}
-.social .shelves strong {font-size:clamp(1.65rem, 4vw, 2.75rem)}
-.social .samples {--size:clamp(40px, 11vw, 68px)}
+
 
 .feature .get.preferred {background:var(--ink);color:var(--paper);font-weight:650;white-space:nowrap;line-height:1.2}
 .feature .get.alternate {display:flex;width:fit-content;background:none;border:none;padding:0;color:var(--mute);text-decoration:underline;text-underline-offset:4px}
@@ -166,14 +169,9 @@
     <h1><span>After Infinity</span></h1>
   </header>
   <nav class="shelves" aria-label="Explore">
-    <a href="#catalog">
-      <span><strong>Apps</strong><small>For iPhone and Android</small></span>
-      <span class="samples icons" aria-hidden="true"></span>
-    </a>
-    <a href="#mysteries">
-      <span><strong>Printable mysteries</strong><small>Solo, in pairs or with your team</small></span>
-      <span class="samples prints" aria-hidden="true"><img src="mysteries/DL-01.webp" alt=""><img src="mysteries/NC-02.webp" alt=""><img src="mysteries/BF-01.webp" alt=""></span>
-    </a>
+    <a href="#catalog"><strong>Apps</strong><span class="samples icons" aria-hidden="true"></span></a>
+    <a href="#games"><strong>Games</strong><span class="samples game" aria-hidden="true"></span></a>
+    <a href="#mysteries"><strong>Printable mysteries</strong><img src="mysteries/BF-01.webp" alt=""></a>
   </nav>
   <ul id="catalog" aria-label="Apps">
       <li class="app">
@@ -185,10 +183,9 @@
             <p class="kind">Barometric Pressure</p>
           </div>
           <div class="about">
-            <a class="get" href="https://apps.apple.com/us/app/lowlight-barometric-pressure/id6837884798" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.lowlight" data-play data-app="6837884798">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/lowlight-barometric-pressure/id6837884798" data-store aria-label="LowLight on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.lowlight" data-play data-app="6837884798" aria-label="LowLight on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/7a/08/f17a08e8-f47b-a808-ad96-e7046e1dffcf/1.3.0-en-US-IPHONE_67-1-c8710bb4.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/89/08/9d8908a4-69cf-b136-56f6-8c74b2f51f7c/1.3.0-en-US-IPHONE_67-2-a11ee96f.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -201,10 +198,9 @@
           </div>
           <div class="about">
             <p class="does">Build your own sleep sound from tones, binaural beats and real recordings.</p>
-            <a class="get" href="https://apps.apple.com/us/app/quiet-hours-isochronic-tones/id6826893743" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.quiethours" data-play data-app="6826893743">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/quiet-hours-isochronic-tones/id6826893743" data-store aria-label="Quiet Hours on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.quiethours" data-play data-app="6826893743" aria-label="Quiet Hours on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/38/9c/6a389cef-e8e9-6060-711a-84122aec8325/1.5.0-en-US-IPHONE_67-10-overnight-96d129b3.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/21/5a/13215afd-12ae-8eb0-dc8a-cc6d67cb205e/1.5.0-en-US-IPHONE_67-11-saved-4c967adc.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -217,10 +213,9 @@
           </div>
           <div class="about">
             <p class="does">Enter what you paid for flour and butter, and see what each batch costs.</p>
-            <a class="get" href="https://apps.apple.com/us/app/dough-math-cake-recipe-cost/id6837884777" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.doughmath" data-play data-app="6837884777">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/dough-math-cake-recipe-cost/id6837884777" data-store aria-label="Dough Math on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.doughmath" data-play data-app="6837884777" aria-label="Dough Math on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/94/7e/dc947eaf-958c-a23b-0e5a-94f2c1c9921b/1.6-en-US-IPHONE_67-01-balance-a73a7c7d.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/d1/86/29d1864d-5690-3cfd-4b20-f0d9f344b5da/1.6-en-US-IPHONE_67-02-recipe-aafc4177.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -233,10 +228,9 @@
           </div>
           <div class="about">
             <p class="does">Rest a fingertip on the camera and watch your heart rate follow your breathing.</p>
-            <a class="get" href="https://apps.apple.com/us/app/simmer-down-paced-breathing/id6835202432" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.simmerdown" data-play data-app="6835202432">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/simmer-down-paced-breathing/id6835202432" data-store aria-label="Simmer Down on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.simmerdown" data-play data-app="6835202432" aria-label="Simmer Down on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/17/36/61173690-e840-3b3c-5351-aec109ff0a4e/1320x2868-01-session.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/a3/01/fea30127-7d09-985c-53e8-d8c9fe97214d/1320x2868-02-summary.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -249,10 +243,9 @@
           </div>
           <div class="about">
             <p class="does">One big button for laps, rows or reps. It saves every tap.</p>
-            <a class="get" href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.beancounter" data-play data-app="6817199466">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/bean-counter-tally-clicker/id6817199466" data-store aria-label="Bean Counter on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.beancounter" data-play data-app="6817199466" aria-label="Bean Counter on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/cb/b6/4ccbb61e-9829-ac84-39a2-6c1f68c288e4/1-home.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/3d/f6/8e3df618-17fd-564e-7b48-3877c4400ff6/2-cycles.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -265,10 +258,9 @@
           </div>
           <div class="about">
             <p class="does">160 color-by-number pictures, including a teapot with a dragon problem.</p>
-            <a class="get" href="https://apps.apple.com/us/app/mild-vandalism-coloring-book/id6816164870" data-store>Get it on the App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.mildvandalism" data-play data-app="6816164870">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://apps.apple.com/us/app/mild-vandalism-coloring-book/id6816164870" data-store aria-label="Mild Vandalism on App Store">App Store<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.mildvandalism" data-play data-app="6816164870" aria-label="Mild Vandalism on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/e1/d6/d6e1d632-eef1-0862-1e5d-bc03742850d6/01-worlds.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/86/98/52869856-c2d3-f761-90fc-6dc612e7bfa6/02-color.png/600x1300bb.jpg" alt="" width="300" height="652" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -280,9 +272,8 @@
             <p class="kind"></p>
           </div>
           <div class="about">
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.givingcredit" data-play data-app="6832448684">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.givingcredit" data-play data-app="6832448684" aria-label="Giving Credit Donation Tracker on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="giving-credit/play/01-charities.png" alt="" width="300" height="533" loading="lazy"><img src="giving-credit/play/02-proof.png" alt="" width="300" height="533" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
@@ -295,48 +286,57 @@
           </div>
           <div class="about">
             <p class="does">Type in the size of a slab and see how many bags of concrete to buy.</p>
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed" data-play data-app="6840224205">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed" data-play data-app="6840224205" aria-label="SlabFinch on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="screed/play/01-calc.png" alt="" width="300" height="533" loading="lazy"><img src="screed/play/02-buy.png" alt="" width="300" height="533" loading="lazy"></div>
         </div>
       </li>
       <li class="app">
         <svg class="lasso" aria-hidden="true"><path class="line"/><circle class="spark"/></svg>
-        <div class="row">
+        <div class="row" id="games">
           <span class="held"><img src="dragon-dance/play/icon.png" alt="" width="128" height="128" loading="lazy"></span>
           <div class="title">
             <h2><a class="page" href="dragon-dance/">Dragon Dance</a></h2>
-            <p class="kind">Zen Ink</p>
+            <p class="kind">Zen Ink · Dragon path puzzle</p>
           </div>
           <div class="about">
-            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.dragondance" data-play data-app="6852158678">Get it on Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            <a class="get" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.dragondance" data-play data-app="6852158678" aria-label="Dragon Dance on Google Play">Google Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
           </div>
-          <div class="shots"><img src="dragon-dance/play/01-first.png" alt="" width="300" height="533" loading="lazy"><img src="dragon-dance/play/02-daily-board.png" alt="" width="300" height="533" loading="lazy"></div>
         </div>
       </li>
   </ul>
   <section id="mysteries" aria-label="Printable mysteries">
-    <div><h2>Printable mysteries</h2>
+    <h2>Printable mysteries</h2>
+    <article>
+      <img src="mysteries/BF-01.webp" width="1080" height="543" alt="A film reel with frames 08 and 10 on either side of a cut">
+      <small>Solo or in pairs</small>
+      <h3>The Missing Frame</h3>
+      <p>One negative was cut from a roll of film. Can you work out where the missing photograph was taken?</p>
+      <a class="shop-link" href="https://www.etsy.com/listing/4646485535" data-etsy="4646485535">View this case on Etsy ↗</a>
       <p>Pick a case to solve on your own or with a partner.</p>
       <p><a class="shop-link" href="/book-club-mystery/">Free printable book club mystery →</a></p>
       <p><a class="shop-link" href="/cold-case-game/">Free printable cold case game →</a></p>
       <a class="shop-link" href="https://www.etsy.com/shop/AfterInfinityPuzzles" data-etsy="0">Browse all cases on Etsy ↗</a>
-      <div class="office">
-        <h3>The Gilded Hour for teams</h3>
-        <p>An emerald vanishes at a charity ball. Three groups follow different clues. Can your team find the hiding place?</p>
-        <p>One $32 purchase covers all tables at one internal workplace event for 6–24 players plus one host. Print 10 pages per table.</p>
-        <p><a class="shop-link" href="/team-building-planner/">Free printable team building game and planner →</a></p>
+    </article>
+    <article class="office">
+      <svg viewBox="0 0 432 217" aria-hidden="true">
+        <rect width="432" height="217" fill="#102f31"/>
+        <g fill="none" stroke="#dbb87b">
+          <path d="M0 62H432M0 69H432M0 148H432M0 155H432"/>
+          <circle cx="216" cy="108.5" r="96" fill="#102f31" stroke-width="3"/>
+          <circle cx="216" cy="108.5" r="82" stroke-width="9" stroke-dasharray="1.3 3"/>
+          <path d="M216 36V181M144 108H288M40 108l17-17 17 17-17 17ZM358 108l17-17 17 17-17 17Z"/>
+          <path fill="#0e6655" stroke-width="3" d="M191 51H241L260 70V147L241 166H191L172 147V70Z"/>
+          <path fill="#29a382" d="M199 67H233L245 79V138L233 150H199L187 138V79Z"/>
+          <path fill="#08423a" d="M207 79H225L233 87V130L225 138H207L199 130V87Z"/>
+          <path d="M191 51L207 79M241 51L225 79M172 70L199 87M260 70L233 87M172 147L199 130M260 147L233 130M191 166L207 138M241 166L225 138"/>
+        </g>
+      </svg>
+      <small>For teams</small>
+      <h3>The Gilded Hour</h3>
+      <p>An emerald vanishes at a charity ball. Three groups follow different clues. Can your team find the hiding place?</p>
+      <p>One $32 purchase covers all tables at one internal workplace event for 6–24 players plus one host. Print 10 pages per table.</p>
         <a class="shop-link" href="https://www.etsy.com/listing/4647569284" data-etsy="4647569284">Office kit on Etsy · US$32 ↗</a>
-      </div>
-    </div>
-    <article class="case-file">
-      <img src="mysteries/BF-01.webp" width="1080" height="543" alt="A film reel with frames 08 and 10 on either side of a cut">
-      <div class="case-copy">
-        <small>Blackwater Files &nbsp; / &nbsp; Case 01</small>
-        <h3>The Missing Frame</h3>
-        <p>One negative was cut from a roll of film. Can you work out where the missing photograph was taken?</p>
-        <a href="https://www.etsy.com/listing/4646485535" data-etsy="4646485535">View this case on Etsy ↗</a>
-      </div>
+        <p><a class="shop-link" href="/team-building-planner/">Free printable team building game and planner →</a></p>
     </article>
   </section>
   <footer>© 2026 After Infinity LLC</footer>
@@ -358,14 +358,17 @@
   const apps = [...document.querySelectorAll(".app")];
   // Reuse the live rows so launch-scoped builds never need a second set of store URLs.
   const icons = document.querySelector(".samples.icons");
-  for (const app of apps.slice(0, 3)) icons.append(app.querySelector(".held img").cloneNode());
+  for (const app of apps.filter(a=>!a.querySelector("#games")).slice(0, 3)) icons.append(app.querySelector(".held img").cloneNode());
+  const game = document.querySelector("#games .held img");
+  if (game) document.querySelector(".samples.game").append(game.cloneNode());
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  const centreRight = box => box.left + box.width/2 > document.documentElement.clientWidth/2;
   function loopAround(app) {
     const svg = app.querySelector(".lasso"), line = svg.querySelector(".line"), icon = app.querySelector(".held img");
     const band = svg.getBoundingClientRect(), box = app.querySelector(".held").getBoundingClientRect();
     const size = icon.offsetWidth, weight = size * 0.085, radius = size * 0.78, half = weight * 0.775, fillet = weight * 1.7;
-    const fromRight = app.matches(":nth-child(odd)");
+    const fromRight = centreRight(box);
     const y = box.top + box.height / 2 - band.top;
     const centre = box.left + box.width / 2 - band.left;
     const cx = fromRight ? band.width - centre : centre;
@@ -376,7 +379,7 @@
     };
     const [inX, inY] = join(-1), [outX, outY] = join(1);
     const x = (value) => (fromRight ? band.width - value : value).toFixed(1);
-    const bend = fromRight ? 1 : 0, around = fromRight ? 0 : 1, edge = -weight * 3;
+    const bend = fromRight ? 1 : 0, around = fromRight ? 0 : 1, edge = (fromRight ? band.right - document.documentElement.clientWidth : -band.left) - 3*weight;
     line.setAttribute("d", [
       "M", x(edge), y - half, "L", x(fx), y - half,
       "A", fillet, fillet, 0, 0, bend, x(inX), inY.toFixed(1),
@@ -408,14 +411,14 @@
 
   const drawAll = () => apps.forEach(loopAround);
   drawAll();
-  document.documentElement.classList.add("js");
+  if (!still && "IntersectionObserver" in window) document.documentElement.classList.add("js");
   new ResizeObserver(() => requestAnimationFrame(drawAll)).observe(document.body);
   const seen = new IntersectionObserver((entries) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       entry.target.classList.add("on");
       seen.unobserve(entry.target);
-      setTimeout(() => sendSpark(entry.target), 1250);
+      setTimeout(() => sendSpark(entry.target), 750);
     }
   }, { threshold: 0.28 });
   for (const app of apps) {
