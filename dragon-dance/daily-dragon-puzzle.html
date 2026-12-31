@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily dragon puzzle | Dragon Dance</title>
+<meta name="description" content="Can you clear the board without a hint? Compare first moves with a friend. Everyone gets the same web challenge for the day. Reload after midnight UTC for the next board in this seven-day rotation.">
+<link rel="canonical" href="https://afterinfinityapps.com/dragon-dance/daily-dragon-puzzle.html">
+<link rel="stylesheet" href="style.css">
+<script src="/count.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/">← After Infinity</a>
+  <nav><a href="./">Dragon Dance</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main class="puzzle"><p class="title">Dragon Dance</p><h1>Daily dragon puzzle</h1>
+        <section class="challenge">
+    <h2 id="question">Today’s challenge</h2>
+    <small id="day"></small>
+    <canvas id="ink" data-board="daily" aria-label="Dragon puzzle. Use the controls below to select by position."></canvas>
+    <p id="message" role="status">Can you clear the board without a hint?</p>
+    <button id="hint">Hint</button> <button id="again">Restart</button> <button id="share">Share</button>
+    <details><summary>Choose by row and column</summary><div id="choices"></div></details>
+    <noscript>Enable JavaScript to play this puzzle.</noscript>
+    <script defer src="ink.js"></script><script defer src="sample.js"></script>
+  </section>
+        <p class="store"><a class="button" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.dragondance" data-play data-app="6852158678">Get it on Google Play</a></p>
+<script>const source = (function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+})(location.search,document.referrer);
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-daily-dragon-puzzle";
+  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  for (const play of document.querySelectorAll("a[data-play]")) play.href += "&referrer=" + encodeURIComponent("utm_source=afterinfinityapps.com&utm_medium=site&utm_campaign=" + campaign);</script>
+        <p>Compare first moves with a friend. Everyone gets the same web challenge for the day. Reload after midnight UTC for the next board in this seven-day rotation.</p><p>The app has its own Daily Puzzle. You can leave it halfway through and return the same day without losing your place in the main journey.</p></main><nav class="more" aria-label="More puzzles"><a href="offline-logic-puzzles.html">Free offline logic puzzles</a><a href="tap-away-puzzle.html">Tap away puzzle game</a><a href="relaxing-puzzles.html">Relaxing puzzles without ads</a></nav>
+<footer><a href="/">← Back to home</a><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relaxing puzzles without ads | Dragon Dance</title>
+<meta name="description" content="Take your time. Tap a head with room to fly. Start at the outside and work inward. Pause after each flight and see what opens up. There’s no clock here and you can start over as often as you like.">
+<link rel="canonical" href="https://afterinfinityapps.com/dragon-dance/relaxing-puzzles.html">
+<link rel="stylesheet" href="style.css">
+<script src="/count.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/">← After Infinity</a>
+  <nav><a href="./">Dragon Dance</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main class="puzzle"><p class="title">Dragon Dance</p><h1>Relaxing puzzles without ads</h1>
+        <section class="challenge">
+    <h2 id="question">Unwind under the moon</h2>
+    
+    <canvas id="ink" data-board="2" aria-label="Dragon puzzle. Use the controls below to select by position."></canvas>
+    <p id="message" role="status">Take your time. Tap a head with room to fly.</p>
+    <button id="hint">Hint</button> <button id="again">Restart</button> <button id="share">Share</button>
+    <details><summary>Choose by row and column</summary><div id="choices"></div></details>
+    <noscript>Enable JavaScript to play this puzzle.</noscript>
+    <script defer src="ink.js"></script><script defer src="sample.js"></script>
+  </section>
+        <p class="store"><a class="button" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.dragondance" data-play data-app="6852158678">Get it on Google Play</a></p>
+<script>const source = (function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+})(location.search,document.referrer);
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-relaxing-puzzles";
+  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  for (const play of document.querySelectorAll("a[data-play]")) play.href += "&referrer=" + encodeURIComponent("utm_source=afterinfinityapps.com&utm_medium=site&utm_campaign=" + campaign);</script>
+        <p>Start at the outside and work inward. Pause after each flight and see what opens up. There’s no clock here and you can start over as often as you like.</p><p>Dragon Dance has no ads. In the app, every 25th puzzle reveals a painting. Hints and heart refills use coins, and buying extra coins is optional.</p></main><nav class="more" aria-label="More puzzles"><a href="offline-logic-puzzles.html">Free offline logic puzzles</a><a href="tap-away-puzzle.html">Tap away puzzle game</a><a href="daily-dragon-puzzle.html">Daily dragon puzzle</a></nav>
+<footer><a href="/">← Back to home</a><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></footer>
+</body>
+</html>
