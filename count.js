@@ -26,10 +26,24 @@
   // Search can index a shared bio URL. Do not propagate an obsolete social tag.
   const bio = !["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
     && asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked : "";
-  // A shared URL can retain this tag. Keep it distinct from observed referrers.
-  const tagged = !document.referrer && params.getAll("utm_source").length === 1
-    && params.get("utm_source") === "chatgpt.com";
-  const source = bio ? bio + "-bio" : inside ? via || "site" : from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + host : tagged ? "tag-chatgpt" : "direct";
+  // Exact assistant domains only. General search, social and first-label
+  // lookalikes cannot identify which assistant, if any, sent a visitor.
+  const assistants = new Map([
+    ["chatgpt.com", "chatgpt"], ["chat.openai.com", "chatgpt"],
+    ["claude.ai", "claude"], ["gemini.google.com", "gemini"],
+    ["perplexity.ai", "perplexity"], ["copilot.microsoft.com", "copilot"],
+    ["grok.com", "grok"], ["chat.deepseek.com", "deepseek"],
+    ["meta.ai", "meta-ai"], ["chat.mistral.ai", "mistral"],
+    ["you.com", "you"], ["poe.com", "poe"], ["chat.qwen.ai", "qwen"]
+  ]);
+  const assistant = assistants.get(from);
+  // A shared URL can retain a tag. Count separately, without copying it.
+  const tags = params.getAll("utm_source");
+  const tag = !document.referrer && tags.length === 1 && assistants.get(tags[0].toLowerCase().replace(/^www\./, ""));
+  const reserved = new Set(assistants.values());
+  const generic = from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + (reserved.has(host) ? "other" : host) : "direct";
+  const source = bio ? bio + "-bio" : inside ? via || "site" :
+    assistant ? "web-" + assistant : tag ? "tag-" + tag : generic;
   if (bio) {
     for (const link of document.querySelectorAll("a[href]")) {
       try {
