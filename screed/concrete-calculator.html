@@ -92,6 +92,7 @@
       <p class="row"><span id="bag-bill">Bags</span><span class="fig" id="bag-total">–</span></p>
       <p class="row"><span id="mix-bill">Ready-mix</span><span class="fig" id="mix-total">–</span></p>
       <p id="winner">Enter both prices to compare.</p>
+      <p id="fee-limit"></p>
       <p id="threshold"></p>
     </div>
     <p class="foot">Estimates exclude pickup, labor and tax. Bag counts round up. Ready-mix rounds up to the next quarter unit before applying the billing minimum. Switching units clears supplier prices.</p>
@@ -179,7 +180,7 @@
     var perBag = readPrice("price-bag"), perUnit = readPrice("price-mix");
     var fee = readPrice("delivery"), minimum = readPrice("minimum");
     show("bag-bill", "Bags"); show("mix-bill", "Ready-mix");
-    show("bag-total", "–"); show("mix-total", "–"); show("threshold", "");
+    show("bag-total", "–"); show("mix-total", "–"); show("threshold", ""); show("fee-limit", "");
     if (!(count > 0) || !Number.isSafeInteger(count)) {
       show("winner", "Check slab measurements."); return;
     }
@@ -198,6 +199,10 @@
     show("bag-bill", fmt(count, 0) + " bags · " + fmt(count * bag[2], 0) + " " + bag[3]);
     show("mix-bill", fmt(bill / 100, 2) + (units === "imperial" ? " yd³" : " m³") + " billed");
     show("bag-total", money(bagTotal)); show("mix-total", money(mixTotal));
+    var feeLimit = bagTotal - (mixTotal - fee);
+    show("fee-limit", feeLimit < 0 ? "Bags cost less even with free delivery." :
+      feeLimit === 0 ? "Any delivery fee makes bags cheaper." :
+      "The totals match at " + money(feeLimit) + " in delivery and fees. Above that, bags cost less.");
     var delta = bagTotal - mixTotal;
     show("winner", delta === 0 ? "The totals match." :
       (delta > 0 ? "Ready-mix costs " : "Bags cost ") + money(Math.abs(delta)) + " less.");
