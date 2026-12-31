@@ -38,7 +38,7 @@ header a { text-decoration: none }
 header a:hover, header [aria-current] { text-decoration: underline }
 header > a { color: inherit }
 footer { margin-top: 2rem; border-top: 1px solid #63574755 }
-main { max-width: 37rem; margin: 2.5rem auto 4rem }
+main, .about { max-width: 37rem; margin: 2.5rem auto 4rem }
 h1, h2 { font-weight: normal; line-height: 1.1; text-wrap: balance }
 h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin: .2em 0 .4em; letter-spacing: -.04em }
 h2 { font-size: 1.65rem; margin: 1.5em 0 .4em }
