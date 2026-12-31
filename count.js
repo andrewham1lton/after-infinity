@@ -5,7 +5,8 @@
 // so a tap two pages in is still credited to where the visit began. The other end is worker.mjs.
 (() => {
   const to = "https://count.afterinfinityapps.com/hit";
-  const asked = new URLSearchParams(location.search).get("src");
+  const params = new URLSearchParams(location.search);
+  const asked = params.get("src");
   let from = "", via = "";
   try {
     const parent = new URL(document.referrer);
@@ -25,7 +26,10 @@
   // Search can index a shared bio URL. Do not propagate an obsolete social tag.
   const bio = !["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
     && asked && /^[a-z0-9-]{2,20}$/.test(asked) ? asked : "";
-  const source = bio ? bio + "-bio" : inside ? via || "site" : from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + host : "direct";
+  // A shared URL can retain this tag. Keep it distinct from observed referrers.
+  const tagged = !document.referrer && params.getAll("utm_source").length === 1
+    && params.get("utm_source") === "chatgpt.com";
+  const source = bio ? bio + "-bio" : inside ? via || "site" : from && /^[a-z0-9-]{2,26}$/.test(host) ? "web-" + host : tagged ? "tag-chatgpt" : "direct";
   if (bio) {
     for (const link of document.querySelectorAll("a[href]")) {
       try {
