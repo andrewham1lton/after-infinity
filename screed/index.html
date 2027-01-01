@@ -14,17 +14,30 @@
 <link rel="alternate" hreflang="ja" href="https://afterinfinityapps.com/screed/ja/">
 <link rel="alternate" hreflang="zh-Hant" href="https://afterinfinityapps.com/screed/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/screed/">
+<style>
+  .band a[data-play] { display:inline-block; margin-top:8px; padding:12px 18px; border-radius:12px; background:var(--ink); color:var(--vest); text-decoration:none; }
+  main nav { flex-wrap:wrap; }
+</style>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://afterinfinityapps.com/screed/">
+<meta property="og:title" content="SlabFinch: Concrete Calculator">
+<meta property="og:description" content="Type in the size of a slab and see how many bags of concrete to buy.">
+<meta property="og:image" content="https://afterinfinityapps.com/screed/play/icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlabFinch","url":"https://afterinfinityapps.com/screed/","image":"https://afterinfinityapps.com/screed/play/icon.png","operatingSystem":"Android 8 or later","downloadUrl":"https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed","inLanguage":"en","publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}}</script>
 <script src="/count.js" defer></script>
 </head>
 <body>
 <div class="page">
-<nav><a class="name" href="./" aria-current="page">SlabFinch</a><a href="#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<nav><a class="name" href="../">After Infinity</a><a href="#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <main>
   <div class="band">
     <h1>SlabFinch</h1>
     <p class="lab">Concrete and landscape calculator</p>
     <p>Pouring a 10 × 10 ft patio at 4 in deep? With 10% waste, compare 62 bags of 80 lb mix with 1.5 cubic yards of ready-mix. Enter your prices and pickup costs to see which costs less.</p>
+  <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed" data-play data-app="6840224205">Get SlabFinch on Google Play</a></p>
   </div>
+<figure data-play-gallery aria-label="SlabFinch screenshots" style="display:flex;justify-content:space-between;max-width:420px;margin:32px auto"><img src="play/01-calc.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"><img src="play/02-buy.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"></figure>
 
   <section>
     <h2>What it does</h2>
@@ -32,7 +45,7 @@
       <p>Slabs, footings, columns, steps, curbs and walls. Gravel, stone, sand, mulch and topsoil by area and depth. Pavers with their base, and a rebar grid that counts bars. Feet and inches or metric. Every calculator is free, works offline and needs no account.</p>
       <p>Keep unlimited results and share an order as text for free. Field tools draw an L-shaped slab with two depths, subtract openings, plan rebar cuts and count mesh sheets.</p>
       <p>SlabFinch Pro adds multi-item jobs, supplier prices and branded PDF quotes. Keep a dated copy before changing prices. New buyers in the US pay $4.99 once.</p>
-      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.screed&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-home" data-app="6840224205">Get SlabFinch on Google Play</a></p>
+
     </div>
     <p class="foot">Estimates, with the waste allowance shown. Check measurements before you order.</p>
   </section>
@@ -73,7 +86,20 @@
   </section>
 <nav class="langs" style="display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:2.5em;font-size:0.9em" aria-label="Language"><span lang="en" aria-current="page">English</span><a href="https://afterinfinityapps.com/screed/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="https://afterinfinityapps.com/screed/es-mx/" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="https://afterinfinityapps.com/screed/ja/" lang="ja" hreflang="ja">日本語</a><a href="https://afterinfinityapps.com/screed/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
 </main>
-<figure data-play-gallery aria-label="SlabFinch screenshots" style="display:flex;justify-content:space-between;max-width:420px;margin:32px auto"><img src="play/01-calc.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"><img src="play/02-buy.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"></figure>
+
 </div>
+<script>
+  const source = (function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+})(location.search,document.referrer);
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
+  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  for (const play of document.querySelectorAll("a[data-play]")) play.href += "&referrer=" + encodeURIComponent("utm_source=afterinfinityapps.com&utm_medium=site&utm_campaign=" + campaign);
+</script>
 </body>
 </html>

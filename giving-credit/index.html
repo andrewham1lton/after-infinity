@@ -8,16 +8,29 @@
 <link rel="canonical" href="https://afterinfinityapps.com/giving-credit/">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  .band a[data-play] { display:inline-block; margin-top:8px; padding:12px 18px; border-radius:12px; background:var(--ink); color:var(--vest); text-decoration:none; }
+  main nav { flex-wrap:wrap; }
+</style>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://afterinfinityapps.com/giving-credit/">
+<meta property="og:title" content="Giving Credit: Donation Tracker">
+<meta property="og:description" content="Snap a photo of each donation and see the year’s total in one place.">
+<meta property="og:image" content="https://afterinfinityapps.com/giving-credit/play/icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Giving Credit","url":"https://afterinfinityapps.com/giving-credit/","image":"https://afterinfinityapps.com/giving-credit/play/icon.png","operatingSystem":"Android 8 or later","downloadUrl":"https://play.google.com/store/apps/details?id=com.afterinfinityapps.givingcredit","inLanguage":"en","publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}}</script>
 <script src="/count.js" defer></script>
 </head>
 <body>
 <main>
-  <header><a href="./"><img src="icon.svg" alt="">Giving Credit</a></header>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <header><img src="icon.svg" alt=""></header>
+  <nav><a href="../">After Infinity</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>Giving Credit</h1>
   <p>A clean record of everything you give. Snap the receipt or photograph the drop-off, confirm what it’s worth, and have one summary ready at tax time. No account, ads or tracking.</p>
+<p class="store"><a class="button" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.givingcredit" data-play data-app="6832448684">Get it on Google Play</a></p>
+<figure data-play-gallery aria-label="Giving Credit Donation Tracker screenshots" style="display:flex;justify-content:space-between;max-width:420px;margin:32px auto"><img src="play/01-charities.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"><img src="play/02-proof.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"></figure>
   <p>Starting with version 1.2, keep unlimited records and share PDF, CSV and proof bundles free. Try the sample to see what a missing letter looks like. While Annual is active, create editable Form 8283 Section A and TurboTax Desktop TXF files for any year in your records. You keep the files you save.</p>
-  <p class="store"><a class="button" href="https://play.google.com/store/apps/details?id=com.afterinfinityapps.givingcredit&amp;referrer=utm_source%3Dafterinfinityapps.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-home" data-app="6832448684">Get it on Google Play</a></p>
+
   <p>Giving Credit keeps records and totals. It doesn’t give tax advice: you and your preparer decide what to deduct.</p>
   <p>Used ItsDeductible? See <a href="itsdeductible-alternative.html">Giving Credit as an ItsDeductible alternative</a>, including how to import your exported files.</p>
 
@@ -43,6 +56,19 @@
     <p><a href="support.html#pricing">Pricing and purchase help</a></p>
   </section>
 </main>
-<figure data-play-gallery aria-label="Giving Credit Donation Tracker screenshots" style="display:flex;justify-content:space-between;max-width:420px;margin:32px auto"><img src="play/01-charities.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"><img src="play/02-proof.png" alt="" loading="lazy" style="width:46%;height:auto;align-self:start;border-radius:12px"></figure>
+
+<script>
+  const source = (function bioSource(search, referrer) {
+  let host = "";
+  try { host = new URL(referrer).hostname.replace(/^www\./, "").split(".")[0]; } catch {}
+  return ["google","bing","duckduckgo","yahoo","ecosia","baidu","yandex"].includes(host)
+    ? null : new URLSearchParams(search).get("src");
+})(location.search,document.referrer);
+  let from = "";
+  try { from = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "").split(".")[0] : ""; } catch {}
+  const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home";
+  for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
+  for (const play of document.querySelectorAll("a[data-play]")) play.href += "&referrer=" + encodeURIComponent("utm_source=afterinfinityapps.com&utm_medium=site&utm_campaign=" + campaign);
+</script>
 </body>
 </html>

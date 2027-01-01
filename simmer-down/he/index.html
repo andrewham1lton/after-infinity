@@ -71,7 +71,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400..600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Simmer Down: הרפיה עם דופק הלב בזמן אמת","operatingSystem":"iOS 26.0 or later, Android 8 or later","applicationCategory":"Health & Fitness","softwareVersion":"1.4.2","image":"https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg","url":"https://afterinfinityapps.com/simmer-down/he/","downloadUrl":"https://apps.apple.com/app/id6835202432","inLanguage":"he","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Simmer Down: הרפיה עם דופק הלב בזמן אמת","operatingSystem":"iOS 26.0 or later","applicationCategory":"Health & Fitness","softwareVersion":"1.4.2","image":"https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg","url":"https://afterinfinityapps.com/simmer-down/he/","downloadUrl":"https://apps.apple.com/app/id6835202432","inLanguage":"he","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Simmer Down: הרפיה עם דופק הלב בזמן אמת","operatingSystem":"Android 8 or later","applicationCategory":"Health & Fitness","image":"https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg","url":"https://afterinfinityapps.com/simmer-down/he/","downloadUrl":"https://play.google.com/store/apps/details?id=com.afterinfinityapps.simmerdown","inLanguage":"he","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"After Infinity LLC","url":"https://afterinfinityapps.com/"}}]</script>
 <style>
   :root {
     --paper: #0C0C0D; --ink: #F4F1EA; --mute: #9C9990; --rule: #2B2B2D; --ember: #FF4A1C;
@@ -93,7 +93,7 @@
   a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 
   .lockup { position: relative; height: var(--mark-h); }
-  .lockup::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 100vw; background: var(--ink); -webkit-mask: url(../../mark-line.png) left center / auto 100% no-repeat; mask: url(../../mark-line.png) left center / auto 100% no-repeat; animation: reveal 1.25s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+  .lockup::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(50% + 50vw); background: var(--ink); -webkit-mask: url(../../mark-line.png) left center / auto 100% no-repeat; mask: url(../../mark-line.png) left center / auto 100% no-repeat; animation: reveal 1.25s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
   .mark { position: relative; display: block; width: var(--mark-w); height: var(--mark-h); }
   .mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
@@ -195,12 +195,12 @@
   </section>
 
   <dl class="facts">
-    <div><dt>מחיר</dt><dd>חינם להורדה</dd></div>
+    <div><dt>מחיר (iOS)</dt><dd>חינם להורדה</dd></div>
     <div><dt>מכשירים תואמים</dt><dd>iPhone · iOS 26.0+ · Android 8+</dd></div>
-    <div><dt>גודל</dt><dd><bdi>13 MB</bdi></dd></div>
-    <div><dt>שפות</dt><dd>44</dd></div>
-    <div><dt>גרסה</dt><dd>1.4.2 · 29 בדצמבר 2026</dd></div>
-    <div><dt>דירוג גיל</dt><dd>4+</dd></div>
+    <div><dt>גודל (iOS)</dt><dd><bdi>13 MB</bdi></dd></div>
+    <div><dt>שפות (iOS)</dt><dd>44</dd></div>
+    <div><dt>גרסה (iOS)</dt><dd>1.4.2 · 29 בדצמבר 2026</dd></div>
+    <div><dt>דירוג גיל (iOS)</dt><dd>4+</dd></div>
   </dl>
 
 
@@ -240,6 +240,10 @@
   const campaign = source && /^[a-z0-9-]{2,20}$/.test(source) ? source + "-bio" : /^[a-z0-9-]{2,26}$/.test(from) && from !== "afterinfinityapps" ? "web-" + from : "site-home-he";
   for (const store of document.querySelectorAll("a[data-store]")) store.href += (store.href.includes("?") ? "&" : "?") + "pt=128607626&ct=" + campaign + "&mt=8";
   for (const play of document.querySelectorAll("a[data-play]")) play.href += "&referrer=" + encodeURIComponent("utm_source=afterinfinityapps.com&utm_medium=site&utm_campaign=" + campaign);
+
+  const stores = document.querySelector(".stores");
+  const playButton = stores.querySelector("[data-play]");
+  if (playButton && /android/i.test(navigator.userAgent)) stores.prepend(playButton);
 
   const app = document.querySelector(".app");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
