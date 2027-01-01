@@ -161,7 +161,17 @@
       ["length", "width", "depth"].forEach(function (id) {
         var input = document.getElementById(id), n = num(input.value);
         var factor = id === "depth" ? 2.54 : 0.3048;
-        if (n !== null) { input.value = fmt(toMetric ? n * factor : n / factor, 2).replace(/,/g, ""); }
+        if (n !== null) {
+          // Keep enough precision for bag boundaries. Restore the original entry on a round trip.
+          var original = input.dataset.original;
+          var unchanged = input.value === input.dataset.converted;
+          input.dataset.original = input.value;
+          input.value = unchanged ? original : (toMetric ? n * factor : n / factor)
+            .toLocaleString("en-US", {useGrouping: false, maximumSignificantDigits: 14});
+          input.dataset.converted = input.value;
+        } else {
+          delete input.dataset.converted;
+        }
         document.getElementById("l-" + id).textContent = labels[event.target.value][id];
       });
       units = event.target.value;
