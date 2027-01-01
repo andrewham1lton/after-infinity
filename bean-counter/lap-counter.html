@@ -53,9 +53,27 @@
 (() => {
   const d = document.getElementById("dist"), u = document.getElementById("unit"), l = document.getElementById("lap"), out = document.getElementById("laps");
   const calc = () => {
-    const meters = (Number(d.value) || 0) * Number(u.value), n = meters / Number(l.value);
-    const shown = n.toLocaleString(undefined, { maximumFractionDigits: 1 }), one = shown === "1";
-    out.textContent = shown + (l.value === "400" ? (one ? " lap" : " laps") : (one ? " length" : " lengths"));
+    const meters = Number(d.value) * Number(u.value);
+    const distance = Number(l.value);
+    const count = meters / distance;
+    if (!Number.isFinite(count) || meters <= 0 || count > Number.MAX_SAFE_INTEGER) {
+      out.textContent = "Enter a positive distance.";
+      return;
+    }
+    // Avoid a phantom remainder for exact multiples such as 1,650 yards.
+    const nearest = Math.round(count);
+    const exact = Math.abs(count - nearest) <= Number.EPSILON * count * 2;
+    const whole = exact ? nearest : Math.floor(count);
+    const name = l.value === "400" ? "lap" : "length";
+    const parts = [];
+    if (whole) parts.push(whole.toLocaleString() + " " + name + (whole === 1 ? "" : "s"));
+    if (!exact) {
+      const yards = l.value === "22.86";
+      const remaining = (meters - whole * distance) / (yards ? 0.9144 : 1);
+      const amount = remaining < 0.01 ? "< 0.01" : remaining.toLocaleString(undefined, {maximumFractionDigits: 2});
+      parts.push(amount + "\u00a0" + (yards ? "yd" : "m"));
+    }
+    out.textContent = parts.join(" + ");
   };
   for (const el of [d, u, l]) el.addEventListener("input", calc);
   calc();
