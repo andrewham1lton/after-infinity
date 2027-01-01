@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,35 +148,36 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>ସହାୟତା</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ଆପଣଙ୍କ ଡିଭାଇସ୍, ଆପ୍ ସଂସ୍କରଣ ଓ କ’ଣ ଘଟିଲା ଜଣାନ୍ତୁ। ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ, ପାସୱାର୍ଡ କିମ୍ବା କାର୍ଡ ନମ୍ବର ପଠାନ୍ତୁ ନାହିଁ।</p></div><details class="help-jumps"><summary>ସହାୟତା (16)</summary><a href="#topic-1">Android · କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</a><a href="#topic-2">Android · Android</a><a href="#topic-3">Android · ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</a><a href="#topic-4">Android · ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</a><a href="#topic-5">Android · ନୂଆ ସେସନ</a><a href="#topic-6">Android · ଇତିହାସ</a><a href="#topic-7">Android · କିଣିଥିବା ସୁବିଧା କିପରି ଫେରାଇବି?</a><a href="#topic-8">Android · ସଦସ୍ୟତା ପରିଚାଳନା ବା ବାତିଲ କରନ୍ତୁ</a><a href="#topic-9">Android · ସହାୟତା</a><a href="#topic-10">iOS · କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</a><a href="#topic-11">iOS · ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</a><a href="#topic-12">iOS · ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</a><a href="#topic-13">iOS · ନୂଆ ସେସନ</a><a href="#topic-14">iOS · ଇତିହାସ</a><a href="#topic-15">iOS · ସବସ୍କ୍ରିପସନ</a><a href="#topic-16">iOS · ସହାୟତା</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</h2>
+      <h2 id="topic-1">କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</h2>
       <p>ଲାଇଟ ପାଖରେ ଥିବା ପଛ କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ ରଖନ୍ତୁ।</p>
       <p>ହାଲୁକାରେ ଛୁଅଁନ୍ତୁ। ଜୋରରେ ଚାପିଲେ ନାଡ଼ି ହଜିଯାଏ।</p>
       <p>Android ସେଟିଂରେ କ୍ୟାମେରା ଅନୁମତି ଦେଖନ୍ତୁ। କ୍ୟାମେରା ବିନା ମଧ୍ୟ ଅଭ୍ୟାସ କରିପାରିବେ।</p>
     </section>
     <section class="topic">
-      <h2>Android</h2>
+      <h2 id="topic-2">Android</h2>
       <p>Android ଆପ୍‌ରେ ଓଡ଼ିଆ ନାହିଁ। ତଳେ ବଟନ୍ ନାମ ଇଂରାଜୀରେ ଦିଆଯାଇଛି।</p>
     </section>
     <section class="topic">
-      <h2>ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</h2>
+      <h2 id="topic-3">ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</h2>
       <p>ଟିକିଏ ଆଲୋକ ପଶୁଛି। ଆଙ୍ଗୁଠିରେ କ୍ୟାମେରାକୁ ପୂରା ଘୋଡ଼ାନ୍ତୁ।</p>
       <p>ଏହାକୁ ସ୍କୋର କରିବା ପାଇଁ ଯଥେଷ୍ଟ ସ୍ଥିର ସ୍ପନ୍ଦନ ନଥିଲା। ଆଙ୍ଗୁଠି ମୁନ ହାଲୁକାରେ ରଖିଲେ ପ୍ରାୟତଃ ସାହାଯ୍ୟ ମିଳେ।</p>
     </section>
     <section class="topic">
-      <h2>ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</h2>
+      <h2 id="topic-4">ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</h2>
       <p>ଆଙ୍ଗୁଠି ଦରକାର ନାହିଁ। ଫୋନ ତଳେ ରଖନ୍ତୁ, ଇଚ୍ଛା ହେଲେ ଆଖି ବନ୍ଦ କରନ୍ତୁ, ଏବଂ କୋମଳ ଟ୍ୟାପଗୁଡ଼ିକୁ ଅନୁସରଣ କରନ୍ତୁ: ପ୍ରତି ନିଶ୍ୱାସ ନେବା ଆରମ୍ଭରେ ଗୋଟିଏ, ଛାଡ଼ିବାବେଳେ ଗୋଟିଏ।</p>
     </section>
     <section class="topic">
-      <h2>ନୂଆ ସେସନ</h2>
+      <h2 id="topic-5">ନୂଆ ସେସନ</h2>
       <p>ପ୍ରତ୍ୟେକ ସେସନ ଏହି ଗତି ଓ ଅବଧିରେ ଆରମ୍ଭ ହୁଏ। ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଆପଣ ତଥାପି ଯେକୌଣସିଟି ବଦଳାଇପାରିବେ।</p>
     </section>
     <section class="topic">
-      <h2>ଇତିହାସ</h2>
+      <h2 id="topic-6">ଇତିହାସ</h2>
       <p>ଏକ ମିନିଟରୁ କମ ସେସନ ଇତିହାସରେ ରଖାଯାଏ ନାହିଁ।</p>
     </section>
     <section class="topic plain">
@@ -173,18 +187,18 @@
       <p>Simmer Down ଆରାମ ଓ ନିଶ୍ୱାସ ଅଭ୍ୟାସ ପାଇଁ। ଏହା ଏକ ଚିକିତ୍ସା ଉପକରଣ ନୁହେଁ।</p>
     </section>
     <section class="topic">
-      <h2>କିଣିଥିବା ସୁବିଧା କିପରି ଫେରାଇବି?</h2>
+      <h2 id="topic-7">କିଣିଥିବା ସୁବିଧା କିପରି ଫେରାଇବି?</h2>
       <p>Google Play ରେ କିଣିବା ସମୟର Google ଖାତା ବାଛନ୍ତୁ। ଆପ୍‌କୁ ଫେରି ଏହି ପଦକ୍ଷେପ ନିଅନ୍ତୁ।</p>
       <p>Settings › Restore Purchases</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=or">Google Play ରେ ଟଙ୍କା ଫେରସ୍ତ ପାଇଁ ଅନୁରୋଧ କରନ୍ତୁ</a></p>
     </section>
     <section class="topic">
-      <h2>ସଦସ୍ୟତା ପରିଚାଳନା ବା ବାତିଲ କରନ୍ତୁ</h2>
+      <h2 id="topic-8">ସଦସ୍ୟତା ପରିଚାଳନା ବା ବାତିଲ କରନ୍ତୁ</h2>
       <p>Settings › Manage Subscription</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=or">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ସହାୟତା</h2>
+      <h2 id="topic-9">ସହାୟତା</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -193,30 +207,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</h2>
+      <h2 id="topic-10">କ୍ୟାମେରା ଉପରେ ଆଙ୍ଗୁଠି ମୁନ</h2>
       <p>ଲାଇଟ ପାଖରେ ଥିବା ଉପର କ୍ୟାମେରା ଉପରେ ତର୍ଜନୀର ମୁନ ରଖନ୍ତୁ।</p>
       <p>ହାଲୁକାରେ ଛୁଅଁନ୍ତୁ। ଜୋରରେ ଚାପିଲେ ନାଡ଼ି ହଜିଯାଏ।</p>
       <p>ହାଲୁକା ସ୍ପର୍ଶ ସବୁଠୁ ଭଲ। ଯେଉଁଠି ଆରାମଦାୟକ ଲାଗେ, ସେଠାରେ ହାତ ରଖନ୍ତୁ।</p>
     </section>
     <section class="topic">
-      <h2>ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</h2>
+      <h2 id="topic-11">ଆପଣଙ୍କ ନାଡ଼ି ଖୋଜୁଛି</h2>
       <p>ଟିକିଏ ଆଲୋକ ପଶୁଛି। ଆଙ୍ଗୁଠିରେ କ୍ୟାମେରାକୁ ପୂରା ଘୋଡ଼ାନ୍ତୁ।</p>
       <p>ଏହାକୁ ସ୍କୋର କରିବା ପାଇଁ ଯଥେଷ୍ଟ ସ୍ଥିର ସ୍ପନ୍ଦନ ନଥିଲା। ଆଙ୍ଗୁଠି ମୁନ ହାଲୁକାରେ ରଖିଲେ ପ୍ରାୟତଃ ସାହାଯ୍ୟ ମିଳେ।</p>
     </section>
     <section class="topic">
-      <h2>ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</h2>
+      <h2 id="topic-12">ହ୍ୟାଣ୍ଡସ-ଫ୍ରି</h2>
       <p>ଆଙ୍ଗୁଠି ଦରକାର ନାହିଁ। ଫୋନ ତଳେ ରଖନ୍ତୁ, ଇଚ୍ଛା ହେଲେ ଆଖି ବନ୍ଦ କରନ୍ତୁ, ଏବଂ କୋମଳ ଟ୍ୟାପଗୁଡ଼ିକୁ ଅନୁସରଣ କରନ୍ତୁ: ପ୍ରତି ନିଶ୍ୱାସ ନେବା ଆରମ୍ଭରେ ଗୋଟିଏ, ଛାଡ଼ିବାବେଳେ ଗୋଟିଏ।</p>
     </section>
     <section class="topic">
-      <h2>ନୂଆ ସେସନ</h2>
+      <h2 id="topic-13">ନୂଆ ସେସନ</h2>
       <p>ପ୍ରତ୍ୟେକ ସେସନ ଏହି ଗତି ଓ ଅବଧିରେ ଆରମ୍ଭ ହୁଏ। ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଆପଣ ତଥାପି ଯେକୌଣସିଟି ବଦଳାଇପାରିବେ।</p>
     </section>
     <section class="topic">
-      <h2>ଇତିହାସ</h2>
+      <h2 id="topic-14">ଇତିହାସ</h2>
       <p>ଏକ ମିନିଟରୁ କମ ସେସନ ଇତିହାସରେ ରଖାଯାଏ ନାହିଁ।</p>
     </section>
     <section class="topic">
-      <h2>ସବସ୍କ୍ରିପସନ</h2>
+      <h2 id="topic-15">ସବସ୍କ୍ରିପସନ</h2>
       <p>ସେଟିଂସ ଆପରେ ଆପଣଙ୍କ ନାମ, ତା’ପରେ ସବସ୍କ୍ରିପସନରେ ଯେକୌଣସି ସମୟରେ ବାତିଲ କରନ୍ତୁ।</p>
     </section>
     <section class="topic plain">
@@ -226,7 +240,7 @@
       <p>Simmer Down ଆରାମ ଓ ନିଶ୍ୱାସ ଅଭ୍ୟାସ ପାଇଁ। ଏହା ଏକ ଚିକିତ୍ସା ଉପକରଣ ନୁହେଁ।</p>
     </section>
     <section class="topic">
-      <h2>ସହାୟତା</h2>
+      <h2 id="topic-16">ସହାୟତା</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

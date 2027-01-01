@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,30 +148,31 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Ajuda e suporte</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Indique o dispositivo, a versão da aplicação e o que aconteceu. Não envie dados pessoais, senhas ou números de cartão.</p></div><details class="help-jumps"><summary>Ajuda e suporte (15)</summary><a href="#topic-1">Android · Onde colocar o dedo</a><a href="#topic-2">Android · A localizar o pulso</a><a href="#topic-3">Android · Mãos livres</a><a href="#topic-4">Android · Novas sessões</a><a href="#topic-5">Android · Histórico</a><a href="#topic-6">Android · Como restaurar uma compra?</a><a href="#topic-7">Android · Gerenciar ou cancelar subscriçãos</a><a href="#topic-8">Android · Suporte</a><a href="#topic-9">iOS · A ponta do dedo na câmara</a><a href="#topic-10">iOS · A localizar o pulso</a><a href="#topic-11">iOS · Mãos livres</a><a href="#topic-12">iOS · Novas sessões</a><a href="#topic-13">iOS · Histórico</a><a href="#topic-14">iOS · Subscrição</a><a href="#topic-15">iOS · Suporte</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Onde colocar o dedo</h2>
+      <h2 id="topic-1">Onde colocar o dedo</h2>
       <p>Cubra de leve a lente da câmera traseira e o flash com a ponta do dedo. Se esquentar demais, faça uma pausa.</p>
       <p>Se a câmera estiver bloqueada, verifique a permissão de câmera do Simmer Down nas definições do Android. Também pode praticar com as mãos livres, sem usar a câmera.</p>
     </section>
     <section class="topic">
-      <h2>A localizar o pulso</h2>
+      <h2 id="topic-2">A localizar o pulso</h2>
       <p>Está a entrar um pouco de luz. Cubra a câmara por completo com o dedo.</p>
       <p>Não houve batimentos estáveis suficientes para pontuar esta sessão. Um toque mais leve costuma ajudar.</p>
     </section>
     <section class="topic">
-      <h2>Mãos livres</h2>
+      <h2 id="topic-3">Mãos livres</h2>
       <p>Não precisa do dedo. Pouse o telemóvel, feche os olhos se quiser e siga os toques suaves: um quando começa cada inspiração e outro quando expira.</p>
     </section>
     <section class="topic">
-      <h2>Novas sessões</h2>
+      <h2 id="topic-4">Novas sessões</h2>
       <p>Todas as sessões começam com este ritmo e esta duração. Pode alterar qualquer um deles antes de começar.</p>
     </section>
     <section class="topic">
-      <h2>Histórico</h2>
+      <h2 id="topic-5">Histórico</h2>
       <p>As sessões com menos de um minuto não ficam no Histórico.</p>
     </section>
     <section class="topic plain">
@@ -168,18 +182,18 @@
       <p>O Simmer Down destina-se ao relaxamento e à prática de respiração. Não é um dispositivo médico.</p>
     </section>
     <section class="topic">
-      <h2>Como restaurar uma compra?</h2>
+      <h2 id="topic-6">Como restaurar uma compra?</h2>
       <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
       <p>Definições › Restaurar compras</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-PT">Como pedir um reembolso no Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Gerenciar ou cancelar subscriçãos</h2>
+      <h2 id="topic-7">Gerenciar ou cancelar subscriçãos</h2>
       <p>Definições › Gerir subscrição</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-PT">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Suporte</h2>
+      <h2 id="topic-8">Suporte</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -188,30 +202,30 @@
     <summary>iPhone e iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>A ponta do dedo na câmara</h2>
+      <h2 id="topic-9">A ponta do dedo na câmara</h2>
       <p>Pouse a ponta do indicador sobre a câmara de cima, junto à luz.</p>
       <p>Toque ao de leve. Carregar com força faz desaparecer o pulso.</p>
       <p>Um toque leve funciona melhor. Pouse a mão onde estiver mais confortável.</p>
     </section>
     <section class="topic">
-      <h2>A localizar o pulso</h2>
+      <h2 id="topic-10">A localizar o pulso</h2>
       <p>Está a entrar um pouco de luz. Cubra a câmara por completo com o dedo.</p>
       <p>Não houve batimentos estáveis suficientes para pontuar esta sessão. Um toque mais leve costuma ajudar.</p>
     </section>
     <section class="topic">
-      <h2>Mãos livres</h2>
+      <h2 id="topic-11">Mãos livres</h2>
       <p>Não precisa do dedo. Pouse o telemóvel, feche os olhos se quiser e siga os toques suaves: um quando começa cada inspiração e outro quando expira.</p>
     </section>
     <section class="topic">
-      <h2>Novas sessões</h2>
+      <h2 id="topic-12">Novas sessões</h2>
       <p>Todas as sessões começam com este ritmo e esta duração. Pode alterar qualquer um deles antes de começar.</p>
     </section>
     <section class="topic">
-      <h2>Histórico</h2>
+      <h2 id="topic-13">Histórico</h2>
       <p>As sessões com menos de um minuto não ficam no Histórico.</p>
     </section>
     <section class="topic">
-      <h2>Subscrição</h2>
+      <h2 id="topic-14">Subscrição</h2>
       <p>Cancele quando quiser na app Definições, no seu nome e depois em Subscrições.</p>
     </section>
     <section class="topic plain">
@@ -221,7 +235,7 @@
       <p>O Simmer Down destina-se ao relaxamento e à prática de respiração. Não é um dispositivo médico.</p>
     </section>
     <section class="topic">
-      <h2>Suporte</h2>
+      <h2 id="topic-15">Suporte</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

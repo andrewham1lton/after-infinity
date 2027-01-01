@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>सहायता</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>अपना डिवाइस, ऐप का वर्शन और क्या हुआ, यह बताएँ। निजी जानकारी, पासवर्ड या कार्ड नंबर न भेजें।</p></div><details class="help-jumps"><summary>सहायता (15)</summary><a href="#topic-1">Android · कैमरे पर उंगली का सिरा</a><a href="#topic-2">Android · आपकी नब्ज़ ढूँढ रहे हैं</a><a href="#topic-3">Android · हैंड्स-फ़्री</a><a href="#topic-4">Android · नए सत्र</a><a href="#topic-5">Android · इतिहास</a><a href="#topic-6">Android · मैं अपनी खरीदारी कैसे पुनर्स्थापित करूं?</a><a href="#topic-7">Android · सदस्यताएँ प्रबंधित करें या रद्द करें</a><a href="#topic-8">Android · सहायता</a><a href="#topic-9">iOS · कैमरे पर उंगली का सिरा</a><a href="#topic-10">iOS · आपकी नब्ज़ ढूँढ रहे हैं</a><a href="#topic-11">iOS · हैंड्स-फ़्री</a><a href="#topic-12">iOS · नए सत्र</a><a href="#topic-13">iOS · इतिहास</a><a href="#topic-14">iOS · सब्सक्रिप्शन</a><a href="#topic-15">iOS · सहायता</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>कैमरे पर उंगली का सिरा</h2>
+      <h2 id="topic-1">कैमरे पर उंगली का सिरा</h2>
       <p>उंगली का सिरा लाइट के पास वाले पिछले कैमरे पर टिकाएँ।</p>
       <p>हल्के से छुएँ। ज़ोर से दबाने पर नब्ज़ दब जाती है।</p>
       <p>यदि कैमरा अवरुद्ध है, तो एंड्रॉइड सेटिंग्स में कैमरे की अनुमति की जांच करें। आप कैमरे का उपयोग किए बिना हैंड्स-फ़्री भी अभ्यास कर सकते हैं।</p>
     </section>
     <section class="topic">
-      <h2>आपकी नब्ज़ ढूँढ रहे हैं</h2>
+      <h2 id="topic-2">आपकी नब्ज़ ढूँढ रहे हैं</h2>
       <p>थोड़ी रोशनी अंदर आ रही है। उंगली से कैमरे को पूरी तरह ढकें।</p>
       <p>इसे स्कोर करने के लिए पर्याप्त स्थिर धड़कनें नहीं मिलीं। उंगली हल्के से रखने से अक्सर मदद मिलती है।</p>
     </section>
     <section class="topic">
-      <h2>हैंड्स-फ़्री</h2>
+      <h2 id="topic-3">हैंड्स-फ़्री</h2>
       <p>उंगली की ज़रूरत नहीं। अपना फ़ोन नीचे रखें, चाहें तो आँखें बंद कर लें, और हल्के टैप के साथ चलें: एक जब साँस लेना शुरू हो, और एक जब आप साँस छोड़ें।</p>
     </section>
     <section class="topic">
-      <h2>नए सत्र</h2>
+      <h2 id="topic-4">नए सत्र</h2>
       <p>हर सत्र इसी गति और अवधि से शुरू होता है। शुरू करने से पहले आप दोनों में से कोई भी बदल सकते हैं।</p>
     </section>
     <section class="topic">
-      <h2>इतिहास</h2>
+      <h2 id="topic-5">इतिहास</h2>
       <p>एक मिनट से छोटे सत्र इतिहास में नहीं सहेजे जाते।</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down आराम और साँस के अभ्यास के लिए है। यह एक चिकित्सा उपकरण नहीं है।</p>
     </section>
     <section class="topic">
-      <h2>मैं अपनी खरीदारी कैसे पुनर्स्थापित करूं?</h2>
+      <h2 id="topic-6">मैं अपनी खरीदारी कैसे पुनर्स्थापित करूं?</h2>
       <p>Google Play में खरीदारी के लिए उपयोग किए गए Google खाते का चयन करें। ऐप पर वापस लौटें और इन चरणों का पालन करें।</p>
       <p>सेटिंग्ज़ › ख़रीदारियाँ रीस्टोर करें</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=hi">Google Play पर धनवापसी का अनुरोध करें</a></p>
     </section>
     <section class="topic">
-      <h2>सदस्यताएँ प्रबंधित करें या रद्द करें</h2>
+      <h2 id="topic-7">सदस्यताएँ प्रबंधित करें या रद्द करें</h2>
       <p>सेटिंग्ज़ › सब्सक्रिप्शन प्रबंधित करें</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=hi">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>सहायता</h2>
+      <h2 id="topic-8">सहायता</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>कैमरे पर उंगली का सिरा</h2>
+      <h2 id="topic-9">कैमरे पर उंगली का सिरा</h2>
       <p>तर्जनी का पोर लाइट के पास वाले ऊपरी कैमरे पर टिकाएँ।</p>
       <p>हल्के से छुएँ। ज़ोर से दबाने पर नब्ज़ दब जाती है।</p>
       <p>हल्का स्पर्श सबसे अच्छा रहता है। अपना हाथ जहाँ आराम लगे, वहाँ टिकाएँ।</p>
     </section>
     <section class="topic">
-      <h2>आपकी नब्ज़ ढूँढ रहे हैं</h2>
+      <h2 id="topic-10">आपकी नब्ज़ ढूँढ रहे हैं</h2>
       <p>थोड़ी रोशनी अंदर आ रही है। उंगली से कैमरे को पूरी तरह ढकें।</p>
       <p>इसे स्कोर करने के लिए पर्याप्त स्थिर धड़कनें नहीं मिलीं। उंगली हल्के से रखने से अक्सर मदद मिलती है।</p>
     </section>
     <section class="topic">
-      <h2>हैंड्स-फ़्री</h2>
+      <h2 id="topic-11">हैंड्स-फ़्री</h2>
       <p>उंगली की ज़रूरत नहीं। अपना फ़ोन नीचे रखें, चाहें तो आँखें बंद कर लें, और हल्के टैप के साथ चलें: एक जब साँस लेना शुरू हो, और एक जब आप साँस छोड़ें।</p>
     </section>
     <section class="topic">
-      <h2>नए सत्र</h2>
+      <h2 id="topic-12">नए सत्र</h2>
       <p>हर सत्र इसी गति और अवधि से शुरू होता है। शुरू करने से पहले आप दोनों में से कोई भी बदल सकते हैं।</p>
     </section>
     <section class="topic">
-      <h2>इतिहास</h2>
+      <h2 id="topic-13">इतिहास</h2>
       <p>एक मिनट से छोटे सत्र इतिहास में नहीं सहेजे जाते।</p>
     </section>
     <section class="topic">
-      <h2>सब्सक्रिप्शन</h2>
+      <h2 id="topic-14">सब्सक्रिप्शन</h2>
       <p>सेटिंग्ज़ ऐप में अपने नाम पर, फिर सब्सक्रिप्शन में जाकर कभी भी रद्द करें।</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down आराम और साँस के अभ्यास के लिए है। यह एक चिकित्सा उपकरण नहीं है।</p>
     </section>
     <section class="topic">
-      <h2>सहायता</h2>
+      <h2 id="topic-15">सहायता</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

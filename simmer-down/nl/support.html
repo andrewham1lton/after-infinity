@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,30 +148,31 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Hulp en ondersteuning</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Vermeld je apparaat, de appversie en wat er gebeurde. Stuur geen persoonsgegevens, wachtwoorden of kaartnummers.</p></div><details class="help-jumps"><summary>Hulp en ondersteuning (15)</summary><a href="#topic-1">Android · Een vingertop op de camera</a><a href="#topic-2">Android · Je hartslag zoeken</a><a href="#topic-3">Android · Handsfree</a><a href="#topic-4">Android · Nieuwe sessies</a><a href="#topic-5">Android · Geschiedenis</a><a href="#topic-6">Android · Hoe herstel ik een aankoop?</a><a href="#topic-7">Android · Abonnementen beheren of opzeggen</a><a href="#topic-8">Android · Ondersteuning</a><a href="#topic-9">iOS · Een vingertop op de camera</a><a href="#topic-10">iOS · Je hartslag zoeken</a><a href="#topic-11">iOS · Handsfree</a><a href="#topic-12">iOS · Nieuwe sessies</a><a href="#topic-13">iOS · Geschiedenis</a><a href="#topic-14">iOS · Abonnement</a><a href="#topic-15">iOS · Ondersteuning</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Een vingertop op de camera</h2>
+      <h2 id="topic-1">Een vingertop op de camera</h2>
       <p>Bedek het lampje en de dichtstbijzijnde cameralens aan de achterkant losjes met je vingertop. Neem even pauze als het te warm wordt.</p>
       <p>Controleer in de Android-instellingen of Simmer Down de camera mag gebruiken. Met de handsfree oefening kun je zonder camera oefenen.</p>
     </section>
     <section class="topic">
-      <h2>Je hartslag zoeken</h2>
+      <h2 id="topic-2">Je hartslag zoeken</h2>
       <p>Er komt wat licht binnen. Bedek de camera helemaal met je vinger.</p>
       <p>Er waren niet genoeg stabiele slagen om deze sessie een score te geven. Een lichtere vingertop helpt vaak.</p>
     </section>
     <section class="topic">
-      <h2>Handsfree</h2>
+      <h2 id="topic-3">Handsfree</h2>
       <p>Geen vingertop nodig. Leg je telefoon neer, sluit je ogen als je wilt en volg de zachte tikjes: één als elke inademing begint, één als je uitademt.</p>
     </section>
     <section class="topic">
-      <h2>Nieuwe sessies</h2>
+      <h2 id="topic-4">Nieuwe sessies</h2>
       <p>Elke sessie begint met dit tempo en deze duur. Je kunt beide nog aanpassen voordat je begint.</p>
     </section>
     <section class="topic">
-      <h2>Geschiedenis</h2>
+      <h2 id="topic-5">Geschiedenis</h2>
       <p>Sessies korter dan een minuut worden niet bewaard in Geschiedenis.</p>
     </section>
     <section class="topic plain">
@@ -168,18 +182,18 @@
       <p>Simmer Down is bedoeld voor ontspanning en ademhalingsoefeningen. Het is geen medisch hulpmiddel.</p>
     </section>
     <section class="topic">
-      <h2>Hoe herstel ik een aankoop?</h2>
+      <h2 id="topic-6">Hoe herstel ik een aankoop?</h2>
       <p>Selecteer in Google Play het Google-account waarmee je de aankoop hebt gedaan. Ga terug naar de app en volg deze stappen.</p>
       <p>Instellingen › Herstel aankopen</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=nl">Een terugbetaling aanvragen bij Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Abonnementen beheren of opzeggen</h2>
+      <h2 id="topic-7">Abonnementen beheren of opzeggen</h2>
       <p>Instellingen › Beheer abonnement</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=nl">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Ondersteuning</h2>
+      <h2 id="topic-8">Ondersteuning</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -188,30 +202,30 @@
     <summary>iPhone en iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Een vingertop op de camera</h2>
+      <h2 id="topic-9">Een vingertop op de camera</h2>
       <p>Leg het topje van je wijsvinger op de bovenste camera, naast het lampje.</p>
       <p>Raak licht aan. Hard drukken knijpt de hartslag weg.</p>
       <p>Een lichte aanraking werkt het best. Laat je hand rusten waar het prettig is.</p>
     </section>
     <section class="topic">
-      <h2>Je hartslag zoeken</h2>
+      <h2 id="topic-10">Je hartslag zoeken</h2>
       <p>Er komt wat licht binnen. Bedek de camera helemaal met je vinger.</p>
       <p>Er waren niet genoeg stabiele slagen om deze sessie een score te geven. Een lichtere vingertop helpt vaak.</p>
     </section>
     <section class="topic">
-      <h2>Handsfree</h2>
+      <h2 id="topic-11">Handsfree</h2>
       <p>Geen vingertop nodig. Leg je telefoon neer, sluit je ogen als je wilt en volg de zachte tikjes: één als elke inademing begint, één als je uitademt.</p>
     </section>
     <section class="topic">
-      <h2>Nieuwe sessies</h2>
+      <h2 id="topic-12">Nieuwe sessies</h2>
       <p>Elke sessie begint met dit tempo en deze duur. Je kunt beide nog aanpassen voordat je begint.</p>
     </section>
     <section class="topic">
-      <h2>Geschiedenis</h2>
+      <h2 id="topic-13">Geschiedenis</h2>
       <p>Sessies korter dan een minuut worden niet bewaard in Geschiedenis.</p>
     </section>
     <section class="topic">
-      <h2>Abonnement</h2>
+      <h2 id="topic-14">Abonnement</h2>
       <p>Je kunt altijd opzeggen in de app Instellingen, onder je naam en dan Abonnementen.</p>
     </section>
     <section class="topic plain">
@@ -221,7 +235,7 @@
       <p>Simmer Down is bedoeld voor ontspanning en ademhalingsoefeningen. Het is geen medisch hulpmiddel.</p>
     </section>
     <section class="topic">
-      <h2>Ondersteuning</h2>
+      <h2 id="topic-15">Ondersteuning</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

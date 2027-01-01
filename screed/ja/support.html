@@ -77,6 +77,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -88,49 +101,50 @@
     <a class="app-link" href="./"><img src="https://afterinfinityapps.com/screed/play/icon.png" alt="" width="52" height="52">SlabFinch</a>
     <h1>ヘルプとサポート</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>端末名、アプリのバージョン、発生した問題をお知らせください。個人情報、パスワード、カード番号は送らないでください。</p></div><details class="help-jumps"><summary>ヘルプとサポート (10)</summary><a href="#topic-1">Android</a><a href="#topic-2">機種変更するときは？</a><a href="#topic-3">SlabFinch 2.0 の Google Drive 同期</a><a href="#topic-4">計算</a><a href="#topic-5">最近の結果</a><a href="#topic-6">現場</a><a href="#topic-7">単価</a><a href="#topic-8">購入を復元するには？</a><a href="#topic-9">定期購入の管理・解約</a><a href="#topic-10">お問い合わせ</a></details>
 
   <section id="android">
-    <h2>Android</h2>
+    <h2 id="topic-1">Android</h2>
     <div class="topics">
     <section class="topic">
-      <h2>機種変更するときは？</h2>
+      <h2 id="topic-2">機種変更するときは？</h2>
       <p>Screed 1.1 に同期機能はありません。Android の初期設定でアプリのデータを移行するか、アプリを含む端末のバックアップを復元します。古い端末のデータを消去する前に、新しい端末で現場の内容を確認してください。</p>
     </section>
     <section class="topic">
-      <h2>SlabFinch 2.0 の Google Drive 同期</h2>
+      <h2 id="topic-3">SlabFinch 2.0 の Google Drive 同期</h2>
       <p>両方の端末で同じ Google Drive アカウントを使い、「保存した結果」で同期をオンにします。計算結果はブックマークで保存してください。最近の結果は自動で同期されません。同期をオンにすると、端末のリストが選択したアカウントに送られます。</p>
       <p>Pro では「現場」の同期を別に設定し、選んだ版だけを保存できます。価格表、見積書の履歴、事業者情報は端末に残ります。コピーを開いたら価格を確認してください。</p>
     </section>
     <section class="topic">
-      <h2>計算</h2>
+      <h2 id="topic-4">計算</h2>
       <p>ロス分を表示した概算です。注文前に寸法を確認してください。</p>
     </section>
     <section class="topic">
-      <h2>最近の結果</h2>
+      <h2 id="topic-5">最近の結果</h2>
       <p>最新10件の結果は無料で残ります。タップすると計算画面で開きます。</p>
     </section>
     <section class="topic">
-      <h2>現場</h2>
+      <h2 id="topic-6">現場</h2>
       <p>計算結果を保存するか、ここで現場を作成して材料を追加します。</p>
       <p>現場はテンプレートにもなります。現場を開いて「この現場から新規見積書」を選んでください。</p>
     </section>
     <section class="topic">
-      <h2>単価</h2>
+      <h2 id="topic-7">単価</h2>
       <p>単価表の価格を使います。変更するとすべての現場に反映されます。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元するには？</h2>
+      <h2 id="topic-8">購入を復元するには？</h2>
       <p>Google Play で購入時と同じ Google アカウントに切り替え、アプリで次の順にタップします。</p>
       <p>設定 › 購入を復元</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play で払い戻しを申請する方法</a></p>
     </section>
     <section class="topic">
-      <h2>定期購入の管理・解約</h2>
+      <h2 id="topic-9">定期購入の管理・解約</h2>
       <p>設定 › サブスクリプションを管理</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ja">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>お問い合わせ</h2>
+      <h2 id="topic-10">お問い合わせ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

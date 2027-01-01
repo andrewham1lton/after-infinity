@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Assistència</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Indica el dispositiu, la versió de l’aplicació i què ha passat. No enviïs dades personals, contrasenyes ni números de targeta.</p></div><details class="help-jumps"><summary>Assistència (15)</summary><a href="#topic-1">Android · La punta del dit sobre la càmera</a><a href="#topic-2">Android · Buscant el pols</a><a href="#topic-3">Android · Sense mans</a><a href="#topic-4">Android · Sessions noves</a><a href="#topic-5">Android · Historial</a><a href="#topic-6">Android · Com puc restaurar la meva compra?</a><a href="#topic-7">Android · Gestioneu o cancel·leu les subscripcions</a><a href="#topic-8">Android · Assistència</a><a href="#topic-9">iOS · La punta del dit sobre la càmera</a><a href="#topic-10">iOS · Buscant el pols</a><a href="#topic-11">iOS · Sense mans</a><a href="#topic-12">iOS · Sessions noves</a><a href="#topic-13">iOS · Historial</a><a href="#topic-14">iOS · Subscripció</a><a href="#topic-15">iOS · Assistència</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>La punta del dit sobre la càmera</h2>
+      <h2 id="topic-1">La punta del dit sobre la càmera</h2>
       <p>Recolza la punta del dit sobre la càmera posterior, al costat del flaix.</p>
       <p>Toca suaument. Si prems fort, el pols desapareix.</p>
       <p>Si la càmera està bloquejada, comproveu el permís de la càmera a la configuració d'Android. També podeu practicar mans lliures sense utilitzar la càmera.</p>
     </section>
     <section class="topic">
-      <h2>Buscant el pols</h2>
+      <h2 id="topic-2">Buscant el pols</h2>
       <p>Entra una mica de llum. Tapa tota la càmera amb el dit.</p>
       <p>No hi ha hagut prou pulsacions estables per puntuar aquesta sessió. Sovint ajuda recolzar el dit més suaument.</p>
     </section>
     <section class="topic">
-      <h2>Sense mans</h2>
+      <h2 id="topic-3">Sense mans</h2>
       <p>No cal posar el dit. Deixa el telèfon, tanca els ulls si vols i segueix les vibracions lleugeres: una quan comença cada inspiració, una quan expires.</p>
     </section>
     <section class="topic">
-      <h2>Sessions noves</h2>
+      <h2 id="topic-4">Sessions noves</h2>
       <p>Cada sessió comença amb aquest ritme i aquesta durada. Pots canviar-los abans de començar.</p>
     </section>
     <section class="topic">
-      <h2>Historial</h2>
+      <h2 id="topic-5">Historial</h2>
       <p>Les sessions de menys d’un minut no es desen a l’historial.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down és per a la relaxació i la pràctica de la respiració. No és un dispositiu mèdic.</p>
     </section>
     <section class="topic">
-      <h2>Com puc restaurar la meva compra?</h2>
+      <h2 id="topic-6">Com puc restaurar la meva compra?</h2>
       <p>Seleccioneu el compte de Google utilitzat per a la compra a Google Play. Torna a l'aplicació i segueix aquests passos.</p>
       <p>Configuració › Restaura les compres</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ca">Sol·liciteu un reemborsament a Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Gestioneu o cancel·leu les subscripcions</h2>
+      <h2 id="topic-7">Gestioneu o cancel·leu les subscripcions</h2>
       <p>Configuració › Gestiona la subscripció</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ca">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Assistència</h2>
+      <h2 id="topic-8">Assistència</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>La punta del dit sobre la càmera</h2>
+      <h2 id="topic-9">La punta del dit sobre la càmera</h2>
       <p>Recolza el palpís de l’índex sobre la càmera de dalt, al costat del flaix.</p>
       <p>Toca suaument. Si prems fort, el pols desapareix.</p>
       <p>Un toc lleuger funciona millor. Recolza la mà on et vagi bé.</p>
     </section>
     <section class="topic">
-      <h2>Buscant el pols</h2>
+      <h2 id="topic-10">Buscant el pols</h2>
       <p>Entra una mica de llum. Tapa tota la càmera amb el dit.</p>
       <p>No hi ha hagut prou pulsacions estables per puntuar aquesta sessió. Sovint ajuda recolzar el dit més suaument.</p>
     </section>
     <section class="topic">
-      <h2>Sense mans</h2>
+      <h2 id="topic-11">Sense mans</h2>
       <p>No cal posar el dit. Deixa el telèfon, tanca els ulls si vols i segueix les vibracions lleugeres: una quan comença cada inspiració, una quan expires.</p>
     </section>
     <section class="topic">
-      <h2>Sessions noves</h2>
+      <h2 id="topic-12">Sessions noves</h2>
       <p>Cada sessió comença amb aquest ritme i aquesta durada. Pots canviar-los abans de començar.</p>
     </section>
     <section class="topic">
-      <h2>Historial</h2>
+      <h2 id="topic-13">Historial</h2>
       <p>Les sessions de menys d’un minut no es desen a l’historial.</p>
     </section>
     <section class="topic">
-      <h2>Subscripció</h2>
+      <h2 id="topic-14">Subscripció</h2>
       <p>Cancel·la quan vulguis a l’app Configuració, tocant el teu nom i després Subscripcions.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down és per a la relaxació i la pràctica de la respiració. No és un dispositiu mèdic.</p>
     </section>
     <section class="topic">
-      <h2>Assistència</h2>
+      <h2 id="topic-15">Assistència</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

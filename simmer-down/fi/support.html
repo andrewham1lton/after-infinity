@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Tuki</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Kerro laite, sovellusversio ja mitä tapahtui. Älä lähetä henkilötietoja, salasanoja tai korttinumeroita.</p></div><details class="help-jumps"><summary>Tuki (15)</summary><a href="#topic-1">Android · Sormenpää kameran päällä</a><a href="#topic-2">Android · Etsitään pulssia</a><a href="#topic-3">Android · Kädet vapaina</a><a href="#topic-4">Android · Uudet harjoitukset</a><a href="#topic-5">Android · Historia</a><a href="#topic-6">Android · Kuinka palautan ostokseni?</a><a href="#topic-7">Android · Hallinnoi tai peruuta tilauksia</a><a href="#topic-8">Android · Tuki</a><a href="#topic-9">iOS · Sormenpää kameran päällä</a><a href="#topic-10">iOS · Etsitään pulssia</a><a href="#topic-11">iOS · Kädet vapaina</a><a href="#topic-12">iOS · Uudet harjoitukset</a><a href="#topic-13">iOS · Historia</a><a href="#topic-14">iOS · Tilaus</a><a href="#topic-15">iOS · Tuki</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Sormenpää kameran päällä</h2>
+      <h2 id="topic-1">Sormenpää kameran päällä</h2>
       <p>Lepuuta sormenpäätä takakameran päällä, valon vieressä.</p>
       <p>Kosketa kevyesti. Kova painallus puristaa pulssin pois.</p>
       <p>Jos kamera on estetty, tarkista kameran käyttöoikeudet Android-asetuksista. Voit myös harjoitella handsfree-tilassa ilman kameraa.</p>
     </section>
     <section class="topic">
-      <h2>Etsitään pulssia</h2>
+      <h2 id="topic-2">Etsitään pulssia</h2>
       <p>Vähän valoa pääsee sisään. Peitä kamera kokonaan sormella.</p>
       <p>Tasaisia lyöntejä ei ollut tarpeeksi tämän harjoituksen pisteyttämiseen. Kevyempi sormenpää auttaa usein.</p>
     </section>
     <section class="topic">
-      <h2>Kädet vapaina</h2>
+      <h2 id="topic-3">Kädet vapaina</h2>
       <p>Sormenpäätä ei tarvita. Laske puhelin alas, sulje silmät, jos haluat, ja seuraa lempeitä napautuksia: yksi jokaisen sisäänhengityksen alkaessa ja yksi, kun hengität ulos.</p>
     </section>
     <section class="topic">
-      <h2>Uudet harjoitukset</h2>
+      <h2 id="topic-4">Uudet harjoitukset</h2>
       <p>Jokainen harjoitus alkaa tällä tahdilla ja kestolla. Voit vielä muuttaa kumpaakin ennen aloitusta.</p>
     </section>
     <section class="topic">
-      <h2>Historia</h2>
+      <h2 id="topic-5">Historia</h2>
       <p>Alle minuutin harjoituksia ei tallenneta historiaan.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down on tarkoitettu rentoutumiseen ja hengitysharjoituksiin. Se ei ole lääkinnällinen laite.</p>
     </section>
     <section class="topic">
-      <h2>Kuinka palautan ostokseni?</h2>
+      <h2 id="topic-6">Kuinka palautan ostokseni?</h2>
       <p>Valitse Google Play -ostokseen käytetty Google-tili. Palaa sovellukseen ja seuraa näitä ohjeita.</p>
       <p>Asetukset › Palauta ostot</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=fi">Pyydä hyvitystä Google Playssa</a></p>
     </section>
     <section class="topic">
-      <h2>Hallinnoi tai peruuta tilauksia</h2>
+      <h2 id="topic-7">Hallinnoi tai peruuta tilauksia</h2>
       <p>Asetukset › Hallitse tilausta</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=fi">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Tuki</h2>
+      <h2 id="topic-8">Tuki</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Sormenpää kameran päällä</h2>
+      <h2 id="topic-9">Sormenpää kameran päällä</h2>
       <p>Lepuuta etusormen päätä ylimmän kameran päällä, valon vieressä.</p>
       <p>Kosketa kevyesti. Kova painallus puristaa pulssin pois.</p>
       <p>Kevyt kosketus toimii parhaiten. Lepuuta kättä siellä, missä on mukava.</p>
     </section>
     <section class="topic">
-      <h2>Etsitään pulssia</h2>
+      <h2 id="topic-10">Etsitään pulssia</h2>
       <p>Vähän valoa pääsee sisään. Peitä kamera kokonaan sormella.</p>
       <p>Tasaisia lyöntejä ei ollut tarpeeksi tämän harjoituksen pisteyttämiseen. Kevyempi sormenpää auttaa usein.</p>
     </section>
     <section class="topic">
-      <h2>Kädet vapaina</h2>
+      <h2 id="topic-11">Kädet vapaina</h2>
       <p>Sormenpäätä ei tarvita. Laske puhelin alas, sulje silmät, jos haluat, ja seuraa lempeitä napautuksia: yksi jokaisen sisäänhengityksen alkaessa ja yksi, kun hengität ulos.</p>
     </section>
     <section class="topic">
-      <h2>Uudet harjoitukset</h2>
+      <h2 id="topic-12">Uudet harjoitukset</h2>
       <p>Jokainen harjoitus alkaa tällä tahdilla ja kestolla. Voit vielä muuttaa kumpaakin ennen aloitusta.</p>
     </section>
     <section class="topic">
-      <h2>Historia</h2>
+      <h2 id="topic-13">Historia</h2>
       <p>Alle minuutin harjoituksia ei tallenneta historiaan.</p>
     </section>
     <section class="topic">
-      <h2>Tilaus</h2>
+      <h2 id="topic-14">Tilaus</h2>
       <p>Peru milloin tahansa Asetukset-apissa: napauta nimeäsi ja sitten Tilaukset.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down on tarkoitettu rentoutumiseen ja hengitysharjoituksiin. Se ei ole lääkinnällinen laite.</p>
     </section>
     <section class="topic">
-      <h2>Tuki</h2>
+      <h2 id="topic-15">Tuki</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

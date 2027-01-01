@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,66 +103,67 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/f6/d9/1df6d997-b43b-80f6-e4c3-f9407d789d15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Dough Math</a>
     <h1>ヘルプとサポート</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>端末名、アプリのバージョン、発生した問題をお知らせください。個人情報、パスワード、カード番号は送らないでください。</p></div><details class="help-jumps"><summary>ヘルプとサポート (25)</summary><a href="#topic-1">Android · バックアップと復元</a><a href="#topic-2">Android · パントリー</a><a href="#topic-3">Android · 1カップの重さ（g）</a><a href="#topic-4">Android · 時給</a><a href="#topic-5">Android · 諸経費</a><a href="#topic-6">Android · 目標利益率</a><a href="#topic-7">Android · レシートをスキャン</a><a href="#topic-8">Android · 価格をペースト</a><a href="#topic-9">Android · 見積書を共有</a><a href="#topic-10">Android · 診断情報を送信</a><a href="#topic-11">Android · 購入を復元するには？</a><a href="#topic-12">Android · 定期購入の管理・解約</a><a href="#topic-13">Android · お問い合わせ</a><a href="#topic-14">iOS · パントリー</a><a href="#topic-15">iOS · 1カップの重さ（g）</a><a href="#topic-16">iOS · 時給</a><a href="#topic-17">iOS · 諸経費</a><a href="#topic-18">iOS · 目標利益率</a><a href="#topic-19">iOS · レシートをスキャン</a><a href="#topic-20">iOS · 価格をペースト</a><a href="#topic-21">iOS · 見積書を共有</a><a href="#topic-22">iOS · 購入を復元</a><a href="#topic-23">iOS · サブスクリプションを管理</a><a href="#topic-24">iOS · 診断情報を送信</a><a href="#topic-25">iOS · お問い合わせ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>バックアップと復元</h2>
+      <h2 id="topic-1">バックアップと復元</h2>
       <p>両方の端末でバージョン1.6以降を使い、通貨が同じことを確認してください。「設定」›「バックアップと復元」›「バックアップを保存」を選び、ファイルを安全な場所に保管します。</p>
       <p>復元先のデータは置き換わるので、先にそちらのバックアップも保存してください。「バックアップから復元」を選び、日付と件数を確認してから確定します。購入情報はファイルに含まれません。</p>
     </section>
     <section class="topic">
-      <h2>パントリー</h2>
+      <h2 id="topic-2">パントリー</h2>
       <p>使っている材料を1つ、買ったときの形で追加してください。すべてのレシピの原価はこの価格から計算されます。</p>
     </section>
     <section class="topic">
-      <h2>1カップの重さ（g）</h2>
+      <h2 id="topic-3">1カップの重さ（g）</h2>
       <p>レシピでカップやスプーンで計量する場合にのみ必要です。</p>
       <p>この名前のプリセットはありません。1カップの重さを入力するか、空欄のままにして重さで計量してください。</p>
     </section>
     <section class="topic">
-      <h2>時給</h2>
+      <h2 id="topic-4">時給</h2>
       <p>すべてのレシピの作業費にこの時給を使います。</p>
     </section>
     <section class="topic">
-      <h2>諸経費</h2>
+      <h2 id="topic-5">諸経費</h2>
       <p>材料費と作業費に対する割合として、すべてのレシピに加算されます。</p>
     </section>
     <section class="topic">
-      <h2>目標利益率</h2>
+      <h2 id="topic-6">目標利益率</h2>
       <p>新しいレシピはこの利益率で始まります。レシピごとに変更できます。</p>
     </section>
     <section class="topic">
-      <h2>レシートをスキャン</h2>
+      <h2 id="topic-7">レシートをスキャン</h2>
       <p>Dough Mathはカメラでレシートを読み取り、パントリーの価格を更新します。写真はこのデバイス上で読み取られ、保存されません。</p>
       <p>レシートからの価格更新はDough Math Proの機能です。</p>
     </section>
     <section class="topic">
-      <h2>価格をペースト</h2>
+      <h2 id="topic-8">価格をペースト</h2>
       <p>名前、サイズ、単位、価格の行。</p>
     </section>
     <section class="topic">
-      <h2>見積書を共有</h2>
+      <h2 id="topic-9">見積書を共有</h2>
       <p>注文を追加すると、レシピから価格を計算して、お客様に見積書を送れます。</p>
     </section>
     <section class="topic">
-      <h2>診断情報を送信</h2>
+      <h2 id="topic-10">診断情報を送信</h2>
       <p>エラーのみを、日付とアプリのバージョンとともに記録します。お客様、注文、レシピの内容は含まれません。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元するには？</h2>
+      <h2 id="topic-11">購入を復元するには？</h2>
       <p>Google Play で購入時と同じ Google アカウントに切り替え、アプリで次の順にタップします。</p>
       <p>設定 › Proプランを見る › 購入を復元</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play で払い戻しを申請する方法</a></p>
     </section>
     <section class="topic">
-      <h2>定期購入の管理・解約</h2>
+      <h2 id="topic-12">定期購入の管理・解約</h2>
       <p>設定 › サブスクリプションを管理</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ja">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>お問い合わせ</h2>
+      <h2 id="topic-13">お問い合わせ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -158,53 +172,53 @@
     <summary>iPhone・iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>パントリー</h2>
+      <h2 id="topic-14">パントリー</h2>
       <p>使っている材料を1つ、買ったときの形で追加してください。すべてのレシピの原価はこの価格から計算されます。</p>
     </section>
     <section class="topic">
-      <h2>1カップの重さ（g）</h2>
+      <h2 id="topic-15">1カップの重さ（g）</h2>
       <p>レシピでカップやスプーンで計量する場合にのみ必要です。</p>
       <p>この名前のプリセットはありません。1カップの重さを入力するか、空欄のままにして重さで計量してください。</p>
     </section>
     <section class="topic">
-      <h2>時給</h2>
+      <h2 id="topic-16">時給</h2>
       <p>すべてのレシピの作業費にこの時給を使います。</p>
     </section>
     <section class="topic">
-      <h2>諸経費</h2>
+      <h2 id="topic-17">諸経費</h2>
       <p>材料費と作業費に対する割合として、すべてのレシピに加算されます。</p>
     </section>
     <section class="topic">
-      <h2>目標利益率</h2>
+      <h2 id="topic-18">目標利益率</h2>
       <p>新しいレシピはこの利益率で始まります。レシピごとに変更できます。</p>
     </section>
     <section class="topic">
-      <h2>レシートをスキャン</h2>
+      <h2 id="topic-19">レシートをスキャン</h2>
       <p>Dough Mathはカメラでレシートを読み取り、パントリーの価格を更新します。写真はこのデバイス上で読み取られ、保存されません。</p>
       <p>レシートからの価格更新はDough Math Proの機能です。</p>
     </section>
     <section class="topic">
-      <h2>価格をペースト</h2>
+      <h2 id="topic-20">価格をペースト</h2>
       <p>名前、サイズ、単位、価格の行。</p>
     </section>
     <section class="topic">
-      <h2>見積書を共有</h2>
+      <h2 id="topic-21">見積書を共有</h2>
       <p>注文を追加すると、レシピから価格を計算して、お客様に見積書を送れます。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元</h2>
+      <h2 id="topic-22">購入を復元</h2>
       <p>このApple AccountではDough Math Proを購入していません。別のアカウントで購入した場合は、そのアカウントでサインインしてもう一度復元してください。</p>
     </section>
     <section class="topic">
-      <h2>サブスクリプションを管理</h2>
+      <h2 id="topic-23">サブスクリプションを管理</h2>
       <p>更新日の24時間以上前に解約しない限り、自動的に更新されます。解約は「設定」›ユーザ名›「サブスクリプション」から行えます。</p>
     </section>
     <section class="topic">
-      <h2>診断情報を送信</h2>
+      <h2 id="topic-24">診断情報を送信</h2>
       <p>エラーのみを、日付とアプリのバージョンとともに記録します。お客様、注文、レシピの内容は含まれません。</p>
     </section>
     <section class="topic">
-      <h2>お問い合わせ</h2>
+      <h2 id="topic-25">お問い合わせ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

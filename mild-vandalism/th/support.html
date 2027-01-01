@@ -78,6 +78,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -89,44 +102,45 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/f3/cf/daf3cfa4-5033-ee8e-2066-c8dca1912c72/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Mild Vandalism</a>
     <h1>ความช่วยเหลือและการสนับสนุน</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ระบุอุปกรณ์ เวอร์ชันแอป และสิ่งที่เกิดขึ้น อย่าส่งข้อมูลส่วนตัว รหัสผ่าน หรือหมายเลขบัตร</p></div><details class="help-jumps"><summary>ความช่วยเหลือและการสนับสนุน (15)</summary><a href="#topic-1">Android · บันทึกความคืบหน้าและแชร์ภาพ</a><a href="#topic-2">Android · โฆษณาและความเป็นส่วนตัว</a><a href="#topic-3">Android · ความคืบหน้า</a><a href="#topic-4">Android · ระบายได้ทุกที่</a><a href="#topic-5">Android · ค้นหา</a><a href="#topic-6">Android · นำโฆษณาออก</a><a href="#topic-7">Android · วิธีกู้คืนการซื้อ</a><a href="#topic-8">Android · ติดต่อเรา</a><a href="#topic-9">iOS · ความคืบหน้า</a><a href="#topic-10">iOS · ระบายได้ทุกที่</a><a href="#topic-11">iOS · ค้นหา</a><a href="#topic-12">iOS · แชร์</a><a href="#topic-13">iOS · นำโฆษณาออก</a><a href="#topic-14">iOS · กู้คืนการซื้อ</a><a href="#topic-15">iOS · ติดต่อเรา</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>บันทึกความคืบหน้าและแชร์ภาพ</h2>
+      <h2 id="topic-1">บันทึกความคืบหน้าและแชร์ภาพ</h2>
       <p>ความคืบหน้าจะบันทึกในเครื่องโดยไม่ซิงค์อัตโนมัติ การลบแอปอาจทำให้ข้อมูลหาย หากเปิดการสำรองข้อมูลของ Android ไว้ คุณจะย้ายความคืบหน้าไปยังเครื่องใหม่ผ่านบัญชี Google ได้</p>
       <p>เมื่อระบายสีเสร็จ ให้แตะ “แชร์” แล้วเลือกแอปรูปภาพหรือไฟล์</p>
     </section>
     <section class="topic">
-      <h2>โฆษณาและความเป็นส่วนตัว</h2>
+      <h2 id="topic-2">โฆษณาและความเป็นส่วนตัว</h2>
       <p>แตะเครื่องหมายคำถามเพื่อเปิดหน้าช่วยเหลือ หากมีเมนู “ตัวเลือกความเป็นส่วนตัว” ในภูมิภาคของคุณ ให้แตะเพื่อเปลี่ยนตัวเลือก คุณกู้คืนการซื้อเพื่อลบโฆษณาได้จากหน้าช่วยเหลือเดียวกัน</p>
     </section>
     <section class="topic">
-      <h2>ความคืบหน้า</h2>
+      <h2 id="topic-3">ความคืบหน้า</h2>
       <p>เลิกทำการแตะใดก็ได้ ความคืบหน้าบันทึกขณะระบาย คุณจึงออกได้ทุกเมื่อ</p>
     </section>
     <section class="topic">
-      <h2>ระบายได้ทุกที่</h2>
+      <h2 id="topic-4">ระบายได้ทุกที่</h2>
       <p>คุณไม่ต้องเลือกสีก่อน สีที่เลือกเพียงเน้นตำแหน่งที่ใช้สีนั้น แตะที่อื่นแล้วจานสีจะเปลี่ยนตาม</p>
     </section>
     <section class="topic">
-      <h2>ค้นหา</h2>
+      <h2 id="topic-5">ค้นหา</h2>
       <p>ค้นหาจะนำบริเวณที่ยังไม่ระบายเข้ามาใกล้ โดยเริ่มจากสีที่เลือก</p>
     </section>
     <section class="topic">
-      <h2>นำโฆษณาออก</h2>
+      <h2 id="topic-6">นำโฆษณาออก</h2>
       <p>หลังจากระบายเสร็จภาพแรก โฆษณาอาจปรากฏเมื่อแตะเสร็จสิ้น แต่จะไม่ปรากฏขณะระบายสี</p>
       <p>โฆษณาจะปรากฏหลังระบายภาพเสร็จเท่านั้น จ่ายครั้งเดียวเพื่อเอาออกถาวร</p>
     </section>
     <section class="topic">
-      <h2>วิธีกู้คืนการซื้อ</h2>
+      <h2 id="topic-7">วิธีกู้คืนการซื้อ</h2>
       <p>ใน Google Play ให้เลือกบัญชี Google ที่ใช้ซื้อ แล้วกลับไปที่แอปและแตะตามลำดับนี้</p>
       <p>? › กู้คืนการซื้อ</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=th">วิธีขอเงินคืนจาก Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ติดต่อเรา</h2>
+      <h2 id="topic-8">ติดต่อเรา</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -135,32 +149,32 @@
     <summary>iPhone และ iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ความคืบหน้า</h2>
+      <h2 id="topic-9">ความคืบหน้า</h2>
       <p>เลิกทำการแตะใดก็ได้ ความคืบหน้าบันทึกขณะระบาย คุณจึงออกได้ทุกเมื่อ</p>
     </section>
     <section class="topic">
-      <h2>ระบายได้ทุกที่</h2>
+      <h2 id="topic-10">ระบายได้ทุกที่</h2>
       <p>คุณไม่ต้องเลือกสีก่อน สีที่เลือกเพียงเน้นตำแหน่งที่ใช้สีนั้น แตะที่อื่นแล้วจานสีจะเปลี่ยนตาม</p>
     </section>
     <section class="topic">
-      <h2>ค้นหา</h2>
+      <h2 id="topic-11">ค้นหา</h2>
       <p>ค้นหาจะนำบริเวณที่ยังไม่ระบายเข้ามาใกล้ โดยเริ่มจากสีที่เลือก</p>
     </section>
     <section class="topic">
-      <h2>แชร์</h2>
+      <h2 id="topic-12">แชร์</h2>
       <p>บันทึกผลงานที่เสร็จแล้วไปยังรูปภาพ</p>
     </section>
     <section class="topic">
-      <h2>นำโฆษณาออก</h2>
+      <h2 id="topic-13">นำโฆษณาออก</h2>
       <p>หลังจากระบายเสร็จภาพแรก โฆษณาอาจปรากฏเมื่อแตะเสร็จสิ้น แต่จะไม่ปรากฏขณะระบายสี</p>
       <p>โฆษณาจะปรากฏหลังระบายภาพเสร็จเท่านั้น จ่ายครั้งเดียวเพื่อเอาออกถาวร</p>
     </section>
     <section class="topic">
-      <h2>กู้คืนการซื้อ</h2>
+      <h2 id="topic-14">กู้คืนการซื้อ</h2>
       <p>ไม่พบรายการซื้อ “นำโฆษณาออก” สำหรับบัญชี Apple นี้</p>
     </section>
     <section class="topic">
-      <h2>ติดต่อเรา</h2>
+      <h2 id="topic-15">ติดต่อเรา</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

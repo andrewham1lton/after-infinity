@@ -78,6 +78,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -89,52 +102,53 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/d7/40/03d7401a-662f-d3b0-77b8-5f07c823b84d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Quiet Hours</a>
     <h1>說明與支援</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>請說明裝置型號、App 版本和遇到的問題。請勿傳送個人資料、密碼或信用卡號。</p></div><details class="help-jumps"><summary>說明與支援 (17)</summary><a href="#topic-1">Android · 下載項目</a><a href="#topic-2">Android · 雙耳</a><a href="#topic-3">Android · 耳機已中斷連線</a><a href="#topic-4">Android · 與其他音訊同時播放</a><a href="#topic-5">Android · 儲存空間不足</a><a href="#topic-6">Android · 收聽之前</a><a href="#topic-7">Android · 如何回復購買項目？</a><a href="#topic-8">Android · 管理或取消訂閱</a><a href="#topic-9">Android · 聯絡我們</a><a href="#topic-10">iOS · 雙耳</a><a href="#topic-11">iOS · 耳機已中斷連線</a><a href="#topic-12">iOS · 與其他音訊同時播放</a><a href="#topic-13">iOS · 儲存空間不足</a><a href="#topic-14">iOS · 回復購買項目</a><a href="#topic-15">iOS · 管理訂閱</a><a href="#topic-16">iOS · 收聽之前</a><a href="#topic-17">iOS · 聯絡我們</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>下載項目</h2>
+      <h2 id="topic-1">下載項目</h2>
       <p>首次選擇進階版錄音時，需要連上網路才能從 Google Play 下載。下載後即可離線播放。如果下載停住，請檢查網路連線和可用儲存空間，再重新選取錄音。</p>
     </section>
     <section class="topic">
-      <h2>雙耳</h2>
+      <h2 id="topic-2">雙耳</h2>
       <p>建議戴上耳機收聽雙耳節拍。</p>
       <p>正在播放揚聲器版本。戴上耳機才聽得到雙耳節拍。</p>
       <p>「單聲道音訊」已開啟，雙耳節拍無法作用。改為播放等時版本。</p>
     </section>
     <section class="topic">
-      <h2>耳機已中斷連線</h2>
+      <h2 id="topic-3">耳機已中斷連線</h2>
       <p>已暫停，避免聲音外放。</p>
     </section>
     <section class="topic">
-      <h2>與其他音訊同時播放</h2>
+      <h2 id="topic-4">與其他音訊同時播放</h2>
       <p>Podcast 或音樂會繼續播放，但鎖定畫面上的控制項會隱藏。</p>
     </section>
     <section class="topic">
-      <h2>儲存空間不足</h2>
+      <h2 id="topic-5">儲存空間不足</h2>
       <p>請釋放一些空間，然後再試一次。</p>
     </section>
     <section class="topic">
-      <h2>收聽之前</h2>
+      <h2 id="topic-6">收聽之前</h2>
       <p>開車或操作機械時請勿收聽。</p>
       <p>如果你有癲癇、曾有癲癇發作病史或裝有心律調節器，請先諮詢醫師。</p>
       <p>如果感到頭暈或不舒服，請停止收聽。</p>
       <p>請將音量保持適中。</p>
     </section>
     <section class="topic">
-      <h2>如何回復購買項目？</h2>
+      <h2 id="topic-7">如何回復購買項目？</h2>
       <p>在 Google Play 切換至購買時使用的 Google 帳戶，然後回到應用程式，依序輕觸以下選項。</p>
       <p>設定 › 進階版 › 回復購買項目</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-TW">如何向 Google Play 申請退款</a></p>
     </section>
     <section class="topic">
-      <h2>管理或取消訂閱</h2>
+      <h2 id="topic-8">管理或取消訂閱</h2>
       <p>設定 › 管理訂閱</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=zh-TW">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>聯絡我們</h2>
+      <h2 id="topic-9">聯絡我們</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -143,40 +157,40 @@
     <summary>iPhone 和 iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>雙耳</h2>
+      <h2 id="topic-10">雙耳</h2>
       <p>建議戴上耳機收聽雙耳節拍。</p>
       <p>正在播放揚聲器版本。戴上耳機才聽得到雙耳節拍。</p>
       <p>「單聲道音訊」已開啟，雙耳節拍無法作用。改為播放等時版本。</p>
     </section>
     <section class="topic">
-      <h2>耳機已中斷連線</h2>
+      <h2 id="topic-11">耳機已中斷連線</h2>
       <p>已暫停，避免聲音外放。</p>
     </section>
     <section class="topic">
-      <h2>與其他音訊同時播放</h2>
+      <h2 id="topic-12">與其他音訊同時播放</h2>
       <p>Podcast 或音樂會繼續播放，但鎖定畫面上的控制項會隱藏。</p>
     </section>
     <section class="topic">
-      <h2>儲存空間不足</h2>
+      <h2 id="topic-13">儲存空間不足</h2>
       <p>請釋放一些空間，然後再試一次。</p>
     </section>
     <section class="topic">
-      <h2>回復購買項目</h2>
+      <h2 id="topic-14">回復購買項目</h2>
       <p>請檢查網路連線，並確認已登入訂閱時使用的 Apple 帳號，然後再試一次。</p>
     </section>
     <section class="topic">
-      <h2>管理訂閱</h2>
+      <h2 id="topic-15">管理訂閱</h2>
       <p>自動續訂。可隨時在「設定」中取消。</p>
     </section>
     <section class="topic">
-      <h2>收聽之前</h2>
+      <h2 id="topic-16">收聽之前</h2>
       <p>開車或操作機械時請勿收聽。</p>
       <p>如果你有癲癇、曾有癲癇發作病史或裝有心律調節器，請先諮詢醫師。</p>
       <p>如果感到頭暈或不舒服，請停止收聽。</p>
       <p>請將音量保持適中。</p>
     </section>
     <section class="topic">
-      <h2>聯絡我們</h2>
+      <h2 id="topic-17">聯絡我們</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Sokongan</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Nyatakan peranti, versi aplikasi dan perkara yang berlaku. Jangan hantar maklumat peribadi, kata laluan atau nombor kad.</p></div><details class="help-jumps"><summary>Sokongan (15)</summary><a href="#topic-1">Android · Hujung jari pada kamera</a><a href="#topic-2">Android · Mencari nadi anda</a><a href="#topic-3">Android · Tanpa sentuh</a><a href="#topic-4">Android · Sesi baharu</a><a href="#topic-5">Android · Sejarah</a><a href="#topic-6">Android · Bagaimanakah cara saya memulihkan pembelian saya?</a><a href="#topic-7">Android · Urus atau batalkan langganan</a><a href="#topic-8">Android · Sokongan</a><a href="#topic-9">iOS · Hujung jari pada kamera</a><a href="#topic-10">iOS · Mencari nadi anda</a><a href="#topic-11">iOS · Tanpa sentuh</a><a href="#topic-12">iOS · Sesi baharu</a><a href="#topic-13">iOS · Sejarah</a><a href="#topic-14">iOS · Langganan</a><a href="#topic-15">iOS · Sokongan</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Hujung jari pada kamera</h2>
+      <h2 id="topic-1">Hujung jari pada kamera</h2>
       <p>Letakkan hujung jari pada kamera belakang, di sebelah lampu kilat.</p>
       <p>Sentuh dengan ringan. Menekan kuat akan menghilangkan nadi.</p>
       <p>Jika kamera disekat, semak kebenaran kamera dalam tetapan Android. Anda juga boleh berlatih bebas tangan tanpa menggunakan kamera.</p>
     </section>
     <section class="topic">
-      <h2>Mencari nadi anda</h2>
+      <h2 id="topic-2">Mencari nadi anda</h2>
       <p>Sedikit cahaya masuk. Tutup kamera sepenuhnya dengan jari anda.</p>
       <p>Tidak cukup denyutan stabil untuk memberi skor sesi ini. Hujung jari yang lebih ringan selalunya membantu.</p>
     </section>
     <section class="topic">
-      <h2>Tanpa sentuh</h2>
+      <h2 id="topic-3">Tanpa sentuh</h2>
       <p>Tidak perlu hujung jari. Letakkan telefon anda, pejamkan mata jika mahu, dan ikut ketukan lembut: satu apabila setiap tarikan nafas bermula, satu apabila anda menghembus nafas.</p>
     </section>
     <section class="topic">
-      <h2>Sesi baharu</h2>
+      <h2 id="topic-4">Sesi baharu</h2>
       <p>Setiap sesi bermula pada rentak dan tempoh ini. Anda masih boleh menukar kedua-duanya sebelum bermula.</p>
     </section>
     <section class="topic">
-      <h2>Sejarah</h2>
+      <h2 id="topic-5">Sejarah</h2>
       <p>Sesi kurang daripada seminit tidak disimpan dalam Sejarah.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down adalah untuk relaksasi dan latihan pernafasan. Simmer Down bukan peranti perubatan.</p>
     </section>
     <section class="topic">
-      <h2>Bagaimanakah cara saya memulihkan pembelian saya?</h2>
+      <h2 id="topic-6">Bagaimanakah cara saya memulihkan pembelian saya?</h2>
       <p>Pilih akaun Google yang digunakan untuk pembelian di Google Play. Kembali ke apl dan ikuti langkah ini.</p>
       <p>Seting › Pulihkan Pembelian</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ms">Minta bayaran balik di Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Urus atau batalkan langganan</h2>
+      <h2 id="topic-7">Urus atau batalkan langganan</h2>
       <p>Seting › Urus Langganan</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ms">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Sokongan</h2>
+      <h2 id="topic-8">Sokongan</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Hujung jari pada kamera</h2>
+      <h2 id="topic-9">Hujung jari pada kamera</h2>
       <p>Letakkan hujung jari telunjuk anda pada kamera atas, di sebelah lampu kilat.</p>
       <p>Sentuh dengan ringan. Menekan kuat akan menghilangkan nadi.</p>
       <p>Sentuhan ringan paling baik. Letakkan tangan anda di mana-mana yang selesa.</p>
     </section>
     <section class="topic">
-      <h2>Mencari nadi anda</h2>
+      <h2 id="topic-10">Mencari nadi anda</h2>
       <p>Sedikit cahaya masuk. Tutup kamera sepenuhnya dengan jari anda.</p>
       <p>Tidak cukup denyutan stabil untuk memberi skor sesi ini. Hujung jari yang lebih ringan selalunya membantu.</p>
     </section>
     <section class="topic">
-      <h2>Tanpa sentuh</h2>
+      <h2 id="topic-11">Tanpa sentuh</h2>
       <p>Tidak perlu hujung jari. Letakkan telefon anda, pejamkan mata jika mahu, dan ikut ketukan lembut: satu apabila setiap tarikan nafas bermula, satu apabila anda menghembus nafas.</p>
     </section>
     <section class="topic">
-      <h2>Sesi baharu</h2>
+      <h2 id="topic-12">Sesi baharu</h2>
       <p>Setiap sesi bermula pada rentak dan tempoh ini. Anda masih boleh menukar kedua-duanya sebelum bermula.</p>
     </section>
     <section class="topic">
-      <h2>Sejarah</h2>
+      <h2 id="topic-13">Sejarah</h2>
       <p>Sesi kurang daripada seminit tidak disimpan dalam Sejarah.</p>
     </section>
     <section class="topic">
-      <h2>Langganan</h2>
+      <h2 id="topic-14">Langganan</h2>
       <p>Batalkan bila-bila masa dalam app Seting, di bawah nama anda, kemudian Langganan.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down adalah untuk relaksasi dan latihan pernafasan. Simmer Down bukan peranti perubatan.</p>
     </section>
     <section class="topic">
-      <h2>Sokongan</h2>
+      <h2 id="topic-15">Sokongan</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

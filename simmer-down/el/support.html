@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Υποστήριξη</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Αναφέρετε τη συσκευή, την έκδοση της εφαρμογής και τι συνέβη. Μη στέλνετε προσωπικά στοιχεία, κωδικούς ή αριθμούς καρτών.</p></div><details class="help-jumps"><summary>Υποστήριξη (15)</summary><a href="#topic-1">Android · Ένα δάχτυλο στην κάμερα</a><a href="#topic-2">Android · Εντοπισμός του παλμού σας</a><a href="#topic-3">Android · Χωρίς χέρια</a><a href="#topic-4">Android · Νέες συνεδρίες</a><a href="#topic-5">Android · Ιστορικό</a><a href="#topic-6">Android · Πώς μπορώ να επαναφέρω την αγορά μου;</a><a href="#topic-7">Android · Διαχειριστείτε ή ακυρώστε συνδρομές</a><a href="#topic-8">Android · Υποστήριξη</a><a href="#topic-9">iOS · Ένα δάχτυλο στην κάμερα</a><a href="#topic-10">iOS · Εντοπισμός του παλμού σας</a><a href="#topic-11">iOS · Χωρίς χέρια</a><a href="#topic-12">iOS · Νέες συνεδρίες</a><a href="#topic-13">iOS · Ιστορικό</a><a href="#topic-14">iOS · Συνδρομή</a><a href="#topic-15">iOS · Υποστήριξη</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Ένα δάχτυλο στην κάμερα</h2>
+      <h2 id="topic-1">Ένα δάχτυλο στην κάμερα</h2>
       <p>Ακουμπήστε την άκρη ενός δαχτύλου στην πίσω κάμερα, δίπλα στο φλας.</p>
       <p>Αγγίξτε ελαφρά. Η δυνατή πίεση εξαφανίζει τον παλμό.</p>
       <p>Εάν η κάμερα είναι μπλοκαρισμένη, ελέγξτε την άδεια της κάμερας στις ρυθμίσεις Android. Μπορείτε επίσης να εξασκηθείτε χωρίς τη χρήση της κάμερας.</p>
     </section>
     <section class="topic">
-      <h2>Εντοπισμός του παλμού σας</h2>
+      <h2 id="topic-2">Εντοπισμός του παλμού σας</h2>
       <p>Μπαίνει λίγο φως. Καλύψτε εντελώς την κάμερα με το δάχτυλό σας.</p>
       <p>Δεν υπήρχαν αρκετοί σταθεροί παλμοί για βαθμολογία αυτή τη φορά. Ένα πιο ελαφρύ άγγιγμα συχνά βοηθά.</p>
     </section>
     <section class="topic">
-      <h2>Χωρίς χέρια</h2>
+      <h2 id="topic-3">Χωρίς χέρια</h2>
       <p>Δεν χρειάζεται δάχτυλο. Αφήστε κάτω το τηλέφωνο, κλείστε τα μάτια αν θέλετε και ακολουθήστε τα απαλά χτυπήματα: ένα στην αρχή κάθε εισπνοής, ένα όταν εκπνέετε.</p>
     </section>
     <section class="topic">
-      <h2>Νέες συνεδρίες</h2>
+      <h2 id="topic-4">Νέες συνεδρίες</h2>
       <p>Κάθε συνεδρία ξεκινά με αυτόν τον ρυθμό και αυτή τη διάρκεια. Μπορείτε πάντα να αλλάξετε οποιοδήποτε από τα δύο πριν ξεκινήσετε.</p>
     </section>
     <section class="topic">
-      <h2>Ιστορικό</h2>
+      <h2 id="topic-5">Ιστορικό</h2>
       <p>Οι συνεδρίες κάτω του ενός λεπτού δεν αποθηκεύονται στο Ιστορικό.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Το Simmer Down είναι για χαλάρωση και εξάσκηση της αναπνοής. Δεν είναι ιατρική συσκευή.</p>
     </section>
     <section class="topic">
-      <h2>Πώς μπορώ να επαναφέρω την αγορά μου;</h2>
+      <h2 id="topic-6">Πώς μπορώ να επαναφέρω την αγορά μου;</h2>
       <p>Επιλέξτε τον λογαριασμό Google που χρησιμοποιείται για την αγορά στο Google Play. Επιστρέψτε στην εφαρμογή και ακολουθήστε αυτά τα βήματα.</p>
       <p>Ρυθμίσεις › Επαναφορά αγορών</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=el">Ζητήστε επιστροφή χρημάτων στο Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Διαχειριστείτε ή ακυρώστε συνδρομές</h2>
+      <h2 id="topic-7">Διαχειριστείτε ή ακυρώστε συνδρομές</h2>
       <p>Ρυθμίσεις › Διαχείριση συνδρομής</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=el">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Υποστήριξη</h2>
+      <h2 id="topic-8">Υποστήριξη</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Ένα δάχτυλο στην κάμερα</h2>
+      <h2 id="topic-9">Ένα δάχτυλο στην κάμερα</h2>
       <p>Ακουμπήστε την άκρη του δείκτη σας στην επάνω κάμερα, δίπλα στο φλας.</p>
       <p>Αγγίξτε ελαφρά. Η δυνατή πίεση εξαφανίζει τον παλμό.</p>
       <p>Ένα ελαφρύ άγγιγμα είναι το καλύτερο. Ακουμπήστε το χέρι σας όπου νιώθετε άνετα.</p>
     </section>
     <section class="topic">
-      <h2>Εντοπισμός του παλμού σας</h2>
+      <h2 id="topic-10">Εντοπισμός του παλμού σας</h2>
       <p>Μπαίνει λίγο φως. Καλύψτε εντελώς την κάμερα με το δάχτυλό σας.</p>
       <p>Δεν υπήρχαν αρκετοί σταθεροί παλμοί για βαθμολογία αυτή τη φορά. Ένα πιο ελαφρύ άγγιγμα συχνά βοηθά.</p>
     </section>
     <section class="topic">
-      <h2>Χωρίς χέρια</h2>
+      <h2 id="topic-11">Χωρίς χέρια</h2>
       <p>Δεν χρειάζεται δάχτυλο. Αφήστε κάτω το τηλέφωνο, κλείστε τα μάτια αν θέλετε και ακολουθήστε τα απαλά χτυπήματα: ένα στην αρχή κάθε εισπνοής, ένα όταν εκπνέετε.</p>
     </section>
     <section class="topic">
-      <h2>Νέες συνεδρίες</h2>
+      <h2 id="topic-12">Νέες συνεδρίες</h2>
       <p>Κάθε συνεδρία ξεκινά με αυτόν τον ρυθμό και αυτή τη διάρκεια. Μπορείτε πάντα να αλλάξετε οποιοδήποτε από τα δύο πριν ξεκινήσετε.</p>
     </section>
     <section class="topic">
-      <h2>Ιστορικό</h2>
+      <h2 id="topic-13">Ιστορικό</h2>
       <p>Οι συνεδρίες κάτω του ενός λεπτού δεν αποθηκεύονται στο Ιστορικό.</p>
     </section>
     <section class="topic">
-      <h2>Συνδρομή</h2>
+      <h2 id="topic-14">Συνδρομή</h2>
       <p>Ακυρώστε όποτε θέλετε στην εφαρμογή Ρυθμίσεις, πατώντας το όνομά σας και μετά Συνδρομές.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Το Simmer Down είναι για χαλάρωση και εξάσκηση της αναπνοής. Δεν είναι ιατρική συσκευή.</p>
     </section>
     <section class="topic">
-      <h2>Υποστήριξη</h2>
+      <h2 id="topic-15">Υποστήριξη</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

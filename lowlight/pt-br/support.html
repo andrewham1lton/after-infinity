@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,58 +103,59 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/71/72/b07172be-c76d-405d-55f7-d880d2a764f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">LowLight</a>
     <h1>Ajuda e suporte</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Informe o dispositivo, a versão do aplicativo e o que aconteceu. Não envie dados pessoais, senhas nem números de cartão.</p></div><details class="help-jumps"><summary>Ajuda e suporte (17)</summary><a href="#topic-1">Android · Como registrar uma crise de enxaqueca?</a><a href="#topic-2">Android · O que significa “Clima indisponível”?</a><a href="#topic-3">Android · Onde encontro a previsão de pressão atmosférica?</a><a href="#topic-4">Android · Como ativar os alertas?</a><a href="#topic-5">Android · Por que os alertas pararam depois da atualização?</a><a href="#topic-6">Android · Como encontrar ou apagar um registro?</a><a href="#topic-7">Android · Como exportar meu diário?</a><a href="#topic-8">Android · Como restaurar uma compra ou cancelar uma assinatura?</a><a href="#topic-9">Android · Como alterar os ajustes de privacidade?</a><a href="#topic-10">Android · Como falar com o suporte?</a><a href="#topic-11">iOS · Histórico</a><a href="#topic-12">iOS · Clima indisponível</a><a href="#topic-13">iOS · Meu resumo</a><a href="#topic-14">iOS · LowLight Pro</a><a href="#topic-15">iOS · Restaurar compras</a><a href="#topic-16">iOS · Privacidade</a><a href="#topic-17">iOS · Suporte</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Como registrar uma crise de enxaqueca?</h2>
+      <h2 id="topic-1">Como registrar uma crise de enxaqueca?</h2>
       <p>A partir da versão 1.3, toque em “Iniciar agora” para salvar o horário de início sem precisar indicar a intensidade da dor.</p>
       <p>Para registrar os dois dados, toque em “Registrar enxaqueca”, escolha o horário e um valor de 1 a 10 e toque em “Salvar e descansar”. Você pode acrescentar notas ou indicar a intensidade em “Detalhes” durante a crise ou em “Histórico” depois.</p>
     </section>
     <section class="topic">
-      <h2>O que significa “Clima indisponível”?</h2>
+      <h2 id="topic-2">O que significa “Clima indisponível”?</h2>
       <p>O registro foi salvo, mas o LowLight não conseguiu obter os dados do clima. Confira a conexão com a internet e abra as configurações do Android › Apps › LowLight › Permissões › Localização.</p>
       <p>Para usar os dados do clima, toque em “Mostrar a pressão atmosférica” no LowLight e autorize o envio da localização aproximada ao MET Norway. Você pode usar o diário sem compartilhar a localização.</p>
     </section>
     <section class="topic">
-      <h2>Onde encontro a previsão de pressão atmosférica?</h2>
+      <h2 id="topic-3">Onde encontro a previsão de pressão atmosférica?</h2>
       <p>A partir da versão 1.3, toque no valor da pressão na tela inicial ou em “Previsão” ao lado de “Clima” nos ajustes do LowLight.</p>
       <p>A tela mostra primeiro as próximas 72 horas. Selecione 7 dias para ver a semana inteira. Os pontos representam intervalos de seis horas. Um espaço em branco indica que não havia previsão para aquele período. A previsão é gratuita mesmo com os alertas desativados.</p>
     </section>
     <section class="topic">
-      <h2>Como ativar os alertas?</h2>
+      <h2 id="topic-4">Como ativar os alertas?</h2>
       <p>Em “Ajustes”, ative “Alerta de pressão”. Permita as notificações e o acesso à localização. Escolha uma queda de 3, 6 ou 9 hPa em 6, 12 ou 24 horas.</p>
       <p>O LowLight programa no máximo um alerta por dia, das 8h às 17h no horário local. Os alertas ficam pausados durante a crise e por uma hora depois. O recebimento depende da previsão e das configurações de notificações e de atividade em segundo plano do Android.</p>
     </section>
     <section class="topic">
-      <h2>Por que os alertas pararam depois da atualização?</h2>
+      <h2 id="topic-5">Por que os alertas pararam depois da atualização?</h2>
       <p>Ao abrir o LowLight pela primeira vez após atualizar uma versão anterior à 1.3, o app desativa os alertas antigos e apaga a localização salva. Nos ajustes, toque em “Mostrar a pressão atmosférica”. Se você autorizar o compartilhamento da localização, poderá reativar os alertas gratuitamente.</p>
     </section>
     <section class="topic">
-      <h2>Como encontrar ou apagar um registro?</h2>
+      <h2 id="topic-6">Como encontrar ou apagar um registro?</h2>
       <p>Abra Histórico › Registros anteriores e selecione uma data. Toque em “Apagar este registro” e confirme. Para cancelar a exclusão, toque em “Manter”.</p>
       <p>A partir da versão 1.3, você pode ler e apagar todos os registros gratuitamente. A busca e a edição são gratuitas nos últimos 30 dias. Com o LowLight Pro, elas abrangem todo o diário. Os registros ficam no aparelho mesmo após o fim da assinatura.</p>
     </section>
     <section class="topic">
-      <h2>Como exportar meu diário?</h2>
+      <h2 id="topic-7">Como exportar meu diário?</h2>
       <p>Abra Padrões › Meu resumo. Escolha “Compartilhar PDF” para imprimir o resumo ou “Compartilhar CSV” para usar uma planilha.</p>
       <p>A partir da versão 1.3, o resumo dos últimos 30 dias é gratuito. Com o Pro, você também pode escolher 90 ou 365 dias. A opção “Compartilhar todos os registros em CSV” exporta gratuitamente todo o diário, incluindo uma crise em andamento.</p>
     </section>
     <section class="topic">
-      <h2>Como restaurar uma compra ou cancelar uma assinatura?</h2>
+      <h2 id="topic-8">Como restaurar uma compra ou cancelar uma assinatura?</h2>
       <p>Confira se você está usando no Google Play a mesma Conta do Google usada na compra. Nos ajustes do LowLight, toque em “Restaurar compras”.</p>
       <p>Para cancelar, toque em “Gerenciar” ao lado de LowLight Pro ou abra suas assinaturas no Google Play. O Google Play também cuida dos reembolsos.</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-BR">Gerenciar assinaturas no Google Play</a></p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Como alterar os ajustes de privacidade?</h2>
+      <h2 id="topic-9">Como alterar os ajustes de privacidade?</h2>
       <p>O diário fica armazenado no aparelho. Quando os alertas estão ativos, o LowLight também consulta o clima em segundo plano. Para interromper o compartilhamento da localização, abra Ajustes › Privacidade › Clima.</p>
       <p>A opção “Compartilhar estatísticas de uso” vem desativada. Você pode alterá-la nos ajustes.</p>
     </section>
     <section class="topic">
-      <h2>Como falar com o suporte?</h2>
+      <h2 id="topic-10">Como falar com o suporte?</h2>
       <p>Descreva o que aconteceu e informe a versão do app, o número da compilação e a versão do Android. Não envie registros do diário nem dados do cartão.</p>
       <p>O LowLight é um diário pessoal. Em caso de dúvidas sobre sua saúde, consulte um médico.</p>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
@@ -152,28 +166,28 @@
     <summary>iPhone e iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Histórico</h2>
+      <h2 id="topic-11">Histórico</h2>
       <p>Registre, leia e exclua de graça. Busque e edite os últimos 30 dias.</p>
     </section>
     <section class="topic">
-      <h2>Clima indisponível</h2>
+      <h2 id="topic-12">Clima indisponível</h2>
       <p>Uma localização aproximada vai para o Apple Weather para ler a pressão atmosférica.</p>
       <p>A pressão atmosférica do seu gráfico e de cada registro vem do Apple Weather.</p>
     </section>
     <section class="topic">
-      <h2>Meu resumo</h2>
+      <h2 id="topic-13">Meu resumo</h2>
       <p>Uma página do seu próprio diário, preto sobre branco para imprimir. Leve a uma consulta, se quiser.</p>
     </section>
     <section class="topic">
-      <h2>LowLight Pro</h2>
+      <h2 id="topic-14">LowLight Pro</h2>
       <p>Renova a cada ano até você cancelar nos Ajustes do seu dispositivo.</p>
     </section>
     <section class="topic">
-      <h2>Restaurar compras</h2>
+      <h2 id="topic-15">Restaurar compras</h2>
       <p>Nenhuma compra do LowLight Pro foi encontrada para esta Conta Apple.</p>
     </section>
     <section class="topic">
-      <h2>Privacidade</h2>
+      <h2 id="topic-16">Privacidade</h2>
       <p>Seu diário fica guardado neste dispositivo.</p>
       <p>Seu diário só sai deste dispositivo no seu próprio backup do aparelho, ou em um resumo que você mesmo compartilha.</p>
     </section>
@@ -181,7 +195,7 @@
       <p>Um diário pessoal. Converse com seu médico sobre os seus cuidados.</p>
     </section>
     <section class="topic">
-      <h2>Suporte</h2>
+      <h2 id="topic-17">Suporte</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

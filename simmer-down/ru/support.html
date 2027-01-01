@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Помощь и поддержка</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Укажите устройство, версию приложения и опишите, что произошло. Не присылайте личные данные, пароли и номера карт.</p></div><details class="help-jumps"><summary>Помощь и поддержка (15)</summary><a href="#topic-1">Android · Кончик пальца на камере</a><a href="#topic-2">Android · Поиск пульса</a><a href="#topic-3">Android · Без рук</a><a href="#topic-4">Android · Новые сеансы</a><a href="#topic-5">Android · История</a><a href="#topic-6">Android · Как восстановить покупку?</a><a href="#topic-7">Android · Управление подписками и отмена</a><a href="#topic-8">Android · Поддержка</a><a href="#topic-9">iOS · Кончик пальца на камере</a><a href="#topic-10">iOS · Поиск пульса</a><a href="#topic-11">iOS · Без рук</a><a href="#topic-12">iOS · Новые сеансы</a><a href="#topic-13">iOS · История</a><a href="#topic-14">iOS · Подписка</a><a href="#topic-15">iOS · Поддержка</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Кончик пальца на камере</h2>
+      <h2 id="topic-1">Кончик пальца на камере</h2>
       <p>Положите кончик пальца на заднюю камеру рядом со вспышкой.</p>
       <p>Касайтесь легко. Сильное нажатие пережимает пульс.</p>
       <p>Если камера заблокирована, проверьте разрешение камеры в настройках Android. Вы также можете практиковаться без помощи рук, не используя камеру.</p>
     </section>
     <section class="topic">
-      <h2>Поиск пульса</h2>
+      <h2 id="topic-2">Поиск пульса</h2>
       <p>Попадает немного света. Закройте камеру пальцем полностью.</p>
       <p>Ровных ударов не хватило для оценки. Часто помогает более легкое касание.</p>
     </section>
     <section class="topic">
-      <h2>Без рук</h2>
+      <h2 id="topic-3">Без рук</h2>
       <p>Палец не нужен. Положите телефон, закройте глаза, если хотите, и следуйте за мягкими касаниями: одно в начале каждого вдоха, другое в начале выдоха.</p>
     </section>
     <section class="topic">
-      <h2>Новые сеансы</h2>
+      <h2 id="topic-4">Новые сеансы</h2>
       <p>Каждый сеанс начинается с этим темпом и длительностью. Перед началом можно изменить и то и другое.</p>
     </section>
     <section class="topic">
-      <h2>История</h2>
+      <h2 id="topic-5">История</h2>
       <p>Сеансы короче минуты не сохраняются в истории.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down предназначено для расслабления и дыхательной практики. Это не медицинское изделие.</p>
     </section>
     <section class="topic">
-      <h2>Как восстановить покупку?</h2>
+      <h2 id="topic-6">Как восстановить покупку?</h2>
       <p>В Google Play выберите аккаунт Google, с которого вы совершили покупку. Вернитесь в приложение и выполните следующие действия.</p>
       <p>Настройки › Восстановить покупки</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ru">Как запросить возврат средств в Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Управление подписками и отмена</h2>
+      <h2 id="topic-7">Управление подписками и отмена</h2>
       <p>Настройки › Управлять подпиской</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ru">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Поддержка</h2>
+      <h2 id="topic-8">Поддержка</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone и iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Кончик пальца на камере</h2>
+      <h2 id="topic-9">Кончик пальца на камере</h2>
       <p>Положите подушечку указательного пальца на верхнюю камеру рядом со вспышкой.</p>
       <p>Касайтесь легко. Сильное нажатие пережимает пульс.</p>
       <p>Лучше всего легкое касание. Положите руку так, как вам удобно.</p>
     </section>
     <section class="topic">
-      <h2>Поиск пульса</h2>
+      <h2 id="topic-10">Поиск пульса</h2>
       <p>Попадает немного света. Закройте камеру пальцем полностью.</p>
       <p>Ровных ударов не хватило для оценки. Часто помогает более легкое касание.</p>
     </section>
     <section class="topic">
-      <h2>Без рук</h2>
+      <h2 id="topic-11">Без рук</h2>
       <p>Палец не нужен. Положите телефон, закройте глаза, если хотите, и следуйте за мягкими касаниями: одно в начале каждого вдоха, другое в начале выдоха.</p>
     </section>
     <section class="topic">
-      <h2>Новые сеансы</h2>
+      <h2 id="topic-12">Новые сеансы</h2>
       <p>Каждый сеанс начинается с этим темпом и длительностью. Перед началом можно изменить и то и другое.</p>
     </section>
     <section class="topic">
-      <h2>История</h2>
+      <h2 id="topic-13">История</h2>
       <p>Сеансы короче минуты не сохраняются в истории.</p>
     </section>
     <section class="topic">
-      <h2>Подписка</h2>
+      <h2 id="topic-14">Подписка</h2>
       <p>Отменить можно в любое время в приложении «Настройки»: нажмите свое имя, затем «Подписки».</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down предназначено для расслабления и дыхательной практики. Это не медицинское изделие.</p>
     </section>
     <section class="topic">
-      <h2>Поддержка</h2>
+      <h2 id="topic-15">Поддержка</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

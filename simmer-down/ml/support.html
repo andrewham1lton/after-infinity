@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>പിന്തുണ</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ഉപകരണം, ആപ്പ് പതിപ്പ്, എന്താണ് സംഭവിച്ചത് എന്നിവ അറിയിക്കുക. വ്യക്തിഗത വിവരങ്ങൾ, പാസ്‌വേഡുകൾ, കാർഡ് നമ്പറുകൾ എന്നിവ അയയ്ക്കരുത്.</p></div><details class="help-jumps"><summary>പിന്തുണ (15)</summary><a href="#topic-1">Android · ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</a><a href="#topic-2">Android · നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</a><a href="#topic-3">Android · കൈ വേണ്ട</a><a href="#topic-4">Android · പുതിയ സെഷനുകൾ</a><a href="#topic-5">Android · ചരിത്രം</a><a href="#topic-6">Android · എൻ്റെ വാങ്ങൽ എങ്ങനെ പുനഃസ്ഥാപിക്കും?</a><a href="#topic-7">Android · സബ്‌സ്‌ക്രിപ്‌ഷനുകൾ നിയന്ത്രിക്കുക അല്ലെങ്കിൽ റദ്ദാക്കുക</a><a href="#topic-8">Android · പിന്തുണ</a><a href="#topic-9">iOS · ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</a><a href="#topic-10">iOS · നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</a><a href="#topic-11">iOS · കൈ വേണ്ട</a><a href="#topic-12">iOS · പുതിയ സെഷനുകൾ</a><a href="#topic-13">iOS · ചരിത്രം</a><a href="#topic-14">iOS · സബ്‌സ്‌ക്രിപ്ഷൻ</a><a href="#topic-15">iOS · പിന്തുണ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</h2>
+      <h2 id="topic-1">ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</h2>
       <p>ലൈറ്റിനരികിൽ, പിൻ ക്യാമറയ്ക്ക് മുകളിൽ ഒരു വിരൽത്തുമ്പ് വയ്ക്കുക.</p>
       <p>ലഘുവായി തൊടുക. ശക്തമായി അമർത്തിയാൽ പൾസ് മറഞ്ഞുപോകും.</p>
       <p>ക്യാമറ ബ്ലോക്ക് ചെയ്‌തിട്ടുണ്ടെങ്കിൽ, ആൻഡ്രോയിഡ് ക്രമീകരണങ്ങളിൽ ക്യാമറ അനുമതി പരിശോധിക്കുക. ക്യാമറ ഉപയോഗിക്കാതെ തന്നെ നിങ്ങൾക്ക് ഹാൻഡ്‌സ് ഫ്രീയും പരിശീലിക്കാം.</p>
     </section>
     <section class="topic">
-      <h2>നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</h2>
+      <h2 id="topic-2">നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</h2>
       <p>അൽപ്പം വെളിച്ചം ഉള്ളിലേക്ക് വരുന്നു. വിരൽ കൊണ്ട് ക്യാമറ പൂർണ്ണമായും മൂടുക.</p>
       <p>ഇത് സ്കോർ ചെയ്യാൻ ആവശ്യത്തിന് സ്ഥിരമായ മിടിപ്പുകൾ ഉണ്ടായില്ല. വിരൽത്തുമ്പ് ലഘുവായി വയ്ക്കുന്നത് പലപ്പോഴും സഹായിക്കും.</p>
     </section>
     <section class="topic">
-      <h2>കൈ വേണ്ട</h2>
+      <h2 id="topic-3">കൈ വേണ്ട</h2>
       <p>വിരൽത്തുമ്പ് ആവശ്യമില്ല. നിങ്ങളുടെ ഫോൺ താഴെ വയ്ക്കുക, വേണമെങ്കിൽ കണ്ണടയ്ക്കുക, മൃദുവായ ടാപ്പുകൾ പിന്തുടരുക: ഓരോ ശ്വാസവും ഉള്ളിലേക്കെടുക്കാൻ തുടങ്ങുമ്പോൾ ഒന്ന്, പുറത്തേക്ക് വിടുമ്പോൾ ഒന്ന്.</p>
     </section>
     <section class="topic">
-      <h2>പുതിയ സെഷനുകൾ</h2>
+      <h2 id="topic-4">പുതിയ സെഷനുകൾ</h2>
       <p>ഓരോ സെഷനും ഈ വേഗത്തിലും ദൈർഘ്യത്തിലും ആരംഭിക്കും. തുടങ്ങുന്നതിന് മുമ്പ് ഏതും മാറ്റാം.</p>
     </section>
     <section class="topic">
-      <h2>ചരിത്രം</h2>
+      <h2 id="topic-5">ചരിത്രം</h2>
       <p>ഒരു മിനിറ്റിൽ കുറഞ്ഞ സെഷനുകൾ ചരിത്രത്തിൽ സൂക്ഷിക്കില്ല.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down വിശ്രമത്തിനും ശ്വസന പരിശീലനത്തിനുമുള്ളതാണ്. ഇത് ഒരു മെഡിക്കൽ ഉപകരണമല്ല.</p>
     </section>
     <section class="topic">
-      <h2>എൻ്റെ വാങ്ങൽ എങ്ങനെ പുനഃസ്ഥാപിക്കും?</h2>
+      <h2 id="topic-6">എൻ്റെ വാങ്ങൽ എങ്ങനെ പുനഃസ്ഥാപിക്കും?</h2>
       <p>Google Play-യിലെ വാങ്ങലിനായി ഉപയോഗിച്ച Google അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക. ആപ്പിലേക്ക് മടങ്ങി ഈ ഘട്ടങ്ങൾ പാലിക്കുക.</p>
       <p>ക്രമീകരണങ്ങൾ › വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കുക</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ml">Google Play-യിൽ റീഫണ്ട് അഭ്യർത്ഥിക്കുക</a></p>
     </section>
     <section class="topic">
-      <h2>സബ്‌സ്‌ക്രിപ്‌ഷനുകൾ നിയന്ത്രിക്കുക അല്ലെങ്കിൽ റദ്ദാക്കുക</h2>
+      <h2 id="topic-7">സബ്‌സ്‌ക്രിപ്‌ഷനുകൾ നിയന്ത്രിക്കുക അല്ലെങ്കിൽ റദ്ദാക്കുക</h2>
       <p>ക്രമീകരണങ്ങൾ › സബ്‌സ്‌ക്രിപ്ഷൻ മാനേജ് ചെയ്യുക</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ml">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>പിന്തുണ</h2>
+      <h2 id="topic-8">പിന്തുണ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</h2>
+      <h2 id="topic-9">ക്യാമറയിൽ ഒരു വിരൽത്തുമ്പ്</h2>
       <p>ചൂണ്ടുവിരലിന്റെ തുമ്പ് ലൈറ്റിനരികിലുള്ള മുകളിലെ ക്യാമറയ്ക്ക് മുകളിൽ വയ്ക്കുക.</p>
       <p>ലഘുവായി തൊടുക. ശക്തമായി അമർത്തിയാൽ പൾസ് മറഞ്ഞുപോകും.</p>
       <p>ലഘുവായ സ്പർശം മതി. നിങ്ങളുടെ കൈ സൗകര്യമുള്ളിടത്ത് വയ്ക്കുക.</p>
     </section>
     <section class="topic">
-      <h2>നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</h2>
+      <h2 id="topic-10">നിങ്ങളുടെ പൾസ് കണ്ടെത്തുന്നു</h2>
       <p>അൽപ്പം വെളിച്ചം ഉള്ളിലേക്ക് വരുന്നു. വിരൽ കൊണ്ട് ക്യാമറ പൂർണ്ണമായും മൂടുക.</p>
       <p>ഇത് സ്കോർ ചെയ്യാൻ ആവശ്യത്തിന് സ്ഥിരമായ മിടിപ്പുകൾ ഉണ്ടായില്ല. വിരൽത്തുമ്പ് ലഘുവായി വയ്ക്കുന്നത് പലപ്പോഴും സഹായിക്കും.</p>
     </section>
     <section class="topic">
-      <h2>കൈ വേണ്ട</h2>
+      <h2 id="topic-11">കൈ വേണ്ട</h2>
       <p>വിരൽത്തുമ്പ് ആവശ്യമില്ല. നിങ്ങളുടെ ഫോൺ താഴെ വയ്ക്കുക, വേണമെങ്കിൽ കണ്ണടയ്ക്കുക, മൃദുവായ ടാപ്പുകൾ പിന്തുടരുക: ഓരോ ശ്വാസവും ഉള്ളിലേക്കെടുക്കാൻ തുടങ്ങുമ്പോൾ ഒന്ന്, പുറത്തേക്ക് വിടുമ്പോൾ ഒന്ന്.</p>
     </section>
     <section class="topic">
-      <h2>പുതിയ സെഷനുകൾ</h2>
+      <h2 id="topic-12">പുതിയ സെഷനുകൾ</h2>
       <p>ഓരോ സെഷനും ഈ വേഗത്തിലും ദൈർഘ്യത്തിലും ആരംഭിക്കും. തുടങ്ങുന്നതിന് മുമ്പ് ഏതും മാറ്റാം.</p>
     </section>
     <section class="topic">
-      <h2>ചരിത്രം</h2>
+      <h2 id="topic-13">ചരിത്രം</h2>
       <p>ഒരു മിനിറ്റിൽ കുറഞ്ഞ സെഷനുകൾ ചരിത്രത്തിൽ സൂക്ഷിക്കില്ല.</p>
     </section>
     <section class="topic">
-      <h2>സബ്‌സ്‌ക്രിപ്ഷൻ</h2>
+      <h2 id="topic-14">സബ്‌സ്‌ക്രിപ്ഷൻ</h2>
       <p>ക്രമീകരണങ്ങൾ ആപ്പിൽ, നിങ്ങളുടെ പേര്, തുടർന്ന് സബ്‌സ്‌ക്രിപ്ഷനുകൾ എന്നതിൽ എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down വിശ്രമത്തിനും ശ്വസന പരിശീലനത്തിനുമുള്ളതാണ്. ഇത് ഒരു മെഡിക്കൽ ഉപകരണമല്ല.</p>
     </section>
     <section class="topic">
-      <h2>പിന്തുണ</h2>
+      <h2 id="topic-15">പിന്തുണ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

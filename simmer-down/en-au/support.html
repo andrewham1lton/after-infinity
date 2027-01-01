@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Support</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Include your device, app version and what happened. Leave out personal details, passwords and card numbers.</p></div><details class="help-jumps"><summary>Support (15)</summary><a href="#topic-1">Android · A fingertip on the camera</a><a href="#topic-2">Android · Finding your pulse</a><a href="#topic-3">Android · Hands-free</a><a href="#topic-4">Android · New sessions</a><a href="#topic-5">Android · History</a><a href="#topic-6">Android · How do I restore my purchase?</a><a href="#topic-7">Android · Manage or cancel subscriptions</a><a href="#topic-8">Android · Support</a><a href="#topic-9">iOS · A fingertip on the camera</a><a href="#topic-10">iOS · Finding your pulse</a><a href="#topic-11">iOS · Hands-free</a><a href="#topic-12">iOS · New sessions</a><a href="#topic-13">iOS · History</a><a href="#topic-14">iOS · Subscription</a><a href="#topic-15">iOS · Support</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>A fingertip on the camera</h2>
+      <h2 id="topic-1">A fingertip on the camera</h2>
       <p>Rest a fingertip over the rear camera, next to the light.</p>
       <p>Touch lightly. Pressing hard squeezes out the pulse.</p>
       <p>If the camera is blocked, check the camera permission in Android settings. You can also practice hands-free without using the camera.</p>
     </section>
     <section class="topic">
-      <h2>Finding your pulse</h2>
+      <h2 id="topic-2">Finding your pulse</h2>
       <p>A little light is getting in. Let your finger cover the camera fully.</p>
       <p>There weren't enough steady beats to score this one. A lighter fingertip often helps.</p>
     </section>
     <section class="topic">
-      <h2>Hands-free</h2>
+      <h2 id="topic-3">Hands-free</h2>
       <p>No fingertip needed. Put your phone down, close your eyes if you like, and follow the gentle taps: one as each breath in begins, one as you breathe out.</p>
     </section>
     <section class="topic">
-      <h2>New sessions</h2>
+      <h2 id="topic-4">New sessions</h2>
       <p>Every session starts at this pace and length. You can still change either before you begin.</p>
     </section>
     <section class="topic">
-      <h2>History</h2>
+      <h2 id="topic-5">History</h2>
       <p>Sessions under a minute aren't kept in History.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down is for relaxation and breathing practice. It is not a medical device.</p>
     </section>
     <section class="topic">
-      <h2>How do I restore my purchase?</h2>
+      <h2 id="topic-6">How do I restore my purchase?</h2>
       <p>Select the Google account used for the purchase in Google Play. Return to the app and follow these steps.</p>
       <p>Settings › Restore Purchases</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=en-AU">Request a refund on Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Manage or cancel subscriptions</h2>
+      <h2 id="topic-7">Manage or cancel subscriptions</h2>
       <p>Settings › Manage Subscription</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=en-AU">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-8">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>A fingertip on the camera</h2>
+      <h2 id="topic-9">A fingertip on the camera</h2>
       <p>Rest the pad of your index finger over the top camera, beside the light.</p>
       <p>Touch lightly. Pressing hard squeezes out the pulse.</p>
       <p>A light touch works best. Rest your hand wherever it's comfortable.</p>
     </section>
     <section class="topic">
-      <h2>Finding your pulse</h2>
+      <h2 id="topic-10">Finding your pulse</h2>
       <p>A little light is getting in. Let your finger cover the camera fully.</p>
       <p>There weren't enough steady beats to score this one. A lighter fingertip often helps.</p>
     </section>
     <section class="topic">
-      <h2>Hands-free</h2>
+      <h2 id="topic-11">Hands-free</h2>
       <p>No fingertip needed. Put your phone down, close your eyes if you like, and follow the gentle taps: one as each breath in begins, one as you breathe out.</p>
     </section>
     <section class="topic">
-      <h2>New sessions</h2>
+      <h2 id="topic-12">New sessions</h2>
       <p>Every session starts at this pace and length. You can still change either before you begin.</p>
     </section>
     <section class="topic">
-      <h2>History</h2>
+      <h2 id="topic-13">History</h2>
       <p>Sessions under a minute aren't kept in History.</p>
     </section>
     <section class="topic">
-      <h2>Subscription</h2>
+      <h2 id="topic-14">Subscription</h2>
       <p>Cancel anytime in the Settings app, under your name, then Subscriptions.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down is for relaxation and breathing practice. It is not a medical device.</p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-15">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Pomoc techniczna</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Podaj urządzenie, wersję aplikacji i opisz, co się stało. Nie wysyłaj danych osobowych, haseł ani numerów kart.</p></div><details class="help-jumps"><summary>Pomoc techniczna (15)</summary><a href="#topic-1">Android · Opuszka palca na aparacie</a><a href="#topic-2">Android · Szukanie tętna</a><a href="#topic-3">Android · Bez rąk</a><a href="#topic-4">Android · Nowe sesje</a><a href="#topic-5">Android · Historia</a><a href="#topic-6">Android · Jak przywrócić zakup?</a><a href="#topic-7">Android · Zarządzaj subskrypcjami lub anuluj je</a><a href="#topic-8">Android · Wsparcie</a><a href="#topic-9">iOS · Opuszka palca na aparacie</a><a href="#topic-10">iOS · Szukanie tętna</a><a href="#topic-11">iOS · Bez rąk</a><a href="#topic-12">iOS · Nowe sesje</a><a href="#topic-13">iOS · Historia</a><a href="#topic-14">iOS · Subskrypcja</a><a href="#topic-15">iOS · Wsparcie</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Opuszka palca na aparacie</h2>
+      <h2 id="topic-1">Opuszka palca na aparacie</h2>
       <p>Połóż opuszkę palca na tylnym aparacie, obok lampy.</p>
       <p>Dotykaj lekko. Mocny nacisk wyciska tętno.</p>
       <p>Jeśli kamera jest zablokowana, sprawdź uprawnienia kamery w ustawieniach Androida. Możesz także ćwiczyć bez użycia rąk, bez użycia aparatu.</p>
     </section>
     <section class="topic">
-      <h2>Szukanie tętna</h2>
+      <h2 id="topic-2">Szukanie tętna</h2>
       <p>Wpada trochę światła. Zakryj aparat palcem w całości.</p>
       <p>Za mało równych uderzeń, by ocenić tę sesję. Często pomaga lżejszy dotyk palca.</p>
     </section>
     <section class="topic">
-      <h2>Bez rąk</h2>
+      <h2 id="topic-3">Bez rąk</h2>
       <p>Palec nie jest potrzebny. Odłóż telefon, zamknij oczy, jeśli chcesz, i podążaj za delikatnymi stuknięciami: jedno na początku każdego wdechu, jedno na wydech.</p>
     </section>
     <section class="topic">
-      <h2>Nowe sesje</h2>
+      <h2 id="topic-4">Nowe sesje</h2>
       <p>Każda sesja zaczyna się w tym tempie i z tą długością. Przed rozpoczęciem nadal możesz zmienić jedno i drugie.</p>
     </section>
     <section class="topic">
-      <h2>Historia</h2>
+      <h2 id="topic-5">Historia</h2>
       <p>Sesje krótsze niż minuta nie są zapisywane w historii.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down służy do relaksu i ćwiczeń oddechowych. Nie jest wyrobem medycznym.</p>
     </section>
     <section class="topic">
-      <h2>Jak przywrócić zakup?</h2>
+      <h2 id="topic-6">Jak przywrócić zakup?</h2>
       <p>Wybierz konto Google użyte do zakupu w Google Play. Wróć do aplikacji i wykonaj poniższe kroki.</p>
       <p>Ustawienia › Odtwórz zakupy</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Poproś o zwrot pieniędzy w Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Zarządzaj subskrypcjami lub anuluj je</h2>
+      <h2 id="topic-7">Zarządzaj subskrypcjami lub anuluj je</h2>
       <p>Ustawienia › Zarządzaj subskrypcją</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pl">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Wsparcie</h2>
+      <h2 id="topic-8">Wsparcie</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Opuszka palca na aparacie</h2>
+      <h2 id="topic-9">Opuszka palca na aparacie</h2>
       <p>Połóż opuszkę palca wskazującego na górnym aparacie, obok lampy.</p>
       <p>Dotykaj lekko. Mocny nacisk wyciska tętno.</p>
       <p>Najlepiej działa lekki dotyk. Oprzyj dłoń tam, gdzie Ci wygodnie.</p>
     </section>
     <section class="topic">
-      <h2>Szukanie tętna</h2>
+      <h2 id="topic-10">Szukanie tętna</h2>
       <p>Wpada trochę światła. Zakryj aparat palcem w całości.</p>
       <p>Za mało równych uderzeń, by ocenić tę sesję. Często pomaga lżejszy dotyk palca.</p>
     </section>
     <section class="topic">
-      <h2>Bez rąk</h2>
+      <h2 id="topic-11">Bez rąk</h2>
       <p>Palec nie jest potrzebny. Odłóż telefon, zamknij oczy, jeśli chcesz, i podążaj za delikatnymi stuknięciami: jedno na początku każdego wdechu, jedno na wydech.</p>
     </section>
     <section class="topic">
-      <h2>Nowe sesje</h2>
+      <h2 id="topic-12">Nowe sesje</h2>
       <p>Każda sesja zaczyna się w tym tempie i z tą długością. Przed rozpoczęciem nadal możesz zmienić jedno i drugie.</p>
     </section>
     <section class="topic">
-      <h2>Historia</h2>
+      <h2 id="topic-13">Historia</h2>
       <p>Sesje krótsze niż minuta nie są zapisywane w historii.</p>
     </section>
     <section class="topic">
-      <h2>Subskrypcja</h2>
+      <h2 id="topic-14">Subskrypcja</h2>
       <p>Możesz anulować w każdej chwili w aplikacji Ustawienia: stuknij swoje imię i nazwisko, a potem Subskrypcje.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down służy do relaksu i ćwiczeń oddechowych. Nie jest wyrobem medycznym.</p>
     </section>
     <section class="topic">
-      <h2>Wsparcie</h2>
+      <h2 id="topic-15">Wsparcie</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

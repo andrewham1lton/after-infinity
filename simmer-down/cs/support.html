@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Podpora</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Uveďte zařízení, verzi aplikace a co se stalo. Neposílejte osobní údaje, hesla ani čísla karet.</p></div><details class="help-jumps"><summary>Podpora (15)</summary><a href="#topic-1">Android · Konček prstu na fotoaparátu</a><a href="#topic-2">Android · Hledání tepu</a><a href="#topic-3">Android · Bez rukou</a><a href="#topic-4">Android · Nová cvičení</a><a href="#topic-5">Android · Historie</a><a href="#topic-6">Android · Jak obnovím svůj nákup?</a><a href="#topic-7">Android · Spravujte nebo zrušte předplatná</a><a href="#topic-8">Android · Podpora</a><a href="#topic-9">iOS · Konček prstu na fotoaparátu</a><a href="#topic-10">iOS · Hledání tepu</a><a href="#topic-11">iOS · Bez rukou</a><a href="#topic-12">iOS · Nová cvičení</a><a href="#topic-13">iOS · Historie</a><a href="#topic-14">iOS · Předplatné</a><a href="#topic-15">iOS · Podpora</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Konček prstu na fotoaparátu</h2>
+      <h2 id="topic-1">Konček prstu na fotoaparátu</h2>
       <p>Položte konček prstu na zadní fotoaparát vedle blesku.</p>
       <p>Dotýkejte se lehce. Silný tlak tep vytlačí.</p>
       <p>Pokud je kamera zablokována, zkontrolujte oprávnění kamery v nastavení systému Android. Můžete také cvičit handsfree bez použití fotoaparátu.</p>
     </section>
     <section class="topic">
-      <h2>Hledání tepu</h2>
+      <h2 id="topic-2">Hledání tepu</h2>
       <p>Dovnitř proniká trochu světla. Zakryjte fotoaparát prstem celý.</p>
       <p>Nebylo dost stabilních tepů na hodnocení. Často pomůže lehčí dotyk prstu.</p>
     </section>
     <section class="topic">
-      <h2>Bez rukou</h2>
+      <h2 id="topic-3">Bez rukou</h2>
       <p>Prst není potřeba. Položte telefon, klidně zavřete oči a sledujte jemná klepnutí: jedno na začátku každého nádechu, jedno při výdechu.</p>
     </section>
     <section class="topic">
-      <h2>Nová cvičení</h2>
+      <h2 id="topic-4">Nová cvičení</h2>
       <p>Každé cvičení začíná s tímto tempem a délkou. Před začátkem můžete obojí ještě změnit.</p>
     </section>
     <section class="topic">
-      <h2>Historie</h2>
+      <h2 id="topic-5">Historie</h2>
       <p>Cvičení kratší než minuta se v historii neukládají.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down slouží k relaxaci a dechovému cvičení. Není zdravotnický prostředek.</p>
     </section>
     <section class="topic">
-      <h2>Jak obnovím svůj nákup?</h2>
+      <h2 id="topic-6">Jak obnovím svůj nákup?</h2>
       <p>Vyberte účet Google použitý pro nákup na Google Play. Vraťte se do aplikace a postupujte podle těchto kroků.</p>
       <p>Nastavení › Obnovit nákupy</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=cs">Požádejte o vrácení peněz na Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Spravujte nebo zrušte předplatná</h2>
+      <h2 id="topic-7">Spravujte nebo zrušte předplatná</h2>
       <p>Nastavení › Spravovat předplatné</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=cs">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Podpora</h2>
+      <h2 id="topic-8">Podpora</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Konček prstu na fotoaparátu</h2>
+      <h2 id="topic-9">Konček prstu na fotoaparátu</h2>
       <p>Položte bříško ukazováčku na horní fotoaparát vedle blesku.</p>
       <p>Dotýkejte se lehce. Silný tlak tep vytlačí.</p>
       <p>Nejlépe funguje lehký dotyk. Položte ruku tam, kde je vám to pohodlné.</p>
     </section>
     <section class="topic">
-      <h2>Hledání tepu</h2>
+      <h2 id="topic-10">Hledání tepu</h2>
       <p>Dovnitř proniká trochu světla. Zakryjte fotoaparát prstem celý.</p>
       <p>Nebylo dost stabilních tepů na hodnocení. Často pomůže lehčí dotyk prstu.</p>
     </section>
     <section class="topic">
-      <h2>Bez rukou</h2>
+      <h2 id="topic-11">Bez rukou</h2>
       <p>Prst není potřeba. Položte telefon, klidně zavřete oči a sledujte jemná klepnutí: jedno na začátku každého nádechu, jedno při výdechu.</p>
     </section>
     <section class="topic">
-      <h2>Nová cvičení</h2>
+      <h2 id="topic-12">Nová cvičení</h2>
       <p>Každé cvičení začíná s tímto tempem a délkou. Před začátkem můžete obojí ještě změnit.</p>
     </section>
     <section class="topic">
-      <h2>Historie</h2>
+      <h2 id="topic-13">Historie</h2>
       <p>Cvičení kratší než minuta se v historii neukládají.</p>
     </section>
     <section class="topic">
-      <h2>Předplatné</h2>
+      <h2 id="topic-14">Předplatné</h2>
       <p>Zrušit můžete kdykoli v aplikaci Nastavení: klepněte na své jméno a pak na Předplatné.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down slouží k relaxaci a dechovému cvičení. Není zdravotnický prostředek.</p>
     </section>
     <section class="topic">
-      <h2>Podpora</h2>
+      <h2 id="topic-15">Podpora</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

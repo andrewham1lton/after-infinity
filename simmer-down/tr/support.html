@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Destek</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Cihazınızı, uygulama sürümünü ve ne olduğunu belirtin. Kişisel bilgilerinizi, parolalarınızı veya kart numaralarınızı göndermeyin.</p></div><details class="help-jumps"><summary>Destek (15)</summary><a href="#topic-1">Android · Kamerada bir parmak ucu</a><a href="#topic-2">Android · Nabzınız bulunuyor</a><a href="#topic-3">Android · Eller serbest</a><a href="#topic-4">Android · Yeni seanslar</a><a href="#topic-5">Android · Geçmiş</a><a href="#topic-6">Android · Satın alma işlemimi nasıl geri yüklerim?</a><a href="#topic-7">Android · Abonelikleri yönetin veya iptal edin</a><a href="#topic-8">Android · Destek</a><a href="#topic-9">iOS · Kamerada bir parmak ucu</a><a href="#topic-10">iOS · Nabzınız bulunuyor</a><a href="#topic-11">iOS · Eller serbest</a><a href="#topic-12">iOS · Yeni seanslar</a><a href="#topic-13">iOS · Geçmiş</a><a href="#topic-14">iOS · Abonelik</a><a href="#topic-15">iOS · Destek</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Kamerada bir parmak ucu</h2>
+      <h2 id="topic-1">Kamerada bir parmak ucu</h2>
       <p>Bir parmak ucunuzu arka kameranın üzerine, flaşın yanına koyun.</p>
       <p>Hafifçe dokunun. Sert bastırmak nabzı kaybettirir.</p>
       <p>Kamera engellenmişse Android ayarlarında kamera iznini kontrol edin. Ayrıca kamerayı kullanmadan eller serbest olarak da pratik yapabilirsiniz.</p>
     </section>
     <section class="topic">
-      <h2>Nabzınız bulunuyor</h2>
+      <h2 id="topic-2">Nabzınız bulunuyor</h2>
       <p>Biraz ışık giriyor. Parmağınızla kamerayı tamamen kapatın.</p>
       <p>Bunu puanlamak için yeterli dengeli atım yoktu. Parmak ucuyla daha hafif dokunmak çoğu zaman yardımcı olur.</p>
     </section>
     <section class="topic">
-      <h2>Eller serbest</h2>
+      <h2 id="topic-3">Eller serbest</h2>
       <p>Parmak ucu gerekmez. Telefonunuzu bırakın, isterseniz gözlerinizi kapatın ve yumuşak titreşimleri takip edin: biri her nefes alışın başında, biri nefes verirken.</p>
     </section>
     <section class="topic">
-      <h2>Yeni seanslar</h2>
+      <h2 id="topic-4">Yeni seanslar</h2>
       <p>Her seans bu tempo ve süreyle başlar. Başlamadan önce ikisini de yine değiştirebilirsiniz.</p>
     </section>
     <section class="topic">
-      <h2>Geçmiş</h2>
+      <h2 id="topic-5">Geçmiş</h2>
       <p>Bir dakikadan kısa seanslar Geçmiş'te saklanmaz.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down gevşeme ve nefes pratiği içindir. Tıbbi bir cihaz değildir.</p>
     </section>
     <section class="topic">
-      <h2>Satın alma işlemimi nasıl geri yüklerim?</h2>
+      <h2 id="topic-6">Satın alma işlemimi nasıl geri yüklerim?</h2>
       <p>Google Play'de satın alma işlemi için kullanılan Google hesabını seçin. Uygulamaya dönün ve şu adımları izleyin.</p>
       <p>Ayarlar › Satın Alınanları Geri Yükle</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=tr">Google Play'de geri ödeme isteğinde bulunun</a></p>
     </section>
     <section class="topic">
-      <h2>Abonelikleri yönetin veya iptal edin</h2>
+      <h2 id="topic-7">Abonelikleri yönetin veya iptal edin</h2>
       <p>Ayarlar › Aboneliği Yönet</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=tr">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Destek</h2>
+      <h2 id="topic-8">Destek</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Kamerada bir parmak ucu</h2>
+      <h2 id="topic-9">Kamerada bir parmak ucu</h2>
       <p>İşaret parmağınızın ucunu üst kameranın üzerine, flaşın yanına koyun.</p>
       <p>Hafifçe dokunun. Sert bastırmak nabzı kaybettirir.</p>
       <p>Hafif bir dokunuş en iyisidir. Elinizi rahat ettiğiniz bir yere koyun.</p>
     </section>
     <section class="topic">
-      <h2>Nabzınız bulunuyor</h2>
+      <h2 id="topic-10">Nabzınız bulunuyor</h2>
       <p>Biraz ışık giriyor. Parmağınızla kamerayı tamamen kapatın.</p>
       <p>Bunu puanlamak için yeterli dengeli atım yoktu. Parmak ucuyla daha hafif dokunmak çoğu zaman yardımcı olur.</p>
     </section>
     <section class="topic">
-      <h2>Eller serbest</h2>
+      <h2 id="topic-11">Eller serbest</h2>
       <p>Parmak ucu gerekmez. Telefonunuzu bırakın, isterseniz gözlerinizi kapatın ve yumuşak titreşimleri takip edin: biri her nefes alışın başında, biri nefes verirken.</p>
     </section>
     <section class="topic">
-      <h2>Yeni seanslar</h2>
+      <h2 id="topic-12">Yeni seanslar</h2>
       <p>Her seans bu tempo ve süreyle başlar. Başlamadan önce ikisini de yine değiştirebilirsiniz.</p>
     </section>
     <section class="topic">
-      <h2>Geçmiş</h2>
+      <h2 id="topic-13">Geçmiş</h2>
       <p>Bir dakikadan kısa seanslar Geçmiş'te saklanmaz.</p>
     </section>
     <section class="topic">
-      <h2>Abonelik</h2>
+      <h2 id="topic-14">Abonelik</h2>
       <p>Ayarlar uygulamasında adınıza, ardından Abonelikler'e dokunarak istediğiniz zaman iptal edin.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down gevşeme ve nefes pratiği içindir. Tıbbi bir cihaz değildir.</p>
     </section>
     <section class="topic">
-      <h2>Destek</h2>
+      <h2 id="topic-15">Destek</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

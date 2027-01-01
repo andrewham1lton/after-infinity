@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>תמיכה</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ציינו את המכשיר, את גרסת האפליקציה ומה קרה. אין לשלוח פרטים אישיים, סיסמאות או מספרי כרטיסי אשראי.</p></div><details class="help-jumps"><summary>תמיכה (15)</summary><a href="#topic-1">Android · קצה אצבע על המצלמה</a><a href="#topic-2">Android · איתור הדופק</a><a href="#topic-3">Android · ללא ידיים</a><a href="#topic-4">Android · תרגולים חדשים</a><a href="#topic-5">Android · היסטוריה</a><a href="#topic-6">Android · כיצד אוכל לשחזר את הרכישה שלי?</a><a href="#topic-7">Android · נהל או בטל מנויים</a><a href="#topic-8">Android · תמיכה</a><a href="#topic-9">iOS · קצה אצבע על המצלמה</a><a href="#topic-10">iOS · איתור הדופק</a><a href="#topic-11">iOS · ללא ידיים</a><a href="#topic-12">iOS · תרגולים חדשים</a><a href="#topic-13">iOS · היסטוריה</a><a href="#topic-14">iOS · מינוי</a><a href="#topic-15">iOS · תמיכה</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>קצה אצבע על המצלמה</h2>
+      <h2 id="topic-1">קצה אצבע על המצלמה</h2>
       <p>הניחו קצה אצבע על המצלמה האחורית, ליד הפנס.</p>
       <p>געו בעדינות. לחיצה חזקה מעלימה את הדופק.</p>
       <p>אם המצלמה חסומה, בדוק את הרשאת המצלמה בהגדרות אנדרואיד. אתה יכול גם להתאמן ללא ידיים מבלי להשתמש במצלמה.</p>
     </section>
     <section class="topic">
-      <h2>איתור הדופק</h2>
+      <h2 id="topic-2">איתור הדופק</h2>
       <p>קצת אור נכנס. כסו את המצלמה באצבע עד הסוף.</p>
       <p>לא היו מספיק פעימות יציבות כדי לתת ציון הפעם. מגע קל יותר באצבע עוזר לרוב.</p>
     </section>
     <section class="topic">
-      <h2>ללא ידיים</h2>
+      <h2 id="topic-3">ללא ידיים</h2>
       <p>לא צריך אצבע. הניחו את הטלפון, עצמו עיניים אם תרצו ועקבו אחרי הנקישות העדינות: אחת כשכל שאיפה מתחילה, ואחת כשאתם נושפים.</p>
     </section>
     <section class="topic">
-      <h2>תרגולים חדשים</h2>
+      <h2 id="topic-4">תרגולים חדשים</h2>
       <p>כל תרגול מתחיל בקצב ובאורך האלה. עדיין אפשר לשנות כל אחד מהם לפני שמתחילים.</p>
     </section>
     <section class="topic">
-      <h2>היסטוריה</h2>
+      <h2 id="topic-5">היסטוריה</h2>
       <p>תרגולים של פחות מדקה לא נשמרים בהיסטוריה.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down מיועדת לתרגול הרפיה ונשימה. היא אינה מכשיר רפואי.</p>
     </section>
     <section class="topic">
-      <h2>כיצד אוכל לשחזר את הרכישה שלי?</h2>
+      <h2 id="topic-6">כיצד אוכל לשחזר את הרכישה שלי?</h2>
       <p>בחר את חשבון Google המשמש לרכישה ב-Google Play. חזור לאפליקציה ובצע את השלבים הבאים.</p>
       <p>הגדרות › שחזור רכישות</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=he">בקש החזר ב-Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>נהל או בטל מנויים</h2>
+      <h2 id="topic-7">נהל או בטל מנויים</h2>
       <p>הגדרות › ניהול המינוי</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=he">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>תמיכה</h2>
+      <h2 id="topic-8">תמיכה</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>קצה אצבע על המצלמה</h2>
+      <h2 id="topic-9">קצה אצבע על המצלמה</h2>
       <p>הניחו את כרית האצבע המורה על המצלמה העליונה, ליד הפנס.</p>
       <p>געו בעדינות. לחיצה חזקה מעלימה את הדופק.</p>
       <p>מגע קל עובד הכי טוב. הניחו את היד איפה שנוח לכם.</p>
     </section>
     <section class="topic">
-      <h2>איתור הדופק</h2>
+      <h2 id="topic-10">איתור הדופק</h2>
       <p>קצת אור נכנס. כסו את המצלמה באצבע עד הסוף.</p>
       <p>לא היו מספיק פעימות יציבות כדי לתת ציון הפעם. מגע קל יותר באצבע עוזר לרוב.</p>
     </section>
     <section class="topic">
-      <h2>ללא ידיים</h2>
+      <h2 id="topic-11">ללא ידיים</h2>
       <p>לא צריך אצבע. הניחו את הטלפון, עצמו עיניים אם תרצו ועקבו אחרי הנקישות העדינות: אחת כשכל שאיפה מתחילה, ואחת כשאתם נושפים.</p>
     </section>
     <section class="topic">
-      <h2>תרגולים חדשים</h2>
+      <h2 id="topic-12">תרגולים חדשים</h2>
       <p>כל תרגול מתחיל בקצב ובאורך האלה. עדיין אפשר לשנות כל אחד מהם לפני שמתחילים.</p>
     </section>
     <section class="topic">
-      <h2>היסטוריה</h2>
+      <h2 id="topic-13">היסטוריה</h2>
       <p>תרגולים של פחות מדקה לא נשמרים בהיסטוריה.</p>
     </section>
     <section class="topic">
-      <h2>מינוי</h2>
+      <h2 id="topic-14">מינוי</h2>
       <p>אפשר לבטל בכל עת ב׳הגדרות׳: הקישו על השם שלכם ואז על ׳מינויים׳.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down מיועדת לתרגול הרפיה ונשימה. היא אינה מכשיר רפואי.</p>
     </section>
     <section class="topic">
-      <h2>תמיכה</h2>
+      <h2 id="topic-15">תמיכה</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

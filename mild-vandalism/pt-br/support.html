@@ -78,6 +78,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -89,44 +102,45 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/f3/cf/daf3cfa4-5033-ee8e-2066-c8dca1912c72/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Mild Vandalism</a>
     <h1>Ajuda e suporte</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Informe o dispositivo, a versão do aplicativo e o que aconteceu. Não envie dados pessoais, senhas nem números de cartão.</p></div><details class="help-jumps"><summary>Ajuda e suporte (15)</summary><a href="#topic-1">Android · Como guardar meu progresso e compartilhar a imagem?</a><a href="#topic-2">Android · Anúncios e privacidade</a><a href="#topic-3">Android · Progresso</a><a href="#topic-4">Android · Colorir em qualquer lugar</a><a href="#topic-5">Android · Encontrar</a><a href="#topic-6">Android · Remover Anúncios</a><a href="#topic-7">Android · Como restaurar uma compra?</a><a href="#topic-8">Android · Contato</a><a href="#topic-9">iOS · Progresso</a><a href="#topic-10">iOS · Colorir em qualquer lugar</a><a href="#topic-11">iOS · Encontrar</a><a href="#topic-12">iOS · Compartilhar</a><a href="#topic-13">iOS · Remover Anúncios</a><a href="#topic-14">iOS · Restaurar Compra</a><a href="#topic-15">iOS · Contato</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Como guardar meu progresso e compartilhar a imagem?</h2>
+      <h2 id="topic-1">Como guardar meu progresso e compartilhar a imagem?</h2>
       <p>O progresso fica no aparelho, sem sincronização automática. Desinstalar o app pode apagar seu progresso. Se o backup do Android estiver ativo, você pode transferir o progresso para o novo celular pela Conta do Google.</p>
       <p>Ao terminar a imagem, toque em “Compartilhar” e escolha o app de fotos ou de arquivos.</p>
     </section>
     <section class="topic">
-      <h2>Anúncios e privacidade</h2>
+      <h2 id="topic-2">Anúncios e privacidade</h2>
       <p>Abra a ajuda pelo ponto de interrogação. Se “Opções de privacidade” aparecer na sua região, toque nessa opção para mudar suas escolhas. Para recuperar a compra que remove anúncios, use a opção de restauração nessa mesma tela.</p>
     </section>
     <section class="topic">
-      <h2>Progresso</h2>
+      <h2 id="topic-3">Progresso</h2>
       <p>Desfaça qualquer toque. Seu progresso é salvo enquanto você colore, então pode sair quando quiser.</p>
     </section>
     <section class="topic">
-      <h2>Colorir em qualquer lugar</h2>
+      <h2 id="topic-4">Colorir em qualquer lugar</h2>
       <p>Você nunca precisa escolher uma cor primeiro. A cor selecionada só destaca onde ela aparece; toque em qualquer outra área e a paleta acompanha.</p>
     </section>
     <section class="topic">
-      <h2>Encontrar</h2>
+      <h2 id="topic-5">Encontrar</h2>
       <p>Encontrar traz uma área não colorida para perto, começando pela cor selecionada.</p>
     </section>
     <section class="topic">
-      <h2>Remover Anúncios</h2>
+      <h2 id="topic-6">Remover Anúncios</h2>
       <p>Após concluir a primeira imagem, um anúncio pode aparecer ao tocar em Concluído. Nunca enquanto você colore.</p>
       <p>Os anúncios só aparecem depois de imagens concluídas. Pague uma vez para removê-los para sempre.</p>
     </section>
     <section class="topic">
-      <h2>Como restaurar uma compra?</h2>
+      <h2 id="topic-7">Como restaurar uma compra?</h2>
       <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
       <p>? › Restaurar Compra</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Contato</h2>
+      <h2 id="topic-8">Contato</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -135,32 +149,32 @@
     <summary>iPhone e iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Progresso</h2>
+      <h2 id="topic-9">Progresso</h2>
       <p>Desfaça qualquer toque. Seu progresso é salvo enquanto você colore, então pode sair quando quiser.</p>
     </section>
     <section class="topic">
-      <h2>Colorir em qualquer lugar</h2>
+      <h2 id="topic-10">Colorir em qualquer lugar</h2>
       <p>Você nunca precisa escolher uma cor primeiro. A cor selecionada só destaca onde ela aparece; toque em qualquer outra área e a paleta acompanha.</p>
     </section>
     <section class="topic">
-      <h2>Encontrar</h2>
+      <h2 id="topic-11">Encontrar</h2>
       <p>Encontrar traz uma área não colorida para perto, começando pela cor selecionada.</p>
     </section>
     <section class="topic">
-      <h2>Compartilhar</h2>
+      <h2 id="topic-12">Compartilhar</h2>
       <p>Salve sua obra concluída no app Fotos.</p>
     </section>
     <section class="topic">
-      <h2>Remover Anúncios</h2>
+      <h2 id="topic-13">Remover Anúncios</h2>
       <p>Após concluir a primeira imagem, um anúncio pode aparecer ao tocar em Concluído. Nunca enquanto você colore.</p>
       <p>Os anúncios só aparecem depois de imagens concluídas. Pague uma vez para removê-los para sempre.</p>
     </section>
     <section class="topic">
-      <h2>Restaurar Compra</h2>
+      <h2 id="topic-14">Restaurar Compra</h2>
       <p>Nenhuma compra de Remover Anúncios foi encontrada para esta Conta Apple.</p>
     </section>
     <section class="topic">
-      <h2>Contato</h2>
+      <h2 id="topic-15">Contato</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

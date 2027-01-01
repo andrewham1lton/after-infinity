@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,39 +103,40 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Bean Counter</a>
     <h1>Trợ giúp và hỗ trợ</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Cho biết thiết bị, phiên bản ứng dụng và điều đã xảy ra. Không gửi thông tin cá nhân, mật khẩu hay số thẻ.</p></div><details class="help-jumps"><summary>Trợ giúp và hỗ trợ (14)</summary><a href="#topic-1">Android · Chuyển bộ đếm sang điện thoại mới</a><a href="#topic-2">Android · Đếm từ màn hình chính</a><a href="#topic-3">Android · Giảm</a><a href="#topic-4">Android · Đã xóa gần đây</a><a href="#topic-5">Android · Bean Counter Pro</a><a href="#topic-6">Android · Cách khôi phục giao dịch mua</a><a href="#topic-7">Android · Hỗ trợ</a><a href="#topic-8">iOS · Giảm</a><a href="#topic-9">iOS · Đã xóa gần đây</a><a href="#topic-10">iOS · Khôi phục từ bản sao lưu</a><a href="#topic-11">iOS · Đồng bộ với iCloud</a><a href="#topic-12">iOS · Ứng dụng Apple Watch</a><a href="#topic-13">iOS · Bean Counter Pro</a><a href="#topic-14">iOS · Hỗ trợ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Chuyển bộ đếm sang điện thoại mới</h2>
+      <h2 id="topic-1">Chuyển bộ đếm sang điện thoại mới</h2>
       <p>Các thiết bị Android không tự đồng bộ với nhau. Ứng dụng lưu bản sao hằng ngày trên máy trong 14 ngày gần nhất. Để lưu tệp riêng, chọn Cài đặt › Lưu tệp sao lưu.</p>
       <p>Trên máy mới, chọn Cài đặt › Khôi phục từ bản sao lưu › Chọn tệp… Bạn cũng có thể dùng tệp để chuyển giữa iPhone và Android. Kiểm tra số đếm trước khi xóa dữ liệu trên máy cũ.</p>
     </section>
     <section class="topic">
-      <h2>Đếm từ màn hình chính</h2>
+      <h2 id="topic-2">Đếm từ màn hình chính</h2>
       <p>Chọn “Thêm vào màn hình chính” trong trình đơn của bộ đếm, thêm tiện ích Bean Counter vào màn hình chính hoặc thêm ô đếm vào phần Cài đặt nhanh.</p>
     </section>
     <section class="topic">
-      <h2>Giảm</h2>
+      <h2 id="topic-3">Giảm</h2>
       <p>Đếm một bước theo hướng ngược lại.</p>
     </section>
     <section class="topic">
-      <h2>Đã xóa gần đây</h2>
+      <h2 id="topic-4">Đã xóa gần đây</h2>
       <p>Bộ đếm đã xóa được giữ 30 ngày trong Cài đặt › Đã xóa gần đây.</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-5">Bean Counter Pro</h2>
       <p>Mua một lần. Không cần gói đăng ký.</p>
     </section>
     <section class="topic">
-      <h2>Cách khôi phục giao dịch mua</h2>
+      <h2 id="topic-6">Cách khôi phục giao dịch mua</h2>
       <p>Trong Google Play, chọn đúng tài khoản Google đã dùng để mua. Sau đó, mở ứng dụng và chọn theo thứ tự sau.</p>
       <p>Cài đặt › Khôi phục giao dịch mua</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=vi">Cách yêu cầu Google Play hoàn tiền</a></p>
     </section>
     <section class="topic">
-      <h2>Hỗ trợ</h2>
+      <h2 id="topic-7">Hỗ trợ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -131,23 +145,23 @@
     <summary>iPhone và iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Giảm</h2>
+      <h2 id="topic-8">Giảm</h2>
       <p>Đếm một bước theo hướng ngược lại.</p>
     </section>
     <section class="topic">
-      <h2>Đã xóa gần đây</h2>
+      <h2 id="topic-9">Đã xóa gần đây</h2>
       <p>Bộ đếm đã xóa được giữ 30 ngày trong Cài đặt › Đã xóa gần đây.</p>
     </section>
     <section class="topic">
-      <h2>Khôi phục từ bản sao lưu</h2>
+      <h2 id="topic-10">Khôi phục từ bản sao lưu</h2>
       <p>Bean Counter cũng lưu bản sao lưu mỗi ngày trong ứng dụng Tệp, tại Bean Counter › Backups. Khôi phục chỉ thêm những gì còn thiếu và không bao giờ xóa gì.</p>
     </section>
     <section class="topic">
-      <h2>Đồng bộ với iCloud</h2>
+      <h2 id="topic-11">Đồng bộ với iCloud</h2>
       <p>Đăng nhập iCloud trong ứng dụng Cài đặt để đồng bộ.</p>
     </section>
     <section class="topic">
-      <h2>Ứng dụng Apple Watch</h2>
+      <h2 id="topic-12">Ứng dụng Apple Watch</h2>
       <p>Đếm ngay trên cổ tay, luôn khớp với điện thoại qua iCloud.</p>
       <p>Đăng nhập iCloud trên Apple Watch và bật “Đồng bộ với iCloud” trong cài đặt của Bean Counter trên điện thoại.</p>
     </section>
@@ -156,11 +170,11 @@
       <p>Cộng một vào bộ đếm từ Trung tâm điều khiển hoặc nút Tác vụ.</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-13">Bean Counter Pro</h2>
       <p>Mua một lần. Không cần gói đăng ký.</p>
     </section>
     <section class="topic">
-      <h2>Hỗ trợ</h2>
+      <h2 id="topic-14">Hỗ trợ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

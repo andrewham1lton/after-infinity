@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>सहाय्य</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>तुमचे डिव्हाइस, अ‍ॅपची आवृत्ती आणि काय घडले ते सांगा. वैयक्तिक माहिती, पासवर्ड किंवा कार्ड क्रमांक पाठवू नका.</p></div><details class="help-jumps"><summary>सहाय्य (15)</summary><a href="#topic-1">Android · कॅमेऱ्यावर बोटाचे टोक</a><a href="#topic-2">Android · तुमची नाडी शोधत आहोत</a><a href="#topic-3">Android · हँड्स-फ्री</a><a href="#topic-4">Android · नवीन सत्रे</a><a href="#topic-5">Android · इतिहास</a><a href="#topic-6">Android · मी माझी खरेदी कशी पुनर्संचयित करू?</a><a href="#topic-7">Android · सदस्यता व्यवस्थापित करा किंवा रद्द करा</a><a href="#topic-8">Android · सहाय्य</a><a href="#topic-9">iOS · कॅमेऱ्यावर बोटाचे टोक</a><a href="#topic-10">iOS · तुमची नाडी शोधत आहोत</a><a href="#topic-11">iOS · हँड्स-फ्री</a><a href="#topic-12">iOS · नवीन सत्रे</a><a href="#topic-13">iOS · इतिहास</a><a href="#topic-14">iOS · सबस्क्रिप्शन</a><a href="#topic-15">iOS · सहाय्य</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>कॅमेऱ्यावर बोटाचे टोक</h2>
+      <h2 id="topic-1">कॅमेऱ्यावर बोटाचे टोक</h2>
       <p>लाइटशेजारच्या मागच्या कॅमेऱ्यावर बोटाचे टोक ठेवा.</p>
       <p>हलकेच स्पर्श करा. जोरात दाबल्यास नाडी दबून जाते.</p>
       <p>कॅमेरा ब्लॉक केला असल्यास, Android सेटिंग्जमध्ये कॅमेरा परवानगी तपासा. तुम्ही कॅमेरा न वापरता हँड्सफ्री सराव देखील करू शकता.</p>
     </section>
     <section class="topic">
-      <h2>तुमची नाडी शोधत आहोत</h2>
+      <h2 id="topic-2">तुमची नाडी शोधत आहोत</h2>
       <p>थोडा बाहेरचा प्रकाश आत येत आहे. बोटाने कॅमेरा पूर्ण झाका.</p>
       <p>या सत्राला गुण देण्याइतके स्थिर ठोके मिळाले नाहीत. बोट हलके ठेवल्याने बहुधा मदत होते.</p>
     </section>
     <section class="topic">
-      <h2>हँड्स-फ्री</h2>
+      <h2 id="topic-3">हँड्स-फ्री</h2>
       <p>बोट ठेवण्याची गरज नाही. तुमचा फोन खाली ठेवा, हवे तर डोळे मिटा, आणि हलक्या टॅपसोबत राहा: प्रत्येक श्वास घेताना एक, आणि श्वास सोडताना एक.</p>
     </section>
     <section class="topic">
-      <h2>नवीन सत्रे</h2>
+      <h2 id="topic-4">नवीन सत्रे</h2>
       <p>प्रत्येक सत्र याच गतीने आणि याच कालावधीने सुरू होते. सुरू करण्यापूर्वी तुम्ही यापैकी काहीही बदलू शकता.</p>
     </section>
     <section class="topic">
-      <h2>इतिहास</h2>
+      <h2 id="topic-5">इतिहास</h2>
       <p>एका मिनिटापेक्षा कमी सत्रे इतिहासात जतन होत नाहीत.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down विश्रांती आणि श्वासाच्या सरावासाठी आहे. हे वैद्यकीय उपकरण नाही.</p>
     </section>
     <section class="topic">
-      <h2>मी माझी खरेदी कशी पुनर्संचयित करू?</h2>
+      <h2 id="topic-6">मी माझी खरेदी कशी पुनर्संचयित करू?</h2>
       <p>Google Play मध्ये खरेदीसाठी वापरलेले Google खाते निवडा. ॲपवर परत या आणि या चरणांचे अनुसरण करा.</p>
       <p>सेटिंग्ज › खरेदी रिस्टोअर करा</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=mr">Google Play वर परताव्याची विनंती करा</a></p>
     </section>
     <section class="topic">
-      <h2>सदस्यता व्यवस्थापित करा किंवा रद्द करा</h2>
+      <h2 id="topic-7">सदस्यता व्यवस्थापित करा किंवा रद्द करा</h2>
       <p>सेटिंग्ज › सबस्क्रिप्शन व्यवस्थापित करा</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=mr">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>सहाय्य</h2>
+      <h2 id="topic-8">सहाय्य</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>कॅमेऱ्यावर बोटाचे टोक</h2>
+      <h2 id="topic-9">कॅमेऱ्यावर बोटाचे टोक</h2>
       <p>तर्जनीचे टोक लाइटशेजारच्या वरच्या कॅमेऱ्यावर ठेवा.</p>
       <p>हलकेच स्पर्श करा. जोरात दाबल्यास नाडी दबून जाते.</p>
       <p>हलका स्पर्श सर्वात चांगला. तुमचा हात जिथे आरामदायी वाटेल तिथे ठेवा.</p>
     </section>
     <section class="topic">
-      <h2>तुमची नाडी शोधत आहोत</h2>
+      <h2 id="topic-10">तुमची नाडी शोधत आहोत</h2>
       <p>थोडा बाहेरचा प्रकाश आत येत आहे. बोटाने कॅमेरा पूर्ण झाका.</p>
       <p>या सत्राला गुण देण्याइतके स्थिर ठोके मिळाले नाहीत. बोट हलके ठेवल्याने बहुधा मदत होते.</p>
     </section>
     <section class="topic">
-      <h2>हँड्स-फ्री</h2>
+      <h2 id="topic-11">हँड्स-फ्री</h2>
       <p>बोट ठेवण्याची गरज नाही. तुमचा फोन खाली ठेवा, हवे तर डोळे मिटा, आणि हलक्या टॅपसोबत राहा: प्रत्येक श्वास घेताना एक, आणि श्वास सोडताना एक.</p>
     </section>
     <section class="topic">
-      <h2>नवीन सत्रे</h2>
+      <h2 id="topic-12">नवीन सत्रे</h2>
       <p>प्रत्येक सत्र याच गतीने आणि याच कालावधीने सुरू होते. सुरू करण्यापूर्वी तुम्ही यापैकी काहीही बदलू शकता.</p>
     </section>
     <section class="topic">
-      <h2>इतिहास</h2>
+      <h2 id="topic-13">इतिहास</h2>
       <p>एका मिनिटापेक्षा कमी सत्रे इतिहासात जतन होत नाहीत.</p>
     </section>
     <section class="topic">
-      <h2>सबस्क्रिप्शन</h2>
+      <h2 id="topic-14">सबस्क्रिप्शन</h2>
       <p>सेटिंग्ज ॲपमध्ये तुमच्या नावाखाली, नंतर सबस्क्रिप्शनमध्ये जाऊन कधीही रद्द करा.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down विश्रांती आणि श्वासाच्या सरावासाठी आहे. हे वैद्यकीय उपकरण नाही.</p>
     </section>
     <section class="topic">
-      <h2>सहाय्य</h2>
+      <h2 id="topic-15">सहाय्य</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

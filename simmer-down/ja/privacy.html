@@ -63,61 +63,75 @@
 <meta property="og:url" content="https://afterinfinityapps.com/simmer-down/ja/privacy.html">
 <link rel="stylesheet" href="../style.css">
 <style>main { overflow-wrap: anywhere; hyphens: auto; } .guide table { table-layout: fixed; } .guide :is(th,td) { text-align:start; padding-inline:0 6px; } .langs { font-size: .9em; gap: 6px 18px; }</style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
-<main class="guide">
+<main class="guide"><div class="help-route"><a href="/">After Infinity</a></div>
 <header><a href="./">Simmer Down</a></header>
 <nav><a href="../kokyuho.html">呼吸法の練習</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
-<h1>プライバシーポリシー</h1>
+<h1>プライバシーポリシー</h1><div class="help-route"><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></div>
 <p class="muted">2026年12月22日更新</p>
 <div class="card">
 <p><strong>利用統計とオファーに関する統計は、共有するかどうかを個別に選べます。初期設定ではどちらもオフです。</strong>アカウントは不要です。広告の表示やトラッキングは行わず、第三者の分析用・広告用SDKも使用しません。測定値とセッションはご自身のiPhoneとApple Watchにとどまります。Android版でも、ご自身のスマートフォンにとどまります。</p>
 </div>
-<h2>オファーに関する統計の共有（任意）</h2>
+<details class="help-jumps"><summary>プライバシーポリシー (15)</summary><a href="#topic-1">オファーに関する統計の共有（任意）</a><a href="#topic-2">利用状況の集計値の共有（任意）</a><a href="#topic-3">カメラ</a><a href="#topic-4">画面ロック中の音声</a><a href="#topic-5">Apple Watchとヘルスケア</a><a href="#topic-6">端末に残る情報</a><a href="#topic-7">リマインダー</a><a href="#topic-8">アカウントは不要です</a><a href="#topic-9">購入</a><a href="#topic-10">クラッシュレポート</a><a href="#topic-11">保存期間</a><a href="#topic-12">関係する事業者</a><a href="#topic-13">お子様について</a><a href="#topic-14">変更</a><a href="#topic-15">お問い合わせ</a></details>
+<h2 id="topic-1">オファーに関する統計の共有（任意）</h2>
 <p>オファーに関する統計を共有できるバージョンでは、オファーが役に立つか、購入手続きが正常に機能するかをAfter Infinityが確認するために、個別に協力を選べます。利用状況の集計値をすでに共有していても、この設定は初期状態ではオフです。どちらを選んでも使える機能は同じです。</p>
 <p>許可をいただいた場合、価格付きのオファーを見たかどうか、表示されたプラン・価格・通貨、購入ボタンのタップ、購入せずに画面を離れたこと、キャンセル、エラー、支払い保留、購入の復元、トライアル開始、購入確定をアプリが集計します。オファーを初めて見た日から最長30日間の後日の購入も含みます。端末には初日と集計済みの手順を記録します。アプリ名、プラットフォーム、初日、オファーの詳細、各手順を暗号化した接続で送信します。この報告で当社が測定値、セッション履歴、カメラ画像、心拍数、端末やアカウントの識別子、領収書、注文番号、支払い情報を受け取ることはありません。</p>
 <p>CloudflareがIPアドレスを含むネットワーク接続を処理します。当社が分析のために保存するのは集計値のみで、期間は最長90日間です。広告には利用しません。設定でオファーに関する統計の共有をオフにすると、送信を停止し、端末内の計測記録を削除します。受信済みの集計値から個人の分を取り出すことはできません。</p>
-<h2>利用状況の集計値の共有（任意）</h2>
+<h2 id="topic-2">利用状況の集計値の共有（任意）</h2>
 <p>利用状況の集計値の共有は初期設定でオフです。対応するバージョンでは、設定でオンにしてAfter Infinityによるアプリの改善に協力できます。どちらを選んでも各機能の動作は同じです。</p>
 <p>許可をいただいた場合、アプリは利用した日と、セッション画面や履歴画面の閲覧を報告します。報告は各項目につき1日1回までです。今週と今月の利用日数、先週その項目を利用したかどうかを端末上で算出します。その集計結果と日付、アプリ名、項目、プラットフォームを送信します。端末やアカウントのID、位置情報、測定値、入力内容は含まれません。</p>
 <p>報告を届けるため、CloudflareがIPアドレスを含む接続を処理します。当社のサービスでは日別の合計のみを90日間保存します。広告への利用やアプリをまたいだ追跡は行いません。設定をオフにすると、報告を停止し、端末内の利用履歴を消去します。集計後の合計から個人の分を特定したり削除したりすることはできません。</p>
-<h2>カメラ</h2>
+<h2 id="topic-3">カメラ</h2>
 <p>セッション中、Simmer Downはライトを点灯し、背面カメラに映る指先の画像をiPhone上でリアルタイムに読み取って脈拍を測ります。画像を保存、録画、送信することは一切ありません。写真ライブラリやマイクも使用しません。</p>
 <p>Androidでは、背面カメラの横のライトを点灯し、指先の画像をスマートフォン上でリアルタイムに読み取って脈拍を測ります。画像を保存、録画、送信することは一切ありません。写真やマイクも使用しません。カメラ用ライトがない場合やカメラで適切に測定できない場合は、その旨を表示し、代わりにハンズフリーでの呼吸練習を案内します。</p>
-<h2>画面ロック中の音声</h2>
+<h2 id="topic-4">画面ロック中の音声</h2>
 <p>Androidで音をオンにして「おやすみ前」の呼吸ガイド音を再生すると、画面をロックしても音が続くよう、再生中はAndroidが通知を表示し続けます。録音や送信は一切行いません。</p>
-<h2>Apple Watchとヘルスケア</h2>
+<h2 id="topic-5">Apple Watchとヘルスケア</h2>
 <p>Apple WatchでSimmer Downを使って呼吸練習をすると、心拍数の読み取りとワークアウトの実行についてAppleのヘルスケアを通じて許可を求めます。手首を下げてもセッションを続けるためだけに心身のワークアウトを実行し、セッション中は時計内蔵のセンサーから心拍数を読み取ります。測定値はそのセッション中だけ時計のメモリに保持し、保存しません。終了時にワークアウトを破棄するため、Simmer Downがヘルスケアに保存するものはありません。1分以上のセッションが終わると、Appleが提供するiPhoneと時計の間の接続を通じて、ご自身のiPhoneに概要だけを送ります。内容は開始時刻、呼吸練習の時間、ペース、平均心拍数、呼吸に伴う心拍数の変動幅です。ほかのセッションと同様にiPhoneの履歴に残ります。心拍数へのアクセスはiPhoneのヘルスケアアプリでいつでもオフにできます。その場合も時計は呼吸をガイドします。</p>
-<h2>端末に残る情報</h2>
+<h2 id="topic-6">端末に残る情報</h2>
 <p>セッションが終わると、Simmer Downは日付、練習時間、ペース、心拍数の変動幅、同調スコア、同調が続いた最長時間、明瞭に測定できた拍動の割合、選択した場合は練習前後の気分を短い概要として保存します。拍動ごとのデータや画像は残しません。概要はiPhoneのロック中には読めないファイルに保存し、保存先はご自身のiPhoneのみです。iCloudバックアップやパソコンへのバックアップを利用している場合はその中にも含まれ、新しいiPhoneに復元しても履歴が残ります。同期や当社への送信は一切行いません。普段のペースやセッション時間などの設定もiPhoneに保存します。</p>
 <p>Androidでは、概要はご自身のスマートフォンのアプリ専用領域にのみ保存します。GoogleアカウントへのAndroidのバックアップには、エンドツーエンドで暗号化されている場合に限り含まれます。新しいスマートフォンへのデータ移行にも含まれるので、機種変更後も履歴が残ります。Simmer Downを再インストールした場合はAndroidが復元します。同期や当社への送信は一切行いません。設定も端末内に保存され、概要と一緒に引き継がれます。</p>
 <p>ホーム画面とロック画面のウィジェット用に、専用ウィジェットだけが読み取れる簡単な週間記録をiPhoneに保存します。内容は直近8日間の各セッションの開始時刻と練習時間、練習した日数、週間目標、選択した言語です。測定値、スコア、気分は含みません。iPhoneの起動後に一度ロックを解除するとロック画面にも表示できます。この記録はバックアップに含まれません。</p>
 <p>Androidのホーム画面ウィジェット用にも、同じ簡単な週間記録を端末に保存します。アプリとそのウィジェットだけが読み取れます。測定値、スコア、気分は含まず、Androidのバックアップにも含まれません。</p>
 <p>「設定」›「すべての履歴を削除」でいつでも全セッションを削除できます。「履歴」から1件ずつ削除することもできます。アプリを削除すると、アプリが保持していた情報はすべて削除されます。</p>
-<h2>リマインダー</h2>
+<h2 id="topic-7">リマインダー</h2>
 <p>毎日のリマインダーをオンにすると、Simmer DownはiPhoneにローカル通知を予約します。通知を許可した状態で無料トライアルを始めると、終了の2日前にも1回通知するように設定します。通知に測定値が含まれることはなく、配信のために当社や第三者に情報を送ることもありません。Simmer DownまたはiOSの設定でオフにできます。Androidでも同じリマインダーを端末上で予約し、Simmer DownまたはAndroidの設定でオフにできます。</p>
-<h2>アカウントは不要です</h2>
+<h2 id="topic-8">アカウントは不要です</h2>
 <p>Simmer Downにはアカウントが不要です。iCloud同期は使用しません。Androidでもクラウド同期は使用しません。</p>
-<h2>購入</h2>
+<h2 id="topic-9">購入</h2>
 <p>Simmer DownのサブスクリプションはApp Storeで販売しています。支払いはAppleが処理し、当社が支払い情報やApple Accountの情報を見ることはありません。Appleは開発者に匿名の売上集計を提供します。</p>
 <p>AndroidではGoogle PlayでSimmer Down Premiumを販売しています。Googleのプライバシーポリシーに従い、Google Playの課金システムが支払いを処理します。当社が支払い情報やGoogleアカウントを見ることはありません。Googleは注文ごとに購入内容、価格、国を当社に提供します。Simmer Downは価格、購入結果、Premiumの利用資格をGoogle Playに問い合わせます。</p>
-<h2>クラッシュレポート</h2>
+<h2 id="topic-10">クラッシュレポート</h2>
 <p>端末の設定でアプリ開発者との解析データの共有を選んだ場合、Appleから当社に匿名のクラッシュレポートが届くことがあります。不具合の修正に役立ち、個人を特定することはできません。受け取る経路はAppleのみです。AppleのApp Analyticsも同様に、開発者との共有を選んだ場合のみ、Appleが匿名の利用集計を当社に提供することがあります。どちらもiOSの「設定」›「プライバシーとセキュリティ」›「解析と改善」でいつでも変更できます。</p>
 <p>Androidでは第三者のクラッシュ報告ツールを使いません。端末でGoogleとの使用状況データの共有を選んだ場合、GoogleからGoogle Playを通じてクラッシュとパフォーマンスの匿名の集計値が提供されることがあります。個人を特定できるものではなく、Androidの設定で管理できます。</p>
-<h2>保存期間</h2>
+<h2 id="topic-11">保存期間</h2>
 <ul>
 <li>セッションの削除やアプリの削除ができます。任意の集計には上記の期間が適用されます。</li>
 <li>サポート宛てのメールは最長12か月間保管した後、削除します。</li>
 </ul>
-<h2>関係する事業者</h2>
+<h2 id="topic-12">関係する事業者</h2>
 <p><strong>Cloudflare</strong>はAfter Infinityのサービス提供事業者として任意の報告を処理します。</p>
 <p><strong>Apple</strong>は自社のプライバシーポリシー（<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>）に基づき、支払いを処理します。App Analyticsとクラッシュレポートは同意がある場合にのみ扱います。</p>
 <p><strong>Google</strong>は自社のプライバシーポリシー（<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>）に基づき、Google Playの課金システムによるAndroidでの支払い、Google Playが表示することのある評価画面、有効にした場合のバックアップを処理します。クラッシュとパフォーマンスの集計は同意がある場合にのみ扱います。</p>
-<h2>お子様について</h2>
+<h2 id="topic-13">お子様について</h2>
 <p>Simmer Downはお子様向けのアプリではありません。お子様と知りながら個人情報を収集することはありません。</p>
-<h2>変更</h2>
+<h2 id="topic-14">変更</h2>
 <p>このポリシーを変更する場合は、新しい適用開始日とともに改訂版をこのページに掲載します。</p>
-<h2>お問い合わせ</h2>
+<h2 id="topic-15">お問い合わせ</h2>
 <p>プライバシーについてのご質問は<a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>までお送りください。メールアドレスは返信のためにのみ使用します。</p>
 <details class="language-menu"><summary style="cursor:pointer;margin-block:24px 8px">言語 · 日本語</summary><nav class="langs" aria-label="言語"><a href="https://afterinfinityapps.com/simmer-down/privacy.html" lang="en" hreflang="en">English</a><a href="https://afterinfinityapps.com/simmer-down/de/privacy.html" lang="de" hreflang="de">Deutsch</a><span lang="ja" aria-current="page">日本語</span><a href="https://afterinfinityapps.com/simmer-down/nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a><a href="https://afterinfinityapps.com/simmer-down/ko/privacy.html" lang="ko" hreflang="ko">한국어</a><a href="https://afterinfinityapps.com/simmer-down/es-mx/privacy.html" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="https://afterinfinityapps.com/simmer-down/fr/privacy.html" lang="fr" hreflang="fr">Français</a><a href="https://afterinfinityapps.com/simmer-down/it/privacy.html" lang="it" hreflang="it">Italiano</a><a href="https://afterinfinityapps.com/simmer-down/pt-br/privacy.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="https://afterinfinityapps.com/simmer-down/ar/privacy.html" lang="ar" hreflang="ar">العربية</a><a href="https://afterinfinityapps.com/simmer-down/bn/privacy.html" lang="bn" hreflang="bn">বাংলা</a><a href="https://afterinfinityapps.com/simmer-down/ca/privacy.html" lang="ca" hreflang="ca">Català</a><a href="https://afterinfinityapps.com/simmer-down/zh-hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="https://afterinfinityapps.com/simmer-down/zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="https://afterinfinityapps.com/simmer-down/hr/privacy.html" lang="hr" hreflang="hr">Hrvatski</a><a href="https://afterinfinityapps.com/simmer-down/cs/privacy.html" lang="cs" hreflang="cs">Čeština</a><a href="https://afterinfinityapps.com/simmer-down/da/privacy.html" lang="da" hreflang="da">Dansk</a><a href="https://afterinfinityapps.com/simmer-down/fi/privacy.html" lang="fi" hreflang="fi">Suomi</a><a href="https://afterinfinityapps.com/simmer-down/el/privacy.html" lang="el" hreflang="el">Ελληνικά</a><a href="https://afterinfinityapps.com/simmer-down/gu/privacy.html" lang="gu" hreflang="gu">ગુજરાતી</a><a href="https://afterinfinityapps.com/simmer-down/he/privacy.html" lang="he" hreflang="he">עברית</a><a href="https://afterinfinityapps.com/simmer-down/hi/privacy.html" lang="hi" hreflang="hi">हिन्दी</a><a href="https://afterinfinityapps.com/simmer-down/hu/privacy.html" lang="hu" hreflang="hu">Magyar</a><a href="https://afterinfinityapps.com/simmer-down/id/privacy.html" lang="id" hreflang="id">Bahasa Indonesia</a><a href="https://afterinfinityapps.com/simmer-down/kn/privacy.html" lang="kn" hreflang="kn">ಕನ್ನಡ</a><a href="https://afterinfinityapps.com/simmer-down/ms/privacy.html" lang="ms" hreflang="ms">Bahasa Melayu</a><a href="https://afterinfinityapps.com/simmer-down/ml/privacy.html" lang="ml" hreflang="ml">മലയാളം</a><a href="https://afterinfinityapps.com/simmer-down/mr/privacy.html" lang="mr" hreflang="mr">मराठी</a><a href="https://afterinfinityapps.com/simmer-down/nb/privacy.html" lang="nb" hreflang="nb">Norsk bokmål</a><a href="https://afterinfinityapps.com/simmer-down/or/privacy.html" lang="or" hreflang="or">ଓଡ଼ିଆ</a><a href="https://afterinfinityapps.com/simmer-down/pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="https://afterinfinityapps.com/simmer-down/pa/privacy.html" lang="pa" hreflang="pa">ਪੰਜਾਬੀ</a><a href="https://afterinfinityapps.com/simmer-down/ro/privacy.html" lang="ro" hreflang="ro">Română</a><a href="https://afterinfinityapps.com/simmer-down/ru/privacy.html" lang="ru" hreflang="ru">Русский</a><a href="https://afterinfinityapps.com/simmer-down/sk/privacy.html" lang="sk" hreflang="sk">Slovenčina</a><a href="https://afterinfinityapps.com/simmer-down/sl/privacy.html" lang="sl" hreflang="sl">Slovenščina</a><a href="https://afterinfinityapps.com/simmer-down/sv/privacy.html" lang="sv" hreflang="sv">Svenska</a><a href="https://afterinfinityapps.com/simmer-down/ta/privacy.html" lang="ta" hreflang="ta">தமிழ்</a><a href="https://afterinfinityapps.com/simmer-down/te/privacy.html" lang="te" hreflang="te">తెలుగు</a><a href="https://afterinfinityapps.com/simmer-down/th/privacy.html" lang="th" hreflang="th">ไทย</a><a href="https://afterinfinityapps.com/simmer-down/tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a><a href="https://afterinfinityapps.com/simmer-down/uk/privacy.html" lang="uk" hreflang="uk">Українська</a><a href="https://afterinfinityapps.com/simmer-down/ur/privacy.html" lang="ur" hreflang="ur">اردو</a><a href="https://afterinfinityapps.com/simmer-down/vi/privacy.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="https://afterinfinityapps.com/simmer-down/en-au/privacy.html" lang="en-AU" hreflang="en-AU">English (Australia)</a><a href="https://afterinfinityapps.com/simmer-down/en-ca/privacy.html" lang="en-CA" hreflang="en-CA">English (Canada)</a><a href="https://afterinfinityapps.com/simmer-down/en-gb/privacy.html" lang="en-GB" hreflang="en-GB">English (UK)</a><a href="https://afterinfinityapps.com/simmer-down/es-es/privacy.html" lang="es-ES" hreflang="es-ES">Español (España)</a><a href="https://afterinfinityapps.com/simmer-down/pt-pt/privacy.html" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="https://afterinfinityapps.com/simmer-down/fr-ca/privacy.html" lang="fr-CA" hreflang="fr-CA">Français (Canada)</a></nav></details>
 </main>

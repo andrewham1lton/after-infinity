@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,58 +103,59 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/71/72/b07172be-c76d-405d-55f7-d880d2a764f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">LowLight</a>
     <h1>ヘルプとサポート</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>端末名、アプリのバージョン、発生した問題をお知らせください。個人情報、パスワード、カード番号は送らないでください。</p></div><details class="help-jumps"><summary>ヘルプとサポート (17)</summary><a href="#topic-1">Android · 片頭痛の発作を記録するには？</a><a href="#topic-2">Android · 「天気を取得できません」と表示されるのはなぜ？</a><a href="#topic-3">Android · 気圧の予報を見るには？</a><a href="#topic-4">Android · 気圧アラートを設定するには？</a><a href="#topic-5">Android · 更新後にアラートが届かないときは？</a><a href="#topic-6">Android · 過去の記録を表示・削除するには？</a><a href="#topic-7">Android · 日記を書き出すには？</a><a href="#topic-8">Android · 購入を復元するには？ 定期購入を解約するには？</a><a href="#topic-9">Android · プライバシー設定を変更するには？</a><a href="#topic-10">Android · サポートに問い合わせるには？</a><a href="#topic-11">iOS · 履歴</a><a href="#topic-12">iOS · 天気を取得できません</a><a href="#topic-13">iOS · わたしのまとめ</a><a href="#topic-14">iOS · LowLight Pro</a><a href="#topic-15">iOS · 購入を復元</a><a href="#topic-16">iOS · プライバシー</a><a href="#topic-17">iOS · サポート</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>片頭痛の発作を記録するには？</h2>
+      <h2 id="topic-1">片頭痛の発作を記録するには？</h2>
       <p>バージョン1.3以降では「今すぐ開始」をタップすると、痛みの強さを入力しなくても、その時刻が開始時刻として保存されます。</p>
       <p>開始時刻と痛みの強さを一緒に記録するには、「片頭痛を記録」をタップし、時刻と1〜10の数値を選んで「保存して休む」をタップします。痛みの強さやメモは、発作中は「詳細」、終了後は「履歴」から追加できます。</p>
     </section>
     <section class="topic">
-      <h2>「天気を取得できません」と表示されるのはなぜ？</h2>
+      <h2 id="topic-2">「天気を取得できません」と表示されるのはなぜ？</h2>
       <p>記録は保存されていますが、天気のデータを取得できませんでした。インターネット接続を確認し、Android の設定で「アプリ」›「LowLight」›「権限」›「位置情報」を開いてください。</p>
       <p>天気のデータを使うには、LowLight で「気圧を表示」をタップし、おおよその位置情報を MET Norway に送信することを許可します。位置情報を共有しなくても日記は使えます。</p>
     </section>
     <section class="topic">
-      <h2>気圧の予報を見るには？</h2>
+      <h2 id="topic-3">気圧の予報を見るには？</h2>
       <p>バージョン1.3以降では、ホーム画面の気圧の数値をタップするか、設定で「天気」の横にある「予報」をタップします。</p>
       <p>最初は72時間先までの予報が表示されます。1週間分を見るには「7日間」を選びます。グラフの点は6時間ごとの予報を示し、空白の時間帯はデータがありません。アラートをオフにしていても予報は無料で見られます。</p>
     </section>
     <section class="topic">
-      <h2>気圧アラートを設定するには？</h2>
+      <h2 id="topic-4">気圧アラートを設定するには？</h2>
       <p>「設定」で「気圧アラート」をオンにし、通知と位置情報へのアクセスを許可します。気圧の低下幅を3、6、9 hPaから、対象の時間を6、12、24時間から選びます。</p>
       <p>アラートは現地時間の8時から17時までの間に1日1回までです。発作中と終了後1時間は停止します。通知が届くかどうかは予報の内容や Android の通知設定、バックグラウンド処理の制限によって変わります。</p>
     </section>
     <section class="topic">
-      <h2>更新後にアラートが届かないときは？</h2>
+      <h2 id="topic-5">更新後にアラートが届かないときは？</h2>
       <p>1.3より前のバージョンから更新して初めて起動すると、以前のアラートはオフになり、保存されていた位置情報が削除されます。設定で「気圧を表示」をタップし、位置情報の共有を許可すると、無料でアラートをオンに戻せます。</p>
     </section>
     <section class="topic">
-      <h2>過去の記録を表示・削除するには？</h2>
+      <h2 id="topic-6">過去の記録を表示・削除するには？</h2>
       <p>「履歴」›「以前の記録」で日付を選びます。削除するには「この記録を削除」をタップして確定します。取り消すには「残しておく」を選びます。</p>
       <p>バージョン1.3以降では、すべての記録を無料で表示・削除できます。検索と編集は直近30日分まで無料で、LowLight Pro では全期間が対象です。定期購入が終了しても記録は端末に残ります。</p>
     </section>
     <section class="topic">
-      <h2>日記を書き出すには？</h2>
+      <h2 id="topic-7">日記を書き出すには？</h2>
       <p>「パターン」›「わたしのまとめ」を開きます。印刷するには「PDFを共有」、表計算ソフトで使うには「CSVを共有」を選びます。</p>
       <p>バージョン1.3以降では直近30日分のまとめが無料です。Pro では90日分と365日分も選べます。「すべての記録をCSVで共有」なら、進行中の発作を含むすべての記録を無料で書き出せます。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元するには？ 定期購入を解約するには？</h2>
+      <h2 id="topic-8">購入を復元するには？ 定期購入を解約するには？</h2>
       <p>Google Play で購入時と同じ Google アカウントを使っていることを確認し、LowLight の設定で「購入を復元」をタップします。</p>
       <p>解約するには LowLight Pro の横にある「管理」をタップするか、Google Play の定期購入を開きます。払い戻しは Google Play で手続きします。</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ja">Google Play の定期購入を管理する</a></p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play で払い戻しをリクエストする方法</a></p>
     </section>
     <section class="topic">
-      <h2>プライバシー設定を変更するには？</h2>
+      <h2 id="topic-9">プライバシー設定を変更するには？</h2>
       <p>日記は端末に保存されます。アラートがオンの間はバックグラウンドでも天気を確認します。位置情報の共有を停止するには「設定」›「プライバシー」›「天気」を開きます。</p>
       <p>「利用統計を共有」は初期設定ではオフです。設定画面から変更できます。</p>
     </section>
     <section class="topic">
-      <h2>サポートに問い合わせるには？</h2>
+      <h2 id="topic-10">サポートに問い合わせるには？</h2>
       <p>発生した問題、アプリのバージョンとビルド番号、Android のバージョンをお知らせください。日記の内容やカード情報は送らないでください。</p>
       <p>LowLight は個人用の日記です。健康に関するご相談は医師にお尋ねください。</p>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
@@ -152,28 +166,28 @@
     <summary>iPhone・iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>履歴</h2>
+      <h2 id="topic-11">履歴</h2>
       <p>記録・閲覧・削除は無料です。直近30日分を検索・編集できます。</p>
     </section>
     <section class="topic">
-      <h2>天気を取得できません</h2>
+      <h2 id="topic-12">天気を取得できません</h2>
       <p>気圧を読むためにおおよその位置情報がApple Weatherに送られます。</p>
       <p>グラフと各記録の気圧は、Apple Weatherから取得しています。</p>
     </section>
     <section class="topic">
-      <h2>わたしのまとめ</h2>
+      <h2 id="topic-13">わたしのまとめ</h2>
       <p>あなた自身の日記を1ページに。印刷向けの白地に黒です。受診のときに持っていくこともできます。</p>
     </section>
     <section class="topic">
-      <h2>LowLight Pro</h2>
+      <h2 id="topic-14">LowLight Pro</h2>
       <p>デバイスの“設定”で解約するまで毎年更新されます。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元</h2>
+      <h2 id="topic-15">購入を復元</h2>
       <p>このApple アカウントでのLowLight Proの購入は見つかりませんでした。</p>
     </section>
     <section class="topic">
-      <h2>プライバシー</h2>
+      <h2 id="topic-16">プライバシー</h2>
       <p>日記はこのデバイスに保存されます。</p>
       <p>日記がこのデバイスの外に出るのは、あなた自身のデバイスのバックアップか、あなたが自分で共有したまとめだけです。</p>
     </section>
@@ -181,7 +195,7 @@
       <p>個人の日記です。ご自身のケアについては医師にご相談ください。</p>
     </section>
     <section class="topic">
-      <h2>サポート</h2>
+      <h2 id="topic-17">サポート</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

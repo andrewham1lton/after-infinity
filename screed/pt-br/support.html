@@ -77,6 +77,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -88,49 +101,50 @@
     <a class="app-link" href="./"><img src="https://afterinfinityapps.com/screed/play/icon.png" alt="" width="52" height="52">SlabFinch</a>
     <h1>Ajuda e suporte</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Informe o dispositivo, a versão do aplicativo e o que aconteceu. Não envie dados pessoais, senhas nem números de cartão.</p></div><details class="help-jumps"><summary>Ajuda e suporte (10)</summary><a href="#topic-1">Android</a><a href="#topic-2">Como trocar de celular?</a><a href="#topic-3">Google Drive no SlabFinch 2.0</a><a href="#topic-4">Calcular</a><a href="#topic-5">Resultados recentes</a><a href="#topic-6">Obras</a><a href="#topic-7">Preços</a><a href="#topic-8">Como restaurar uma compra?</a><a href="#topic-9">Gerenciar ou cancelar assinaturas</a><a href="#topic-10">Contato</a></details>
 
   <section id="android">
-    <h2>Android</h2>
+    <h2 id="topic-1">Android</h2>
     <div class="topics">
     <section class="topic">
-      <h2>Como trocar de celular?</h2>
+      <h2 id="topic-2">Como trocar de celular?</h2>
       <p>O Screed 1.1 não tem sincronização. Transfira os dados durante a configuração do Android ou restaure um backup do aparelho que inclua o app. Confira as obras no novo celular antes de apagar o antigo.</p>
     </section>
     <section class="topic">
-      <h2>Google Drive no SlabFinch 2.0</h2>
+      <h2 id="topic-3">Google Drive no SlabFinch 2.0</h2>
       <p>Use a mesma conta do Google Drive nos dois aparelhos e ative a sincronização em “Resultados salvos”. Salve cada cálculo pelo marcador. Os resultados recentes não são sincronizados automaticamente. Ao ativar a sincronização, a lista local é enviada à conta escolhida.</p>
       <p>No Pro, “Obras” tem uma opção separada para salvar as versões que você escolher. A lista de preços, o arquivo de orçamentos e o perfil comercial ficam no aparelho. Confira os preços ao abrir uma cópia.</p>
     </section>
     <section class="topic">
-      <h2>Calcular</h2>
+      <h2 id="topic-4">Calcular</h2>
       <p>São estimativas, com a margem de perda indicada. Confira as medidas antes de fazer o pedido.</p>
     </section>
     <section class="topic">
-      <h2>Resultados recentes</h2>
+      <h2 id="topic-5">Resultados recentes</h2>
       <p>Seus últimos 10 resultados, grátis. Toque em um para abri-lo na calculadora.</p>
     </section>
     <section class="topic">
-      <h2>Obras</h2>
+      <h2 id="topic-6">Obras</h2>
       <p>Salve um resultado da calculadora ou crie uma obra aqui e adicione materiais.</p>
       <p>Uma obra também serve de modelo: abra uma e escolha Novo orçamento a partir desta obra.</p>
     </section>
     <section class="topic">
-      <h2>Preços</h2>
+      <h2 id="topic-7">Preços</h2>
       <p>Preços da sua tabela. Altere um e todas as obras acompanham.</p>
     </section>
     <section class="topic">
-      <h2>Como restaurar uma compra?</h2>
+      <h2 id="topic-8">Como restaurar uma compra?</h2>
       <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
       <p>Ajustes › Restaurar compras</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Gerenciar ou cancelar assinaturas</h2>
+      <h2 id="topic-9">Gerenciar ou cancelar assinaturas</h2>
       <p>Ajustes › Gerenciar assinatura</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-BR">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Contato</h2>
+      <h2 id="topic-10">Contato</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

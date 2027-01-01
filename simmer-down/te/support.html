@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>సపోర్ట్</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>మీ పరికరం, యాప్ వెర్షన్, ఏం జరిగిందో తెలియజేయండి. వ్యక్తిగత సమాచారం, పాస్‌వర్డ్‌లు లేదా కార్డ్ నంబర్లు పంపకండి.</p></div><details class="help-jumps"><summary>సపోర్ట్ (15)</summary><a href="#topic-1">Android · కెమెరాపై ఒక వేలి కొన</a><a href="#topic-2">Android · మీ నాడిని కనుగొంటోంది</a><a href="#topic-3">Android · చేతులు అవసరం లేకుండా</a><a href="#topic-4">Android · కొత్త సెషన్‌లు</a><a href="#topic-5">Android · చరిత్ర</a><a href="#topic-6">Android · నా కొనుగోలును ఎలా పునరుద్ధరించాలి?</a><a href="#topic-7">Android · సభ్యత్వాలను నిర్వహించండి లేదా రద్దు చేయండి</a><a href="#topic-8">Android · సపోర్ట్</a><a href="#topic-9">iOS · కెమెరాపై ఒక వేలి కొన</a><a href="#topic-10">iOS · మీ నాడిని కనుగొంటోంది</a><a href="#topic-11">iOS · చేతులు అవసరం లేకుండా</a><a href="#topic-12">iOS · కొత్త సెషన్‌లు</a><a href="#topic-13">iOS · చరిత్ర</a><a href="#topic-14">iOS · సబ్‌స్క్రిప్షన్</a><a href="#topic-15">iOS · సపోర్ట్</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>కెమెరాపై ఒక వేలి కొన</h2>
+      <h2 id="topic-1">కెమెరాపై ఒక వేలి కొన</h2>
       <p>లైట్ పక్కన, వెనుక కెమెరాపై ఒక వేలి కొనను ఉంచండి.</p>
       <p>తేలికగా తాకండి. గట్టిగా నొక్కితే నాడి కనిపించదు.</p>
       <p>కెమెరా బ్లాక్ చేయబడితే, ఆండ్రాయిడ్ సెట్టింగ్‌లలో కెమెరా అనుమతిని తనిఖీ చేయండి. మీరు కెమెరాను ఉపయోగించకుండా హ్యాండ్స్-ఫ్రీని కూడా ప్రాక్టీస్ చేయవచ్చు.</p>
     </section>
     <section class="topic">
-      <h2>మీ నాడిని కనుగొంటోంది</h2>
+      <h2 id="topic-2">మీ నాడిని కనుగొంటోంది</h2>
       <p>కొంత వెలుతురు లోపలికి వస్తోంది. మీ వేలితో కెమెరాను పూర్తిగా కప్పండి.</p>
       <p>దీనికి స్కోర్ ఇవ్వడానికి తగినన్ని స్థిరమైన స్పందనలు లేవు. వేలి కొనను తేలికగా ఉంచడం తరచుగా సహాయపడుతుంది.</p>
     </section>
     <section class="topic">
-      <h2>చేతులు అవసరం లేకుండా</h2>
+      <h2 id="topic-3">చేతులు అవసరం లేకుండా</h2>
       <p>వేలి కొన అవసరం లేదు. మీ ఫోన్‌ను కింద పెట్టండి, కావాలంటే కళ్లు మూసుకోండి, మృదువైన ట్యాప్‌లను అనుసరించండి: ప్రతి శ్వాస పీల్చడం మొదలైనప్పుడు ఒకటి, వదిలేటప్పుడు ఒకటి.</p>
     </section>
     <section class="topic">
-      <h2>కొత్త సెషన్‌లు</h2>
+      <h2 id="topic-4">కొత్త సెషన్‌లు</h2>
       <p>ప్రతి సెషన్ ఈ వేగంతో, ఈ నిడివితో మొదలవుతుంది. మొదలుపెట్టే ముందు దేనినైనా మార్చవచ్చు.</p>
     </section>
     <section class="topic">
-      <h2>చరిత్ర</h2>
+      <h2 id="topic-5">చరిత్ర</h2>
       <p>ఒక నిమిషం కంటే తక్కువ సెషన్‌లు చరిత్రలో ఉంచబడవు.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down విశ్రాంతి, శ్వాస సాధన కోసం. ఇది వైద్య పరికరం కాదు.</p>
     </section>
     <section class="topic">
-      <h2>నా కొనుగోలును ఎలా పునరుద్ధరించాలి?</h2>
+      <h2 id="topic-6">నా కొనుగోలును ఎలా పునరుద్ధరించాలి?</h2>
       <p>Google Playలో కొనుగోలు కోసం ఉపయోగించిన Google ఖాతాను ఎంచుకోండి. యాప్‌కి తిరిగి వెళ్లి, ఈ దశలను అనుసరించండి.</p>
       <p>సెట్టింగ్‌లు › కొనుగోళ్లను పునరుద్ధరించండి</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=te">Google Playలో రీఫండ్‌ని అభ్యర్థించండి</a></p>
     </section>
     <section class="topic">
-      <h2>సభ్యత్వాలను నిర్వహించండి లేదా రద్దు చేయండి</h2>
+      <h2 id="topic-7">సభ్యత్వాలను నిర్వహించండి లేదా రద్దు చేయండి</h2>
       <p>సెట్టింగ్‌లు › సబ్‌స్క్రిప్షన్ నిర్వహించండి</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=te">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>సపోర్ట్</h2>
+      <h2 id="topic-8">సపోర్ట్</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>కెమెరాపై ఒక వేలి కొన</h2>
+      <h2 id="topic-9">కెమెరాపై ఒక వేలి కొన</h2>
       <p>మీ చూపుడు వేలి కొనను లైట్ పక్కన ఉన్న పై కెమెరాపై ఉంచండి.</p>
       <p>తేలికగా తాకండి. గట్టిగా నొక్కితే నాడి కనిపించదు.</p>
       <p>తేలికగా తాకితే చాలు. మీ చేతిని సౌకర్యంగా ఉన్న చోట ఉంచండి.</p>
     </section>
     <section class="topic">
-      <h2>మీ నాడిని కనుగొంటోంది</h2>
+      <h2 id="topic-10">మీ నాడిని కనుగొంటోంది</h2>
       <p>కొంత వెలుతురు లోపలికి వస్తోంది. మీ వేలితో కెమెరాను పూర్తిగా కప్పండి.</p>
       <p>దీనికి స్కోర్ ఇవ్వడానికి తగినన్ని స్థిరమైన స్పందనలు లేవు. వేలి కొనను తేలికగా ఉంచడం తరచుగా సహాయపడుతుంది.</p>
     </section>
     <section class="topic">
-      <h2>చేతులు అవసరం లేకుండా</h2>
+      <h2 id="topic-11">చేతులు అవసరం లేకుండా</h2>
       <p>వేలి కొన అవసరం లేదు. మీ ఫోన్‌ను కింద పెట్టండి, కావాలంటే కళ్లు మూసుకోండి, మృదువైన ట్యాప్‌లను అనుసరించండి: ప్రతి శ్వాస పీల్చడం మొదలైనప్పుడు ఒకటి, వదిలేటప్పుడు ఒకటి.</p>
     </section>
     <section class="topic">
-      <h2>కొత్త సెషన్‌లు</h2>
+      <h2 id="topic-12">కొత్త సెషన్‌లు</h2>
       <p>ప్రతి సెషన్ ఈ వేగంతో, ఈ నిడివితో మొదలవుతుంది. మొదలుపెట్టే ముందు దేనినైనా మార్చవచ్చు.</p>
     </section>
     <section class="topic">
-      <h2>చరిత్ర</h2>
+      <h2 id="topic-13">చరిత్ర</h2>
       <p>ఒక నిమిషం కంటే తక్కువ సెషన్‌లు చరిత్రలో ఉంచబడవు.</p>
     </section>
     <section class="topic">
-      <h2>సబ్‌స్క్రిప్షన్</h2>
+      <h2 id="topic-14">సబ్‌స్క్రిప్షన్</h2>
       <p>సెట్టింగ్‌ల యాప్‌లో, మీ పేరు, ఆ తర్వాత సబ్‌స్క్రిప్షన్‌లు కింద ఎప్పుడైనా రద్దు చేయవచ్చు.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down విశ్రాంతి, శ్వాస సాధన కోసం. ఇది వైద్య పరికరం కాదు.</p>
     </section>
     <section class="topic">
-      <h2>సపోర్ట్</h2>
+      <h2 id="topic-15">సపోర్ట్</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

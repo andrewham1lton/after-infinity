@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Podrška</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Navedite uređaj, verziju aplikacije i što se dogodilo. Ne šaljite osobne podatke, lozinke ni brojeve kartica.</p></div><details class="help-jumps"><summary>Podrška (15)</summary><a href="#topic-1">Android · Vrh prsta na kameri</a><a href="#topic-2">Android · Traženje pulsa</a><a href="#topic-3">Android · Bez ruku</a><a href="#topic-4">Android · Nove sesije</a><a href="#topic-5">Android · Povijest</a><a href="#topic-6">Android · Kako mogu vratiti svoju kupnju?</a><a href="#topic-7">Android · Upravljajte ili otkažite pretplate</a><a href="#topic-8">Android · Podrška</a><a href="#topic-9">iOS · Vrh prsta na kameri</a><a href="#topic-10">iOS · Traženje pulsa</a><a href="#topic-11">iOS · Bez ruku</a><a href="#topic-12">iOS · Nove sesije</a><a href="#topic-13">iOS · Povijest</a><a href="#topic-14">iOS · Pretplata</a><a href="#topic-15">iOS · Podrška</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Vrh prsta na kameri</h2>
+      <h2 id="topic-1">Vrh prsta na kameri</h2>
       <p>Položite vrh prsta na stražnju kameru, pokraj bljeskalice.</p>
       <p>Dodirujte lagano. Jak pritisak istiskuje puls.</p>
       <p>Ako je kamera blokirana, provjerite dopuštenje kamere u postavkama Androida. Također možete vježbati bez upotrebe ruku bez upotrebe kamere.</p>
     </section>
     <section class="topic">
-      <h2>Traženje pulsa</h2>
+      <h2 id="topic-2">Traženje pulsa</h2>
       <p>Ulazi malo svjetla. Prstom potpuno prekrijte kameru.</p>
       <p>Nije bilo dovoljno ujednačenih otkucaja za ocjenu. Lakši dodir prsta često pomaže.</p>
     </section>
     <section class="topic">
-      <h2>Bez ruku</h2>
+      <h2 id="topic-3">Bez ruku</h2>
       <p>Prst nije potreban. Spustite telefon, zatvorite oči ako želite i pratite nježne dodire: jedan na početku svakog udaha, jedan pri izdahu.</p>
     </section>
     <section class="topic">
-      <h2>Nove sesije</h2>
+      <h2 id="topic-4">Nove sesije</h2>
       <p>Svaka sesija počinje ovim tempom i trajanjem. Prije početka i dalje možete promijeniti oboje.</p>
     </section>
     <section class="topic">
-      <h2>Povijest</h2>
+      <h2 id="topic-5">Povijest</h2>
       <p>Sesije kraće od minute ne spremaju se u povijest.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down služi za opuštanje i vježbe disanja. Nije medicinski proizvod.</p>
     </section>
     <section class="topic">
-      <h2>Kako mogu vratiti svoju kupnju?</h2>
+      <h2 id="topic-6">Kako mogu vratiti svoju kupnju?</h2>
       <p>Odaberite Google račun korišten za kupnju na Google Playu. Vratite se u aplikaciju i slijedite ove korake.</p>
       <p>Postavke › Obnovi kupnje</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=hr">Zatražite povrat na Google Playu</a></p>
     </section>
     <section class="topic">
-      <h2>Upravljajte ili otkažite pretplate</h2>
+      <h2 id="topic-7">Upravljajte ili otkažite pretplate</h2>
       <p>Postavke › Upravljaj pretplatom</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=hr">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Podrška</h2>
+      <h2 id="topic-8">Podrška</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Vrh prsta na kameri</h2>
+      <h2 id="topic-9">Vrh prsta na kameri</h2>
       <p>Položite jagodicu kažiprsta na gornju kameru, pokraj bljeskalice.</p>
       <p>Dodirujte lagano. Jak pritisak istiskuje puls.</p>
       <p>Najbolje je lagan dodir. Odmorite ruku gdje vam je udobno.</p>
     </section>
     <section class="topic">
-      <h2>Traženje pulsa</h2>
+      <h2 id="topic-10">Traženje pulsa</h2>
       <p>Ulazi malo svjetla. Prstom potpuno prekrijte kameru.</p>
       <p>Nije bilo dovoljno ujednačenih otkucaja za ocjenu. Lakši dodir prsta često pomaže.</p>
     </section>
     <section class="topic">
-      <h2>Bez ruku</h2>
+      <h2 id="topic-11">Bez ruku</h2>
       <p>Prst nije potreban. Spustite telefon, zatvorite oči ako želite i pratite nježne dodire: jedan na početku svakog udaha, jedan pri izdahu.</p>
     </section>
     <section class="topic">
-      <h2>Nove sesije</h2>
+      <h2 id="topic-12">Nove sesije</h2>
       <p>Svaka sesija počinje ovim tempom i trajanjem. Prije početka i dalje možete promijeniti oboje.</p>
     </section>
     <section class="topic">
-      <h2>Povijest</h2>
+      <h2 id="topic-13">Povijest</h2>
       <p>Sesije kraće od minute ne spremaju se u povijest.</p>
     </section>
     <section class="topic">
-      <h2>Pretplata</h2>
+      <h2 id="topic-14">Pretplata</h2>
       <p>Otkažite bilo kada u aplikaciji Postavke: dodirnite svoje ime, zatim Pretplate.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down služi za opuštanje i vježbe disanja. Nije medicinski proizvod.</p>
     </section>
     <section class="topic">
-      <h2>Podrška</h2>
+      <h2 id="topic-15">Podrška</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Támogatás</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Írd meg az eszköz típusát, az alkalmazás verzióját és azt, hogy mi történt. Ne küldj személyes adatot, jelszót vagy kártyaszámot.</p></div><details class="help-jumps"><summary>Támogatás (15)</summary><a href="#topic-1">Android · Egy ujjbegy a kamerán</a><a href="#topic-2">Android · Pulzus keresése</a><a href="#topic-3">Android · Kézmentes</a><a href="#topic-4">Android · Új gyakorlások</a><a href="#topic-5">Android · Előzmények</a><a href="#topic-6">Android · Hogyan állíthatom vissza a vásárlásomat?</a><a href="#topic-7">Android · Előfizetések kezelése vagy lemondása</a><a href="#topic-8">Android · Támogatás</a><a href="#topic-9">iOS · Egy ujjbegy a kamerán</a><a href="#topic-10">iOS · Pulzus keresése</a><a href="#topic-11">iOS · Kézmentes</a><a href="#topic-12">iOS · Új gyakorlások</a><a href="#topic-13">iOS · Előzmények</a><a href="#topic-14">iOS · Előfizetés</a><a href="#topic-15">iOS · Támogatás</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Egy ujjbegy a kamerán</h2>
+      <h2 id="topic-1">Egy ujjbegy a kamerán</h2>
       <p>Tedd az egyik ujjbegyedet a hátsó kamerára, a vaku mellé.</p>
       <p>Érintsd finoman. Az erős nyomás kiszorítja a pulzust.</p>
       <p>Ha a kamera le van tiltva, ellenőrizze a kamera engedélyét az Android beállításaiban. A kamera használata nélkül is gyakorolhatja a kihangosítást.</p>
     </section>
     <section class="topic">
-      <h2>Pulzus keresése</h2>
+      <h2 id="topic-2">Pulzus keresése</h2>
       <p>Egy kis fény beszűrődik. Takard el teljesen a kamerát az ujjaddal.</p>
       <p>Nem volt elég egyenletes szívverés a pontozáshoz. Gyakran segít, ha könnyebben érinted a kamerát.</p>
     </section>
     <section class="topic">
-      <h2>Kézmentes</h2>
+      <h2 id="topic-3">Kézmentes</h2>
       <p>Nem kell hozzá ujjbegy. Tedd le a telefont, csukd be a szemed, ha szeretnéd, és kövesd a lágy koppintásokat: egyet minden belégzés kezdetén, egyet, amikor kilélegzel.</p>
     </section>
     <section class="topic">
-      <h2>Új gyakorlások</h2>
+      <h2 id="topic-4">Új gyakorlások</h2>
       <p>Minden gyakorlás ezzel a tempóval és hosszal indul. Kezdés előtt bármelyiket módosíthatod.</p>
     </section>
     <section class="topic">
-      <h2>Előzmények</h2>
+      <h2 id="topic-5">Előzmények</h2>
       <p>Az egy percnél rövidebb gyakorlások nem kerülnek az Előzményekbe.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>A Simmer Down relaxációhoz és légzésgyakorláshoz készült. Nem orvostechnikai eszköz.</p>
     </section>
     <section class="topic">
-      <h2>Hogyan állíthatom vissza a vásárlásomat?</h2>
+      <h2 id="topic-6">Hogyan állíthatom vissza a vásárlásomat?</h2>
       <p>Válassza ki a Google Playen történő vásárláshoz használt Google-fiókot. Térjen vissza az alkalmazáshoz, és kövesse ezeket a lépéseket.</p>
       <p>Beállítások › Vásárlások visszaállítása</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=hu">Kérjen visszatérítést a Google Playen</a></p>
     </section>
     <section class="topic">
-      <h2>Előfizetések kezelése vagy lemondása</h2>
+      <h2 id="topic-7">Előfizetések kezelése vagy lemondása</h2>
       <p>Beállítások › Előfizetés kezelése</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=hu">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Támogatás</h2>
+      <h2 id="topic-8">Támogatás</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Egy ujjbegy a kamerán</h2>
+      <h2 id="topic-9">Egy ujjbegy a kamerán</h2>
       <p>Tedd a mutatóujjad begyét a felső kamerára, a vaku mellé.</p>
       <p>Érintsd finoman. Az erős nyomás kiszorítja a pulzust.</p>
       <p>A könnyű érintés működik a legjobban. Pihentesd a kezed ott, ahol kényelmes.</p>
     </section>
     <section class="topic">
-      <h2>Pulzus keresése</h2>
+      <h2 id="topic-10">Pulzus keresése</h2>
       <p>Egy kis fény beszűrődik. Takard el teljesen a kamerát az ujjaddal.</p>
       <p>Nem volt elég egyenletes szívverés a pontozáshoz. Gyakran segít, ha könnyebben érinted a kamerát.</p>
     </section>
     <section class="topic">
-      <h2>Kézmentes</h2>
+      <h2 id="topic-11">Kézmentes</h2>
       <p>Nem kell hozzá ujjbegy. Tedd le a telefont, csukd be a szemed, ha szeretnéd, és kövesd a lágy koppintásokat: egyet minden belégzés kezdetén, egyet, amikor kilélegzel.</p>
     </section>
     <section class="topic">
-      <h2>Új gyakorlások</h2>
+      <h2 id="topic-12">Új gyakorlások</h2>
       <p>Minden gyakorlás ezzel a tempóval és hosszal indul. Kezdés előtt bármelyiket módosíthatod.</p>
     </section>
     <section class="topic">
-      <h2>Előzmények</h2>
+      <h2 id="topic-13">Előzmények</h2>
       <p>Az egy percnél rövidebb gyakorlások nem kerülnek az Előzményekbe.</p>
     </section>
     <section class="topic">
-      <h2>Előfizetés</h2>
+      <h2 id="topic-14">Előfizetés</h2>
       <p>Bármikor lemondhatod a Beállítások appban: koppints a nevedre, majd az Előfizetések elemre.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>A Simmer Down relaxációhoz és légzésgyakorláshoz készült. Nem orvostechnikai eszköz.</p>
     </section>
     <section class="topic">
-      <h2>Támogatás</h2>
+      <h2 id="topic-15">Támogatás</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

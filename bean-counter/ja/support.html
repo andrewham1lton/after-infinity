@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,39 +103,40 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Bean Counter</a>
     <h1>ヘルプとサポート</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>端末名、アプリのバージョン、発生した問題をお知らせください。個人情報、パスワード、カード番号は送らないでください。</p></div><details class="help-jumps"><summary>ヘルプとサポート (14)</summary><a href="#topic-1">Android · 別の端末にカウンターを移すには？</a><a href="#topic-2">Android · ホーム画面から数えるには？</a><a href="#topic-3">Android · 減らす</a><a href="#topic-4">Android · 最近削除した項目</a><a href="#topic-5">Android · Bean Counter Pro</a><a href="#topic-6">Android · 購入を復元するには？</a><a href="#topic-7">Android · サポート</a><a href="#topic-8">iOS · 減らす</a><a href="#topic-9">iOS · 最近削除した項目</a><a href="#topic-10">iOS · バックアップから復元</a><a href="#topic-11">iOS · iCloudと同期</a><a href="#topic-12">iOS · Apple Watchアプリ</a><a href="#topic-13">iOS · Bean Counter Pro</a><a href="#topic-14">iOS · サポート</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>別の端末にカウンターを移すには？</h2>
+      <h2 id="topic-1">別の端末にカウンターを移すには？</h2>
       <p>Android では端末間の自動同期はありません。直近14日分のバックアップが端末内に保存されます。別の場所に保存するには「設定」›「バックアップファイルを保存」を選びます。</p>
       <p>新しい端末で「設定」›「バックアップから復元」›「ファイルを選択…」を選びます。ファイルは iPhone と Android の間でも使えます。古い端末を消去する前に件数を確認してください。</p>
     </section>
     <section class="topic">
-      <h2>ホーム画面から数えるには？</h2>
+      <h2 id="topic-2">ホーム画面から数えるには？</h2>
       <p>カウンターのメニューで「ホーム画面に追加」を選びます。ホーム画面にウィジェットを追加するか、クイック設定にカウント用のタイルを追加することもできます。</p>
     </section>
     <section class="topic">
-      <h2>減らす</h2>
+      <h2 id="topic-3">減らす</h2>
       <p>逆方向に1ステップカウントします。</p>
     </section>
     <section class="topic">
-      <h2>最近削除した項目</h2>
+      <h2 id="topic-4">最近削除した項目</h2>
       <p>削除したカウンターは「設定」›「最近削除した項目」に30日間残ります。</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-5">Bean Counter Pro</h2>
       <p>買い切り。サブスクリプションなし。</p>
     </section>
     <section class="topic">
-      <h2>購入を復元するには？</h2>
+      <h2 id="topic-6">購入を復元するには？</h2>
       <p>Google Play で購入時と同じ Google アカウントに切り替え、アプリで次の順にタップします。</p>
       <p>設定 › 購入を復元</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play で払い戻しを申請する方法</a></p>
     </section>
     <section class="topic">
-      <h2>サポート</h2>
+      <h2 id="topic-7">サポート</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -131,23 +145,23 @@
     <summary>iPhone・iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>減らす</h2>
+      <h2 id="topic-8">減らす</h2>
       <p>逆方向に1ステップカウントします。</p>
     </section>
     <section class="topic">
-      <h2>最近削除した項目</h2>
+      <h2 id="topic-9">最近削除した項目</h2>
       <p>削除したカウンターは「設定」›「最近削除した項目」に30日間残ります。</p>
     </section>
     <section class="topic">
-      <h2>バックアップから復元</h2>
+      <h2 id="topic-10">バックアップから復元</h2>
       <p>Bean Counterは毎日「ファイル」アプリにもバックアップを保存します（Bean Counter › Backups）。復元すると足りない分が追加され、何も削除されません。</p>
     </section>
     <section class="topic">
-      <h2>iCloudと同期</h2>
+      <h2 id="topic-11">iCloudと同期</h2>
       <p>同期するには、設定アプリでiCloudにサインインしてください。</p>
     </section>
     <section class="topic">
-      <h2>Apple Watchアプリ</h2>
+      <h2 id="topic-12">Apple Watchアプリ</h2>
       <p>iCloudでスマートフォンと連動して、手首からカウント。</p>
       <p>Apple WatchでiCloudにサインインし、スマートフォンのBean Counterの設定で「iCloudと同期」をオンにしてください。</p>
     </section>
@@ -156,11 +170,11 @@
       <p>コントロールセンターやアクションボタンからカウンターに1を加えます。</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-13">Bean Counter Pro</h2>
       <p>買い切り。サブスクリプションなし。</p>
     </section>
     <section class="topic">
-      <h2>サポート</h2>
+      <h2 id="topic-14">サポート</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

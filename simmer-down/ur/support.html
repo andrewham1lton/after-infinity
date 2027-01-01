@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>سپورٹ</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>اپنا آلہ، ایپ کا ورژن اور کیا ہوا بتائیں۔ ذاتی معلومات، پاس ورڈ یا کارڈ نمبر نہ بھیجیں۔</p></div><details class="help-jumps"><summary>سپورٹ (15)</summary><a href="#topic-1">Android · کیمرے پر انگلی کی پور</a><a href="#topic-2">Android · نبض تلاش ہو رہی ہے</a><a href="#topic-3">Android · ہاتھ لگائے بغیر</a><a href="#topic-4">Android · نئے سیشنز</a><a href="#topic-5">Android · ہسٹری</a><a href="#topic-6">Android · میں اپنی خریداری کو کیسے بحال کروں؟</a><a href="#topic-7">Android · سبسکرپشنز کا نظم کریں یا منسوخ کریں۔</a><a href="#topic-8">Android · سپورٹ</a><a href="#topic-9">iOS · کیمرے پر انگلی کی پور</a><a href="#topic-10">iOS · نبض تلاش ہو رہی ہے</a><a href="#topic-11">iOS · ہاتھ لگائے بغیر</a><a href="#topic-12">iOS · نئے سیشنز</a><a href="#topic-13">iOS · ہسٹری</a><a href="#topic-14">iOS · سبسکرپشن</a><a href="#topic-15">iOS · سپورٹ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>کیمرے پر انگلی کی پور</h2>
+      <h2 id="topic-1">کیمرے پر انگلی کی پور</h2>
       <p>انگلی کی پور پچھلے کیمرے پر، فلیش کے ساتھ رکھیں۔</p>
       <p>ہلکا سا چھوئیں۔ زور سے دبانے سے نبض دب جاتی ہے۔</p>
       <p>اگر کیمرہ بلاک ہے تو اینڈرائیڈ سیٹنگز میں کیمرے کی اجازت چیک کریں۔ آپ کیمرہ استعمال کیے بغیر ہینڈز فری پریکٹس بھی کر سکتے ہیں۔</p>
     </section>
     <section class="topic">
-      <h2>نبض تلاش ہو رہی ہے</h2>
+      <h2 id="topic-2">نبض تلاش ہو رہی ہے</h2>
       <p>تھوڑی روشنی اندر آ رہی ہے۔ انگلی سے کیمرے کو پوری طرح ڈھانپیں۔</p>
       <p>اسکور کے لیے کافی مستحکم دھڑکنیں نہیں ملیں۔ انگلی کا ہلکا لمس اکثر مدد کرتا ہے۔</p>
     </section>
     <section class="topic">
-      <h2>ہاتھ لگائے بغیر</h2>
+      <h2 id="topic-3">ہاتھ لگائے بغیر</h2>
       <p>انگلی کی ضرورت نہیں۔ اپنا فون رکھ دیں، چاہیں تو آنکھیں بند کر لیں، اور نرم تھپکیوں کے ساتھ چلیں: ایک ہر سانس اندر لینے کے آغاز پر، ایک جب آپ سانس باہر چھوڑیں۔</p>
     </section>
     <section class="topic">
-      <h2>نئے سیشنز</h2>
+      <h2 id="topic-4">نئے سیشنز</h2>
       <p>ہر سیشن اسی رفتار اور دورانیے سے شروع ہوتا ہے۔ شروع کرنے سے پہلے آپ دونوں میں سے کوئی بھی بدل سکتے ہیں۔</p>
     </section>
     <section class="topic">
-      <h2>ہسٹری</h2>
+      <h2 id="topic-5">ہسٹری</h2>
       <p>ایک منٹ سے کم کے سیشنز ہسٹری میں محفوظ نہیں ہوتے۔</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down سکون اور سانس کی مشق کے لیے ہے۔ یہ کوئی طبی آلہ نہیں ہے۔</p>
     </section>
     <section class="topic">
-      <h2>میں اپنی خریداری کو کیسے بحال کروں؟</h2>
+      <h2 id="topic-6">میں اپنی خریداری کو کیسے بحال کروں؟</h2>
       <p>Google Play میں خریداری کے لیے استعمال ہونے والا گوگل اکاؤنٹ منتخب کریں۔ ایپ پر واپس جائیں اور ان اقدامات پر عمل کریں۔</p>
       <p>سیٹنگز › خریداریاں بحال کریں</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ur">Google Play پر رقم کی واپسی کی درخواست کریں۔</a></p>
     </section>
     <section class="topic">
-      <h2>سبسکرپشنز کا نظم کریں یا منسوخ کریں۔</h2>
+      <h2 id="topic-7">سبسکرپشنز کا نظم کریں یا منسوخ کریں۔</h2>
       <p>سیٹنگز › سبسکرپشن کا نظم کریں</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ur">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>سپورٹ</h2>
+      <h2 id="topic-8">سپورٹ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>کیمرے پر انگلی کی پور</h2>
+      <h2 id="topic-9">کیمرے پر انگلی کی پور</h2>
       <p>شہادت کی انگلی کی پور اوپری کیمرے پر، فلیش کے ساتھ رکھیں۔</p>
       <p>ہلکا سا چھوئیں۔ زور سے دبانے سے نبض دب جاتی ہے۔</p>
       <p>ہلکا لمس سب سے بہتر ہے۔ اپنا ہاتھ وہاں رکھیں جہاں آرام دہ لگے۔</p>
     </section>
     <section class="topic">
-      <h2>نبض تلاش ہو رہی ہے</h2>
+      <h2 id="topic-10">نبض تلاش ہو رہی ہے</h2>
       <p>تھوڑی روشنی اندر آ رہی ہے۔ انگلی سے کیمرے کو پوری طرح ڈھانپیں۔</p>
       <p>اسکور کے لیے کافی مستحکم دھڑکنیں نہیں ملیں۔ انگلی کا ہلکا لمس اکثر مدد کرتا ہے۔</p>
     </section>
     <section class="topic">
-      <h2>ہاتھ لگائے بغیر</h2>
+      <h2 id="topic-11">ہاتھ لگائے بغیر</h2>
       <p>انگلی کی ضرورت نہیں۔ اپنا فون رکھ دیں، چاہیں تو آنکھیں بند کر لیں، اور نرم تھپکیوں کے ساتھ چلیں: ایک ہر سانس اندر لینے کے آغاز پر، ایک جب آپ سانس باہر چھوڑیں۔</p>
     </section>
     <section class="topic">
-      <h2>نئے سیشنز</h2>
+      <h2 id="topic-12">نئے سیشنز</h2>
       <p>ہر سیشن اسی رفتار اور دورانیے سے شروع ہوتا ہے۔ شروع کرنے سے پہلے آپ دونوں میں سے کوئی بھی بدل سکتے ہیں۔</p>
     </section>
     <section class="topic">
-      <h2>ہسٹری</h2>
+      <h2 id="topic-13">ہسٹری</h2>
       <p>ایک منٹ سے کم کے سیشنز ہسٹری میں محفوظ نہیں ہوتے۔</p>
     </section>
     <section class="topic">
-      <h2>سبسکرپشن</h2>
+      <h2 id="topic-14">سبسکرپشن</h2>
       <p>سیٹنگز ایپ میں اپنے نام پر، پھر سبسکرپشنز پر جا کر کسی بھی وقت منسوخ کریں۔</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down سکون اور سانس کی مشق کے لیے ہے۔ یہ کوئی طبی آلہ نہیں ہے۔</p>
     </section>
     <section class="topic">
-      <h2>سپورٹ</h2>
+      <h2 id="topic-15">سپورٹ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

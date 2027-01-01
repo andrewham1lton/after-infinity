@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,30 +148,31 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Hilfe und Support</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Nenne dein Gerät, die App-Version und was passiert ist. Sende keine persönlichen Daten, Passwörter oder Kartennummern.</p></div><details class="help-jumps"><summary>Hilfe und Support (15)</summary><a href="#topic-1">Android · Eine Fingerkuppe auf der Kamera</a><a href="#topic-2">Android · Puls wird gesucht</a><a href="#topic-3">Android · Freihändig</a><a href="#topic-4">Android · Neue Sessions</a><a href="#topic-5">Android · Verlauf</a><a href="#topic-6">Android · Wie stelle ich einen Kauf wieder her?</a><a href="#topic-7">Android · Abos verwalten oder kündigen</a><a href="#topic-8">Android · Support</a><a href="#topic-9">iOS · Eine Fingerkuppe auf der Kamera</a><a href="#topic-10">iOS · Puls wird gesucht</a><a href="#topic-11">iOS · Freihändig</a><a href="#topic-12">iOS · Neue Sessions</a><a href="#topic-13">iOS · Verlauf</a><a href="#topic-14">iOS · Abo</a><a href="#topic-15">iOS · Support</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Eine Fingerkuppe auf der Kamera</h2>
+      <h2 id="topic-1">Eine Fingerkuppe auf der Kamera</h2>
       <p>Leg eine Fingerkuppe auf die Rückkamera, neben das Licht. Lege den Finger locker über Linse und Licht. Wenn sich die Stelle zu warm anfühlt, mach eine Pause.</p>
       <p>Falls die Kamera gesperrt ist, prüfe unter Android die Kameraberechtigung für Simmer Down. Ohne Kamera kannst du die Atemübung freihändig machen.</p>
     </section>
     <section class="topic">
-      <h2>Puls wird gesucht</h2>
+      <h2 id="topic-2">Puls wird gesucht</h2>
       <p>Etwas Licht dringt ein. Bedecke die Kamera ganz mit deinem Finger.</p>
       <p>Es gab nicht genug gleichmäßige Schläge, um diese Session zu bewerten. Leichter aufzulegen hilft oft.</p>
     </section>
     <section class="topic">
-      <h2>Freihändig</h2>
+      <h2 id="topic-3">Freihändig</h2>
       <p>Kein Finger nötig. Leg dein Smartphone ab, schließ die Augen, wenn du magst, und folge dem sanften Tippen: einmal, wenn ein Einatmen beginnt, und einmal, wenn du ausatmest.</p>
     </section>
     <section class="topic">
-      <h2>Neue Sessions</h2>
+      <h2 id="topic-4">Neue Sessions</h2>
       <p>Jede Session beginnt mit diesem Tempo und dieser Länge. Du kannst beides vor dem Beginn noch ändern.</p>
     </section>
     <section class="topic">
-      <h2>Verlauf</h2>
+      <h2 id="topic-5">Verlauf</h2>
       <p>Sessions unter einer Minute werden nicht im Verlauf gespeichert.</p>
     </section>
     <section class="topic plain">
@@ -168,18 +182,18 @@
       <p>Simmer Down ist für Entspannung und Atemübungen gedacht. Es ist kein Medizinprodukt.</p>
     </section>
     <section class="topic">
-      <h2>Wie stelle ich einen Kauf wieder her?</h2>
+      <h2 id="topic-6">Wie stelle ich einen Kauf wieder her?</h2>
       <p>Wähle bei Google Play das Google-Konto aus, mit dem du den Kauf getätigt hast. Öffne dann die App und folge diesem Pfad.</p>
       <p>Einstellungen › Käufe wiederherstellen</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=de">Erstattung bei Google Play beantragen</a></p>
     </section>
     <section class="topic">
-      <h2>Abos verwalten oder kündigen</h2>
+      <h2 id="topic-7">Abos verwalten oder kündigen</h2>
       <p>Einstellungen › Abo verwalten</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=de">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-8">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -188,30 +202,30 @@
     <summary>iPhone und iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Eine Fingerkuppe auf der Kamera</h2>
+      <h2 id="topic-9">Eine Fingerkuppe auf der Kamera</h2>
       <p>Leg die Kuppe deines Zeigefingers auf die obere Kamera, neben das Licht.</p>
       <p>Berühr nur leicht. Starker Druck drückt den Puls weg.</p>
       <p>Eine leichte Berührung ist am besten. Leg deine Hand ab, wo es bequem ist.</p>
     </section>
     <section class="topic">
-      <h2>Puls wird gesucht</h2>
+      <h2 id="topic-10">Puls wird gesucht</h2>
       <p>Etwas Licht dringt ein. Bedecke die Kamera ganz mit deinem Finger.</p>
       <p>Es gab nicht genug gleichmäßige Schläge, um diese Session zu bewerten. Leichter aufzulegen hilft oft.</p>
     </section>
     <section class="topic">
-      <h2>Freihändig</h2>
+      <h2 id="topic-11">Freihändig</h2>
       <p>Kein Finger nötig. Leg dein Smartphone ab, schließ die Augen, wenn du magst, und folge dem sanften Tippen: einmal, wenn ein Einatmen beginnt, und einmal, wenn du ausatmest.</p>
     </section>
     <section class="topic">
-      <h2>Neue Sessions</h2>
+      <h2 id="topic-12">Neue Sessions</h2>
       <p>Jede Session beginnt mit diesem Tempo und dieser Länge. Du kannst beides vor dem Beginn noch ändern.</p>
     </section>
     <section class="topic">
-      <h2>Verlauf</h2>
+      <h2 id="topic-13">Verlauf</h2>
       <p>Sessions unter einer Minute werden nicht im Verlauf gespeichert.</p>
     </section>
     <section class="topic">
-      <h2>Abo</h2>
+      <h2 id="topic-14">Abo</h2>
       <p>Du kannst jederzeit in der App „Einstellungen“ kündigen, unter deinem Namen und dann „Abonnements“.</p>
     </section>
     <section class="topic plain">
@@ -221,7 +235,7 @@
       <p>Simmer Down ist für Entspannung und Atemübungen gedacht. Es ist kein Medizinprodukt.</p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-15">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

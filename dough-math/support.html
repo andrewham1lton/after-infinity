@@ -15,74 +15,97 @@
 <link rel="alternate" hreflang="it" href="https://afterinfinityapps.com/dough-math/it/support.html">
 <link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/dough-math/support.html">
 <link rel="canonical" href="https://afterinfinityapps.com/dough-math/support.html">
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <div class="counter">
 <nav><a class="name" href="./">Dough Math</a><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <div class="slot"></div>
-<main class="slip">
+<main class="slip"><div class="help-route"><a href="/">After Infinity</a></div>
   <h1>Support</h1>
-  <p>Answers to common questions, and how to reach us.</p>
+  <div data-contact><p>Email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>. We reply within one business day.</p>
+  <p>Include your device model, operating system, app version (Settings → About) and what happened. Leave out passwords, card details and receipts or customer details.</p></div><div class="help-route"><a href="#pricing">Pricing</a> · <a href="#purchase-help">Purchase help</a></div><details class="help-jumps"><summary>Jump to a question (16)</summary><a href="#pricing">How much does Dough Math cost?</a><a href="#topic-2">Can one receipt update several recipes?</a><a href="#topic-3">Why does a recipe line show no cost?</a><a href="#topic-4">A price has changed</a><a href="#topic-5">How is the suggested price worked out?</a><a href="#topic-6">Using a filling in several cakes</a><a href="#topic-7">Reapplying an earlier price</a><a href="#topic-8">Shopping without an order</a><a href="#topic-9">Tracking ingredients on hand</a><a href="#topic-10">A receipt didn't read well</a><a href="#topic-11">Sending a quote</a><a href="#topic-12">Repeating a customer order</a><a href="#topic-13">Recording a partial payment</a><a href="#topic-14">Dough Math Pro and refunds</a><a href="#topic-15">Moving to a new phone</a><a href="#topic-16">Privacy</a></details>
 
-  <h2>Contact us</h2>
-  <p>Email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>.</p>
-  <p>We reply within one business day. Please include your device model, its iOS or Android version, the Dough Math version (Settings, under About) and what you were doing when the problem happened. Never send card details or passwords.</p>
+
+
   <p>If something failed to save, open Settings, tap Send diagnostics and share the log with us. It lists errors only, with no customer, order or recipe content.</p>
 
   <h2 data-product-help id="pricing">How much does Dough Math cost?</h2>
   <p>Dough Math is free to download.</p>
   <p data-us-offer><strong>US prices on Google Play (Android) and the App Store (iPhone)</strong> (December 31, 2026). Dough Math Pro costs $0.99 per month, $2.99 per year or $3.99 for a one-time purchase. Check your store’s purchase screen for the price and terms that apply to you.</p>
-  <h2>Can one receipt update several recipes?</h2>
+  <h2 id="topic-2">Can one receipt update several recipes?</h2>
   <p>You can update ingredient prices by hand for free. With Pro, scan a grocery receipt and confirm the new prices. Dough Math recalculates every recipe that uses those ingredients. Locked quotes keep their agreed prices.</p>
   <p>For example, suppose one grocery receipt shows new prices for butter and flour. Confirm both prices once. If your vanilla cake, chocolate cake and cookies all use butter or flour, all three recipe costs update.</p>
 
-  <h2>Why does a recipe line show no cost?</h2>
+  <h2 id="topic-3">Why does a recipe line show no cost?</h2>
   <p>Dough Math needs a price for the pantry item, and a way to get from the unit you bake in to the unit you buy in. If you buy flour by the pound and bake in cups, open the pantry item and give it grams a cup. Dough Math suggests a figure for common ingredients, and never guesses one it doesn't know.</p>
 
-  <h2>A price has changed</h2>
+  <h2 id="topic-4">A price has changed</h2>
   <p>Open the item in Pantry and tap Update price. Dough Math updates recipes, unlocked prices and shopping lists. A locked quote keeps its agreed prices. In version 1.6 you can compare that quote with today’s prices. New quotes locked in 1.6 also keep an estimate of what the order cost when you agreed on it. Your customer’s PDF leaves out private costs.</p>
 
   <p>In version 1.6, try a new price and check the recipe totals. Tap Save or Done to keep it. Tap Cancel to return to the saved price. If the amount is incomplete, the warning shows which price the totals still use.</p>
 
-  <h2>How is the suggested price worked out?</h2>
+  <h2 id="topic-5">How is the suggested price worked out?</h2>
   <p>Dough Math adds ingredients, labor, packaging and overhead. With a 50% margin, a batch that costs $10 sells for $20. With a 50% markup, the same batch sells for $15. In version 1.6, enter a markup in the recipe editor or clear it to return to margin pricing.</p>
 
-  <h2>Using a filling in several cakes</h2>
+  <h2 id="topic-6">Using a filling in several cakes</h2>
   <p>In version 1.6, open a cake in the recipe editor and choose Link a recipe. Select the filling, then enter how much you use in batches. Enter 0.5 for half a batch. The cake includes the filling’s ingredients and labor. Enter packaging on the cake and apply overhead and pricing once there.</p>
 
-  <h2>Reapplying an earlier price</h2>
+  <h2 id="topic-7">Reapplying an earlier price</h2>
   <p>In version 1.6, open the item in Pantry and expand Price history. Tap Update price beside an earlier price and confirm the new amount. If you now buy a different pack size, the app shows the equivalent price for the pack you buy today when it can convert the units. It keeps both prices.</p>
 
-  <h2>Shopping without an order</h2>
+  <h2 id="topic-8">Shopping without an order</h2>
   <p>In version 1.6, open a recipe and expand Shopping list. Add any other recipes and set the batch counts. The app deducts your saved stock and works out the whole packages to buy. Share shopping list sends unchecked ingredients and quantities. Customer names and costs stay private. This list is free and separate from the automatic weekly list in Orders.</p>
 
-  <h2>Tracking ingredients on hand</h2>
+  <h2 id="topic-9">Tracking ingredients on hand</h2>
   <p>In version 1.6, open Already on hand in the pantry editor or shopping list. Enter amounts in the unit you buy in. Save the counts for future weeks. If you have Pro, check off the packs you bought on the weekly list, choose Add checked packs to stock and review the amounts before confirming. Update your counts after baking.</p>
 
-  <h2>A receipt didn't read well</h2>
+  <h2 id="topic-10">A receipt didn't read well</h2>
   <p>Lay the receipt flat in good light and fill the frame with it. A crumpled or faded receipt may miss lines. You check every line before any price changes, and you can fix a line or skip it. You can also paste prices from a spreadsheet, or type them.</p>
 
-  <h2>Sending a quote</h2>
+  <h2 id="topic-11">Sending a quote</h2>
   <p>Open the order and tap Preview quote to see the PDF, then Share quote to send it by Messages, Mail or any app you pick. A quote shows what the customer pays. It never shows your costs or margins.</p>
 
-  <h2>Repeating a customer order</h2>
+  <h2 id="topic-12">Repeating a customer order</h2>
   <p>In version 1.6, open the old order and tap Repeat order at current prices. The new draft copies the customer, contact and batches. Check the date, then add any pickup time, notes, surcharge, tax or new deposit. If an ingredient or recipe is missing, correct the batch before quoting.</p>
   <p>Tap Cancel to discard the draft. Save creates a separate inquiry. It sends nothing and leaves the original quote and payments alone. Confirm the new order to include its ingredients in the weekly list.</p>
 
-  <h2>Recording a partial payment</h2>
+  <h2 id="topic-13">Recording a partial payment</h2>
   <p>In version 1.6, lock the quote and open Payments. Enter the amount you received and its date. The balance due takes off the deposit and each payment, so only record each amount once. To correct a payment, remove it and enter the right amount. Dough Math does not collect money from customers.</p>
 
-  <h2>Dough Math Pro and refunds</h2>
-  <p><strong>Cancel:</strong> in Dough Math, open Settings and tap Manage subscription. Or on your iPhone: Settings, your name, Subscriptions. On Android: Manage subscription opens Google Play's page, or in the Google Play app tap your profile picture, then Payments &amp; subscriptions, then <a href="https://play.google.com/store/account/subscriptions">Subscriptions</a>.</p>
-  <p><strong>Not showing as Pro:</strong> open Settings, tap See Pro plans, then Restore purchases, signed in with the Apple Account you bought with. On Android, Restore purchases asks Google Play again: use the Google account you bought with.</p>
-  <p><strong>Refunds:</strong> purchases are made through Apple, so Apple handles refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and choose "Request a refund". On Android, purchases are made through Google Play, so Google handles refunds: see <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund page</a>.</p>
+  <h2 id="topic-14">Dough Math Pro and refunds</h2>
+  <div id="purchase-help"><p>In the app, open Settings and choose <strong>Manage subscription</strong> to manage a subscription.</p><div data-billing="play">
+  <h3>Google Play · Android</h3>
+  <p>Use the Google account you bought with. In the app, choose <strong>Settings → See Pro plans → Restore purchases</strong> to check your Google Play purchase.</p>
+  <p>To cancel a subscription, open <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> and select the app.</p>
+  <p><a href="https://support.google.com/googleplay/answer/2479637">Request a refund through Google Play</a></p>
+</div><div data-billing="apple">
+  <h3>App Store · Apple devices</h3>
+  <p>Sign in with the Apple Account you bought with. In the app, choose <strong>Settings → See Pro plans → Restore purchases</strong>.</p>
+  <p>To cancel a subscription, open Settings on your device, tap your name, then Subscriptions and select the app.</p>
+  <p><a href="https://reportaproblem.apple.com">Request a refund through Apple</a></p>
+</div></div>
+
+
   <p>In version 1.6, unlimited recipes and orders, PDF quotes and costing sheets, payments, complete shopping lists and manual stock counts are free. Pro lets you add checked packs to stock together and apply prices from scanned receipts. Earlier versions allow three recipes on Free and require Pro for PDF sharing. If Pro ends, your work stays available.</p>
 
-  <h2>Moving to a new phone</h2>
+  <h2 id="topic-15">Moving to a new phone</h2>
   <p>With version 1.6 on both phones, open Settings, Backup and restore, then Save backup. Keep the file private. Open Restore backup on the destination phone, check the date and counts, and confirm. This replaces its local records. Save a copy of those first. Undo restore is available while the previous bakery is still in memory. Both devices must use the same currency. A backup does not transfer purchases or convert currencies.</p>
   <p>Your pantry, recipes and orders are in your iPhone backup. Restore the new iPhone from it and they come with you. On Android, they come with Android's backup to your Google account, or a transfer from your old phone, when you set up the new one. Dough Math has no account and no sync of its own.</p>
 
-  <h2>Privacy</h2>
+  <h2 id="topic-16">Privacy</h2>
   <p>Usage reporting is off by default. You can turn it on or off in the app. Read the <a href="privacy.html">privacy policy</a>.</p>
 <nav class="langs" style="display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:2.5em;font-size:0.9em" aria-label="Language"><span lang="en" aria-current="page">English</span><a href="https://afterinfinityapps.com/dough-math/es-mx/support.html" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="https://afterinfinityapps.com/dough-math/ko/support.html" lang="ko" hreflang="ko">한국어</a><a href="https://afterinfinityapps.com/dough-math/ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="https://afterinfinityapps.com/dough-math/pt-br/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="https://afterinfinityapps.com/dough-math/it/support.html" lang="it" hreflang="it">Italiano</a></nav>
 </main>

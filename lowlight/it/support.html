@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,58 +103,59 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/71/72/b07172be-c76d-405d-55f7-d880d2a764f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">LowLight</a>
     <h1>Aiuto e assistenza</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Indica il dispositivo, la versione dell’app e cosa è successo. Non inviare dati personali, password o numeri di carta.</p></div><details class="help-jumps"><summary>Aiuto e assistenza (17)</summary><a href="#topic-1">Android · Come registro un attacco di emicrania?</a><a href="#topic-2">Android · Cosa significa «Meteo non disponibile»?</a><a href="#topic-3">Android · Dove trovo le previsioni della pressione atmosferica?</a><a href="#topic-4">Android · Come attivo gli avvisi?</a><a href="#topic-5">Android · Perché non ricevo più avvisi dopo l’aggiornamento?</a><a href="#topic-6">Android · Come trovo o elimino una voce?</a><a href="#topic-7">Android · Come esporto il diario?</a><a href="#topic-8">Android · Come ripristino un acquisto o annullo un abbonamento?</a><a href="#topic-9">Android · Come modifico le impostazioni sulla privacy?</a><a href="#topic-10">Android · Come contatto l’assistenza?</a><a href="#topic-11">iOS · Cronologia</a><a href="#topic-12">iOS · Meteo non disponibile</a><a href="#topic-13">iOS · Il mio riepilogo</a><a href="#topic-14">iOS · LowLight Pro</a><a href="#topic-15">iOS · Ripristina acquisti</a><a href="#topic-16">iOS · Privacy</a><a href="#topic-17">iOS · Assistenza</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Come registro un attacco di emicrania?</h2>
+      <h2 id="topic-1">Come registro un attacco di emicrania?</h2>
       <p>Dalla versione 1.3, tocca «Inizia ora» per salvare subito l’ora di inizio senza dover indicare l’intensità del dolore.</p>
       <p>Per inserire entrambi i dati, tocca «Registra emicrania», scegli l’ora e un valore da 1 a 10, poi tocca «Salva e riposa». Puoi aggiungere note o indicare l’intensità in «Dettagli» durante l’attacco o in «Cronologia» in seguito.</p>
     </section>
     <section class="topic">
-      <h2>Cosa significa «Meteo non disponibile»?</h2>
+      <h2 id="topic-2">Cosa significa «Meteo non disponibile»?</h2>
       <p>La voce è stata salvata, ma LowLight non ha potuto recuperare i dati meteo. Controlla la connessione e apri le impostazioni di Android › App › LowLight › Autorizzazioni › Posizione.</p>
       <p>Per usare il meteo, tocca «Mostra la pressione atmosferica» in LowLight e autorizza l’invio della posizione approssimativa a MET Norway. Puoi usare il diario anche senza condividere la posizione.</p>
     </section>
     <section class="topic">
-      <h2>Dove trovo le previsioni della pressione atmosferica?</h2>
+      <h2 id="topic-3">Dove trovo le previsioni della pressione atmosferica?</h2>
       <p>Dalla versione 1.3, tocca il valore della pressione nella schermata principale oppure «Previsioni» accanto a «Meteo» nelle impostazioni.</p>
       <p>All’inizio vedrai le prossime 72 ore. Scegli 7 giorni per vedere tutta la settimana. I punti sono distanziati di sei ore. Gli spazi vuoti indicano che mancano dati per quell’intervallo. Le previsioni sono gratuite anche con gli avvisi disattivati.</p>
     </section>
     <section class="topic">
-      <h2>Come attivo gli avvisi?</h2>
+      <h2 id="topic-4">Come attivo gli avvisi?</h2>
       <p>In «Impostazioni» attiva «Avviso di pressione». Consenti le notifiche e l’accesso alla posizione. Scegli un calo di 3, 6 o 9 hPa nell’arco di 6, 12 o 24 ore.</p>
       <p>LowLight programma al massimo un avviso al giorno tra le 8 e le 17, ora locale. Gli avvisi sono sospesi durante l’attacco e per l’ora successiva. La ricezione dipende dalle previsioni e dalle impostazioni di Android per le notifiche e le attività in background.</p>
     </section>
     <section class="topic">
-      <h2>Perché non ricevo più avvisi dopo l’aggiornamento?</h2>
+      <h2 id="topic-5">Perché non ricevo più avvisi dopo l’aggiornamento?</h2>
       <p>Al primo avvio dopo un aggiornamento da una versione precedente alla 1.3, LowLight disattiva i vecchi avvisi ed elimina la posizione salvata. Nelle impostazioni tocca «Mostra la pressione atmosferica». Se acconsenti a condividere la posizione, puoi riattivare gli avvisi gratuitamente.</p>
     </section>
     <section class="topic">
-      <h2>Come trovo o elimino una voce?</h2>
+      <h2 id="topic-6">Come trovo o elimino una voce?</h2>
       <p>Apri Cronologia › Voci precedenti e scegli una data. Tocca «Elimina questa voce» e conferma. Per annullare, tocca «Tienila».</p>
       <p>Dalla versione 1.3 puoi leggere ed eliminare tutte le voci gratuitamente. Puoi cercare e modificare le voci degli ultimi 30 giorni gratis e quelle dell’intero diario con LowLight Pro. Alla scadenza dell’abbonamento le voci restano sul dispositivo.</p>
     </section>
     <section class="topic">
-      <h2>Come esporto il diario?</h2>
+      <h2 id="topic-7">Come esporto il diario?</h2>
       <p>Apri Andamenti › Il mio riepilogo. Scegli «Condividi PDF» per stampare il riepilogo o «Condividi CSV» per usare un foglio di calcolo.</p>
       <p>Dalla versione 1.3 il riepilogo degli ultimi 30 giorni è gratuito. Con Pro puoi scegliere anche 90 o 365 giorni. «Condividi tutte le voci in CSV» esporta gratuitamente tutte le voci, compreso l’attacco in corso.</p>
     </section>
     <section class="topic">
-      <h2>Come ripristino un acquisto o annullo un abbonamento?</h2>
+      <h2 id="topic-8">Come ripristino un acquisto o annullo un abbonamento?</h2>
       <p>Verifica di usare su Google Play lo stesso Account Google utilizzato per l’acquisto. Nelle impostazioni di LowLight tocca «Ripristina acquisti».</p>
       <p>Per annullare l’abbonamento, tocca «Gestisci» accanto a LowLight Pro oppure apri gli abbonamenti su Google Play. I rimborsi sono gestiti da Google Play.</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=it">Abbonamenti su Google Play</a></p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=it">Come chiedere un rimborso su Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Come modifico le impostazioni sulla privacy?</h2>
+      <h2 id="topic-9">Come modifico le impostazioni sulla privacy?</h2>
       <p>Il diario resta sul dispositivo. Se gli avvisi sono attivi, LowLight controlla il meteo anche in background. Per interrompere la condivisione della posizione, apri Impostazioni › Privacy › Meteo.</p>
       <p>L’opzione «Condividi statistiche di utilizzo» è disattivata per impostazione predefinita. Puoi modificarla nelle impostazioni.</p>
     </section>
     <section class="topic">
-      <h2>Come contatto l’assistenza?</h2>
+      <h2 id="topic-10">Come contatto l’assistenza?</h2>
       <p>Descrivi cosa è successo e indica la versione dell’app, il numero della build e la versione di Android. Non inviare voci del diario o dati della carta.</p>
       <p>LowLight è un diario personale. Per domande sulla salute, rivolgiti al medico.</p>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
@@ -152,28 +166,28 @@
     <summary>iPhone e iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Cronologia</h2>
+      <h2 id="topic-11">Cronologia</h2>
       <p>Registra, leggi ed elimina gratis. Cerca e modifica negli ultimi 30 giorni.</p>
     </section>
     <section class="topic">
-      <h2>Meteo non disponibile</h2>
+      <h2 id="topic-12">Meteo non disponibile</h2>
       <p>Una posizione approssimativa viene inviata ad Apple Weather per leggere la pressione atmosferica.</p>
       <p>La pressione atmosferica del grafico e di ogni voce viene letta da Apple Weather.</p>
     </section>
     <section class="topic">
-      <h2>Il mio riepilogo</h2>
+      <h2 id="topic-13">Il mio riepilogo</h2>
       <p>Una pagina del tuo diario, nero su bianco da stampare. Portala a un appuntamento, se vuoi.</p>
     </section>
     <section class="topic">
-      <h2>LowLight Pro</h2>
+      <h2 id="topic-14">LowLight Pro</h2>
       <p>Si rinnova ogni anno finché non lo disdici nelle Impostazioni del tuo dispositivo.</p>
     </section>
     <section class="topic">
-      <h2>Ripristina acquisti</h2>
+      <h2 id="topic-15">Ripristina acquisti</h2>
       <p>Nessun acquisto di LowLight Pro trovato per questo Account Apple.</p>
     </section>
     <section class="topic">
-      <h2>Privacy</h2>
+      <h2 id="topic-16">Privacy</h2>
       <p>Il tuo diario è salvato su questo dispositivo.</p>
       <p>Il tuo diario esce da questo dispositivo solo nel backup del tuo dispositivo, o in un riepilogo che condividi tu.</p>
     </section>
@@ -181,7 +195,7 @@
       <p>Un diario personale. Per la tua salute, confrontati con il tuo medico.</p>
     </section>
     <section class="topic">
-      <h2>Assistenza</h2>
+      <h2 id="topic-17">Assistenza</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,39 +103,40 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Bean Counter</a>
     <h1>帮助与支持</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>请说明设备型号、应用版本和遇到的问题。请勿发送个人信息、密码或银行卡号。</p></div><details class="help-jumps"><summary>帮助与支持 (14)</summary><a href="#topic-1">Android · 如何将计数器转到新手机？</a><a href="#topic-2">Android · 如何在主屏幕上计数？</a><a href="#topic-3">Android · 减少</a><a href="#topic-4">Android · 最近删除</a><a href="#topic-5">Android · Bean Counter Pro</a><a href="#topic-6">Android · 如何恢复购买？</a><a href="#topic-7">Android · 支持</a><a href="#topic-8">iOS · 减少</a><a href="#topic-9">iOS · 最近删除</a><a href="#topic-10">iOS · 从备份恢复</a><a href="#topic-11">iOS · 与 iCloud 同步</a><a href="#topic-12">iOS · Apple Watch App</a><a href="#topic-13">iOS · Bean Counter Pro</a><a href="#topic-14">iOS · 支持</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>如何将计数器转到新手机？</h2>
+      <h2 id="topic-1">如何将计数器转到新手机？</h2>
       <p>Android 设备之间不会自动同步。应用在本机保留最近 14 天的每日备份。要另存文件，请选择“设置”›“存储备份文件”。</p>
       <p>在新手机上选择“设置”›“从备份恢复”›“选择文件…”。也可以通过文件在 iPhone 和 Android 之间转移数据。清除旧手机前，请先核对计数。</p>
     </section>
     <section class="topic">
-      <h2>如何在主屏幕上计数？</h2>
+      <h2 id="topic-2">如何在主屏幕上计数？</h2>
       <p>在计数器菜单中选择“添加到主屏幕”。也可以在主屏幕上添加 Bean Counter 微件，或在快捷设置中添加计数图块。</p>
     </section>
     <section class="topic">
-      <h2>减少</h2>
+      <h2 id="topic-3">减少</h2>
       <p>向相反方向计数一步。</p>
     </section>
     <section class="topic">
-      <h2>最近删除</h2>
+      <h2 id="topic-4">最近删除</h2>
       <p>删除的计数器会在“设置 › 最近删除”中保留 30 天。</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-5">Bean Counter Pro</h2>
       <p>一次性购买，无需订阅。</p>
     </section>
     <section class="topic">
-      <h2>如何恢复购买？</h2>
+      <h2 id="topic-6">如何恢复购买？</h2>
       <p>在 Google Play 中切换到购买时使用的 Google 账号，然后回到应用，依次点按以下选项。</p>
       <p>设置 › 恢复购买</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-CN">如何向 Google Play 申请退款</a></p>
     </section>
     <section class="topic">
-      <h2>支持</h2>
+      <h2 id="topic-7">支持</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -131,23 +145,23 @@
     <summary>iPhone 和 iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>减少</h2>
+      <h2 id="topic-8">减少</h2>
       <p>向相反方向计数一步。</p>
     </section>
     <section class="topic">
-      <h2>最近删除</h2>
+      <h2 id="topic-9">最近删除</h2>
       <p>删除的计数器会在“设置 › 最近删除”中保留 30 天。</p>
     </section>
     <section class="topic">
-      <h2>从备份恢复</h2>
+      <h2 id="topic-10">从备份恢复</h2>
       <p>Bean Counter 还会每天在“文件”App 中保存一份备份，位于“Bean Counter › Backups”。恢复只会补上缺少的内容，绝不会删除任何数据。</p>
     </section>
     <section class="topic">
-      <h2>与 iCloud 同步</h2>
+      <h2 id="topic-11">与 iCloud 同步</h2>
       <p>请在“设置”App 中登录 iCloud 以进行同步。</p>
     </section>
     <section class="topic">
-      <h2>Apple Watch App</h2>
+      <h2 id="topic-12">Apple Watch App</h2>
       <p>抬腕即可计数，通过 iCloud 与手机保持同步。</p>
       <p>请在 Apple Watch 上登录 iCloud，并在手机上 Bean Counter 的设置中打开“与 iCloud 同步”。</p>
     </section>
@@ -156,11 +170,11 @@
       <p>从控制中心或操作按钮为计数器加一。</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-13">Bean Counter Pro</h2>
       <p>一次性购买，无需订阅。</p>
     </section>
     <section class="topic">
-      <h2>支持</h2>
+      <h2 id="topic-14">支持</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

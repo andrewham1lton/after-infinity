@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>帮助与支持</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>请说明设备型号、应用版本和遇到的问题。请勿发送个人信息、密码或银行卡号。</p></div><details class="help-jumps"><summary>帮助与支持 (15)</summary><a href="#topic-1">Android · 指尖放在摄像头上</a><a href="#topic-2">Android · 正在寻找脉搏</a><a href="#topic-3">Android · 免手持</a><a href="#topic-4">Android · 新练习</a><a href="#topic-5">Android · 历史记录</a><a href="#topic-6">Android · 如何恢复购买？</a><a href="#topic-7">Android · 管理或取消订阅</a><a href="#topic-8">Android · 支持</a><a href="#topic-9">iOS · 指尖放在摄像头上</a><a href="#topic-10">iOS · 正在寻找脉搏</a><a href="#topic-11">iOS · 免手持</a><a href="#topic-12">iOS · 新练习</a><a href="#topic-13">iOS · 历史记录</a><a href="#topic-14">iOS · 订阅项目</a><a href="#topic-15">iOS · 支持</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>指尖放在摄像头上</h2>
+      <h2 id="topic-1">指尖放在摄像头上</h2>
       <p>把指尖放在后置摄像头上，紧挨闪光灯。</p>
       <p>轻轻触碰。用力按压会把脉搏压没。</p>
       <p>如果相机被屏蔽，请检查 Android 设置中的相机权限。您还可以在不使用相机的情况下进行免提练习。</p>
     </section>
     <section class="topic">
-      <h2>正在寻找脉搏</h2>
+      <h2 id="topic-2">正在寻找脉搏</h2>
       <p>有些光漏进来了。让手指完全盖住摄像头。</p>
       <p>平稳的心跳不够，这次无法计分。把指尖放轻一些通常会有帮助。</p>
     </section>
     <section class="topic">
-      <h2>免手持</h2>
+      <h2 id="topic-3">免手持</h2>
       <p>无需放指尖。放下手机，愿意的话闭上眼睛，跟随轻柔的振动：每次开始吸气时一次，呼气时一次。</p>
     </section>
     <section class="topic">
-      <h2>新练习</h2>
+      <h2 id="topic-4">新练习</h2>
       <p>每次练习都会以这个节奏和时长开始。开始前仍可更改。</p>
     </section>
     <section class="topic">
-      <h2>历史记录</h2>
+      <h2 id="topic-5">历史记录</h2>
       <p>不足一分钟的练习不会保存到历史记录。</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down 用于放松和呼吸练习，不是医疗器械。</p>
     </section>
     <section class="topic">
-      <h2>如何恢复购买？</h2>
+      <h2 id="topic-6">如何恢复购买？</h2>
       <p>在 Google Play 中切换到购买时使用的 Google 账号，然后回到应用，依次点按以下选项。</p>
       <p>设置 › 恢复购买</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-CN">如何向 Google Play 申请退款</a></p>
     </section>
     <section class="topic">
-      <h2>管理或取消订阅</h2>
+      <h2 id="topic-7">管理或取消订阅</h2>
       <p>设置 › 管理订阅</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=zh-CN">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>支持</h2>
+      <h2 id="topic-8">支持</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone 和 iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>指尖放在摄像头上</h2>
+      <h2 id="topic-9">指尖放在摄像头上</h2>
       <p>把食指指腹放在闪光灯旁边上方的摄像头上。</p>
       <p>轻轻触碰。用力按压会把脉搏压没。</p>
       <p>轻轻放上效果最好。手放在舒服的地方即可。</p>
     </section>
     <section class="topic">
-      <h2>正在寻找脉搏</h2>
+      <h2 id="topic-10">正在寻找脉搏</h2>
       <p>有些光漏进来了。让手指完全盖住摄像头。</p>
       <p>平稳的心跳不够，这次无法计分。把指尖放轻一些通常会有帮助。</p>
     </section>
     <section class="topic">
-      <h2>免手持</h2>
+      <h2 id="topic-11">免手持</h2>
       <p>无需放指尖。放下手机，愿意的话闭上眼睛，跟随轻柔的振动：每次开始吸气时一次，呼气时一次。</p>
     </section>
     <section class="topic">
-      <h2>新练习</h2>
+      <h2 id="topic-12">新练习</h2>
       <p>每次练习都会以这个节奏和时长开始。开始前仍可更改。</p>
     </section>
     <section class="topic">
-      <h2>历史记录</h2>
+      <h2 id="topic-13">历史记录</h2>
       <p>不足一分钟的练习不会保存到历史记录。</p>
     </section>
     <section class="topic">
-      <h2>订阅项目</h2>
+      <h2 id="topic-14">订阅项目</h2>
       <p>可随时在“设置”App 中轻点你的姓名，然后前往“订阅”取消。</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down 用于放松和呼吸练习，不是医疗器械。</p>
     </section>
     <section class="topic">
-      <h2>支持</h2>
+      <h2 id="topic-15">支持</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

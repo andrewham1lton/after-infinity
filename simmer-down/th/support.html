@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>ความช่วยเหลือและการสนับสนุน</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ระบุอุปกรณ์ เวอร์ชันแอป และสิ่งที่เกิดขึ้น อย่าส่งข้อมูลส่วนตัว รหัสผ่าน หรือหมายเลขบัตร</p></div><details class="help-jumps"><summary>ความช่วยเหลือและการสนับสนุน (15)</summary><a href="#topic-1">Android · ปลายนิ้วบนกล้อง</a><a href="#topic-2">Android · กำลังหาชีพจรของคุณ</a><a href="#topic-3">Android · ไม่ต้องใช้มือ</a><a href="#topic-4">Android · เซสชันใหม่</a><a href="#topic-5">Android · ประวัติ</a><a href="#topic-6">Android · วิธีกู้คืนการซื้อ</a><a href="#topic-7">Android · จัดการหรือยกเลิกการสมัครใช้บริการ</a><a href="#topic-8">Android · ความช่วยเหลือ</a><a href="#topic-9">iOS · ปลายนิ้วบนกล้อง</a><a href="#topic-10">iOS · กำลังหาชีพจรของคุณ</a><a href="#topic-11">iOS · ไม่ต้องใช้มือ</a><a href="#topic-12">iOS · เซสชันใหม่</a><a href="#topic-13">iOS · ประวัติ</a><a href="#topic-14">iOS · การสมัครรับ</a><a href="#topic-15">iOS · ความช่วยเหลือ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ปลายนิ้วบนกล้อง</h2>
+      <h2 id="topic-1">ปลายนิ้วบนกล้อง</h2>
       <p>วางปลายนิ้วบนกล้องหลัง ข้างไฟ</p>
       <p>แตะเบาๆ การกดแรงจะทำให้จับชีพจรไม่ได้</p>
       <p>หากกล้องถูกบล็อก ให้ตรวจสอบสิทธิ์ของกล้องในการตั้งค่า Android คุณยังสามารถฝึกแบบแฮนด์ฟรีได้โดยไม่ต้องใช้กล้อง</p>
     </section>
     <section class="topic">
-      <h2>กำลังหาชีพจรของคุณ</h2>
+      <h2 id="topic-2">กำลังหาชีพจรของคุณ</h2>
       <p>มีแสงลอดเข้ามานิดหน่อย ให้นิ้วปิดกล้องให้มิด</p>
       <p>จังหวะที่คงที่ไม่พอสำหรับให้คะแนนครั้งนี้ การวางปลายนิ้วให้เบาลงมักช่วยได้</p>
     </section>
     <section class="topic">
-      <h2>ไม่ต้องใช้มือ</h2>
+      <h2 id="topic-3">ไม่ต้องใช้มือ</h2>
       <p>ไม่ต้องวางปลายนิ้ว วางโทรศัพท์ลง หลับตาถ้าคุณต้องการ แล้วทำตามการแตะเบาๆ หนึ่งครั้งเมื่อเริ่มหายใจเข้า และอีกครั้งเมื่อหายใจออก</p>
     </section>
     <section class="topic">
-      <h2>เซสชันใหม่</h2>
+      <h2 id="topic-4">เซสชันใหม่</h2>
       <p>ทุกเซสชันจะเริ่มด้วยจังหวะและความยาวนี้ คุณยังเปลี่ยนได้ทั้งสองอย่างก่อนเริ่ม</p>
     </section>
     <section class="topic">
-      <h2>ประวัติ</h2>
+      <h2 id="topic-5">ประวัติ</h2>
       <p>เซสชันที่สั้นกว่าหนึ่งนาทีจะไม่ถูกเก็บในประวัติ</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down มีไว้สำหรับการผ่อนคลายและฝึกหายใจ ไม่ใช่อุปกรณ์การแพทย์</p>
     </section>
     <section class="topic">
-      <h2>วิธีกู้คืนการซื้อ</h2>
+      <h2 id="topic-6">วิธีกู้คืนการซื้อ</h2>
       <p>ใน Google Play ให้เลือกบัญชี Google ที่ใช้ซื้อ แล้วกลับไปที่แอปและแตะตามลำดับนี้</p>
       <p>การตั้งค่า › กู้คืนการซื้อ</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=th">วิธีขอเงินคืนจาก Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>จัดการหรือยกเลิกการสมัครใช้บริการ</h2>
+      <h2 id="topic-7">จัดการหรือยกเลิกการสมัครใช้บริการ</h2>
       <p>การตั้งค่า › จัดการการสมัครรับ</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=th">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ความช่วยเหลือ</h2>
+      <h2 id="topic-8">ความช่วยเหลือ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone และ iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ปลายนิ้วบนกล้อง</h2>
+      <h2 id="topic-9">ปลายนิ้วบนกล้อง</h2>
       <p>วางปลายนิ้วชี้บนกล้องตัวบน ข้างไฟ</p>
       <p>แตะเบาๆ การกดแรงจะทำให้จับชีพจรไม่ได้</p>
       <p>แตะเบาๆ ได้ผลดีที่สุด วางมือไว้ตรงไหนก็ได้ที่สบาย</p>
     </section>
     <section class="topic">
-      <h2>กำลังหาชีพจรของคุณ</h2>
+      <h2 id="topic-10">กำลังหาชีพจรของคุณ</h2>
       <p>มีแสงลอดเข้ามานิดหน่อย ให้นิ้วปิดกล้องให้มิด</p>
       <p>จังหวะที่คงที่ไม่พอสำหรับให้คะแนนครั้งนี้ การวางปลายนิ้วให้เบาลงมักช่วยได้</p>
     </section>
     <section class="topic">
-      <h2>ไม่ต้องใช้มือ</h2>
+      <h2 id="topic-11">ไม่ต้องใช้มือ</h2>
       <p>ไม่ต้องวางปลายนิ้ว วางโทรศัพท์ลง หลับตาถ้าคุณต้องการ แล้วทำตามการแตะเบาๆ หนึ่งครั้งเมื่อเริ่มหายใจเข้า และอีกครั้งเมื่อหายใจออก</p>
     </section>
     <section class="topic">
-      <h2>เซสชันใหม่</h2>
+      <h2 id="topic-12">เซสชันใหม่</h2>
       <p>ทุกเซสชันจะเริ่มด้วยจังหวะและความยาวนี้ คุณยังเปลี่ยนได้ทั้งสองอย่างก่อนเริ่ม</p>
     </section>
     <section class="topic">
-      <h2>ประวัติ</h2>
+      <h2 id="topic-13">ประวัติ</h2>
       <p>เซสชันที่สั้นกว่าหนึ่งนาทีจะไม่ถูกเก็บในประวัติ</p>
     </section>
     <section class="topic">
-      <h2>การสมัครรับ</h2>
+      <h2 id="topic-14">การสมัครรับ</h2>
       <p>ยกเลิกได้ทุกเมื่อในแอปการตั้งค่า ใต้ชื่อของคุณ แล้วไปที่การสมัครรับ</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down มีไว้สำหรับการผ่อนคลายและฝึกหายใจ ไม่ใช่อุปกรณ์การแพทย์</p>
     </section>
     <section class="topic">
-      <h2>ความช่วยเหลือ</h2>
+      <h2 id="topic-15">ความช่วยเหลือ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

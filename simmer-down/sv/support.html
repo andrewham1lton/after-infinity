@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Support</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Ange enhet, appversion och vad som hände. Skicka inte personuppgifter, lösenord eller kortnummer.</p></div><details class="help-jumps"><summary>Support (15)</summary><a href="#topic-1">Android · En fingertopp på kameran</a><a href="#topic-2">Android · Letar efter din puls</a><a href="#topic-3">Android · Handsfree</a><a href="#topic-4">Android · Nya sessioner</a><a href="#topic-5">Android · Historik</a><a href="#topic-6">Android · Hur återställer jag mitt köp?</a><a href="#topic-7">Android · Hantera eller avsluta prenumerationer</a><a href="#topic-8">Android · Support</a><a href="#topic-9">iOS · En fingertopp på kameran</a><a href="#topic-10">iOS · Letar efter din puls</a><a href="#topic-11">iOS · Handsfree</a><a href="#topic-12">iOS · Nya sessioner</a><a href="#topic-13">iOS · Historik</a><a href="#topic-14">iOS · Prenumeration</a><a href="#topic-15">iOS · Support</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>En fingertopp på kameran</h2>
+      <h2 id="topic-1">En fingertopp på kameran</h2>
       <p>Vila en fingertopp över den bakre kameran, bredvid lampan.</p>
       <p>Tryck lätt. Hårt tryck pressar bort pulsen.</p>
       <p>Om kameran är blockerad kontrollerar du kamerabehörigheten i Android-inställningarna. Du kan också träna handsfree utan att använda kameran.</p>
     </section>
     <section class="topic">
-      <h2>Letar efter din puls</h2>
+      <h2 id="topic-2">Letar efter din puls</h2>
       <p>Lite ljus kommer in. Låt fingret täcka kameran helt.</p>
       <p>Det fanns inte tillräckligt med stabila slag för att ge den här sessionen poäng. En lättare fingertopp hjälper ofta.</p>
     </section>
     <section class="topic">
-      <h2>Handsfree</h2>
+      <h2 id="topic-3">Handsfree</h2>
       <p>Ingen fingertopp behövs. Lägg ner din telefon, blunda om du vill och följ de mjuka trycken: ett när varje inandning börjar och ett när du andas ut.</p>
     </section>
     <section class="topic">
-      <h2>Nya sessioner</h2>
+      <h2 id="topic-4">Nya sessioner</h2>
       <p>Varje session börjar med det här tempot och den här längden. Du kan fortfarande ändra båda innan du börjar.</p>
     </section>
     <section class="topic">
-      <h2>Historik</h2>
+      <h2 id="topic-5">Historik</h2>
       <p>Sessioner under en minut sparas inte i Historik.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down är till för avslappning och andningsövningar. Det är inte en medicinteknisk produkt.</p>
     </section>
     <section class="topic">
-      <h2>Hur återställer jag mitt köp?</h2>
+      <h2 id="topic-6">Hur återställer jag mitt köp?</h2>
       <p>Välj det Google-konto som används för köpet i Google Play. Gå tillbaka till appen och följ dessa steg.</p>
       <p>Inställningar › Återställ köp</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=sv">Begär en återbetalning på Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Hantera eller avsluta prenumerationer</h2>
+      <h2 id="topic-7">Hantera eller avsluta prenumerationer</h2>
       <p>Inställningar › Hantera prenumeration</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=sv">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-8">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>En fingertopp på kameran</h2>
+      <h2 id="topic-9">En fingertopp på kameran</h2>
       <p>Vila pekfingertoppen över den översta kameran, bredvid lampan.</p>
       <p>Tryck lätt. Hårt tryck pressar bort pulsen.</p>
       <p>En lätt beröring fungerar bäst. Vila handen där det känns bekvämt.</p>
     </section>
     <section class="topic">
-      <h2>Letar efter din puls</h2>
+      <h2 id="topic-10">Letar efter din puls</h2>
       <p>Lite ljus kommer in. Låt fingret täcka kameran helt.</p>
       <p>Det fanns inte tillräckligt med stabila slag för att ge den här sessionen poäng. En lättare fingertopp hjälper ofta.</p>
     </section>
     <section class="topic">
-      <h2>Handsfree</h2>
+      <h2 id="topic-11">Handsfree</h2>
       <p>Ingen fingertopp behövs. Lägg ner din telefon, blunda om du vill och följ de mjuka trycken: ett när varje inandning börjar och ett när du andas ut.</p>
     </section>
     <section class="topic">
-      <h2>Nya sessioner</h2>
+      <h2 id="topic-12">Nya sessioner</h2>
       <p>Varje session börjar med det här tempot och den här längden. Du kan fortfarande ändra båda innan du börjar.</p>
     </section>
     <section class="topic">
-      <h2>Historik</h2>
+      <h2 id="topic-13">Historik</h2>
       <p>Sessioner under en minut sparas inte i Historik.</p>
     </section>
     <section class="topic">
-      <h2>Prenumeration</h2>
+      <h2 id="topic-14">Prenumeration</h2>
       <p>Säg upp när du vill i appen Inställningar, under ditt namn och sedan Prenumerationer.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down är till för avslappning och andningsövningar. Det är inte en medicinteknisk produkt.</p>
     </section>
     <section class="topic">
-      <h2>Support</h2>
+      <h2 id="topic-15">Support</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

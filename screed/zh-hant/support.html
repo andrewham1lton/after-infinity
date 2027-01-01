@@ -77,6 +77,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -88,49 +101,50 @@
     <a class="app-link" href="./"><img src="https://afterinfinityapps.com/screed/play/icon.png" alt="" width="52" height="52">SlabFinch</a>
     <h1>說明與支援</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>請說明裝置型號、App 版本和遇到的問題。請勿傳送個人資料、密碼或信用卡號。</p></div><details class="help-jumps"><summary>說明與支援 (10)</summary><a href="#topic-1">Android</a><a href="#topic-2">換手機時如何移轉資料？</a><a href="#topic-3">SlabFinch 2.0 的 Google Drive 同步功能</a><a href="#topic-4">計算</a><a href="#topic-5">最近的結果</a><a href="#topic-6">工程</a><a href="#topic-7">價目</a><a href="#topic-8">如何回復購買項目？</a><a href="#topic-9">管理或取消訂閱</a><a href="#topic-10">聯絡我們</a></details>
 
   <section id="android">
-    <h2>Android</h2>
+    <h2 id="topic-1">Android</h2>
     <div class="topics">
     <section class="topic">
-      <h2>換手機時如何移轉資料？</h2>
+      <h2 id="topic-2">換手機時如何移轉資料？</h2>
       <p>Screed 1.1 沒有同步功能。請在設定 Android 新手機時移轉應用程式資料，或還原包含此應用程式的裝置備份。清除舊手機之前，請先在新手機上確認工程資料。</p>
     </section>
     <section class="topic">
-      <h2>SlabFinch 2.0 的 Google Drive 同步功能</h2>
+      <h2 id="topic-3">SlabFinch 2.0 的 Google Drive 同步功能</h2>
       <p>請在兩部裝置上使用相同的 Google Drive 帳戶，並在「已儲存的結果」開啟同步。請用書籤儲存計算結果，最近的結果不會自動同步。開啟同步會將本機清單傳送至所選帳戶。</p>
       <p>Pro 版可在「工程」另外開啟同步，只儲存你選擇的版本。價目表、報價單存檔和商家資料會保留在裝置上。開啟副本後請核對價格。</p>
     </section>
     <section class="topic">
-      <h2>計算</h2>
+      <h2 id="topic-4">計算</h2>
       <p>結果為估算值，並列出預留的損耗量。訂購前請再確認尺寸。</p>
     </section>
     <section class="topic">
-      <h2>最近的結果</h2>
+      <h2 id="topic-5">最近的結果</h2>
       <p>最近 10 筆結果免費保留。點一下即可在對應的計算器中打開。</p>
     </section>
     <section class="topic">
-      <h2>工程</h2>
+      <h2 id="topic-6">工程</h2>
       <p>儲存計算器的結果，或在這裡新增工程再加入材料。</p>
       <p>工程也能當範本：打開一個工程，選擇「用此工程建立新報價單」。</p>
     </section>
     <section class="topic">
-      <h2>價目</h2>
+      <h2 id="topic-7">價目</h2>
       <p>價格取自你的價目表。改一項，所有工程都會跟著更新。</p>
     </section>
     <section class="topic">
-      <h2>如何回復購買項目？</h2>
+      <h2 id="topic-8">如何回復購買項目？</h2>
       <p>在 Google Play 切換至購買時使用的 Google 帳戶，然後回到應用程式，依序輕觸以下選項。</p>
       <p>設定 › 回復購買項目</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=zh-TW">如何向 Google Play 申請退款</a></p>
     </section>
     <section class="topic">
-      <h2>管理或取消訂閱</h2>
+      <h2 id="topic-9">管理或取消訂閱</h2>
       <p>設定 › 管理訂閱</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=zh-TW">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>聯絡我們</h2>
+      <h2 id="topic-10">聯絡我們</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

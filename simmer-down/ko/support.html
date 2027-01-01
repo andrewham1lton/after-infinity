@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,30 +148,31 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>도움말 및 지원</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>기기 모델, 앱 버전과 발생한 문제를 알려 주세요. 개인정보, 비밀번호, 카드 번호는 보내지 마세요.</p></div><details class="help-jumps"><summary>도움말 및 지원 (15)</summary><a href="#topic-1">Android · 카메라에 손가락 끝을</a><a href="#topic-2">Android · 맥박 찾는 중</a><a href="#topic-3">Android · 핸즈프리</a><a href="#topic-4">Android · 새 세션</a><a href="#topic-5">Android · 기록</a><a href="#topic-6">Android · 구매를 복원하려면 어떻게 하나요?</a><a href="#topic-7">Android · 정기 결제 관리 또는 취소</a><a href="#topic-8">Android · 지원</a><a href="#topic-9">iOS · 카메라에 손가락 끝을</a><a href="#topic-10">iOS · 맥박 찾는 중</a><a href="#topic-11">iOS · 핸즈프리</a><a href="#topic-12">iOS · 새 세션</a><a href="#topic-13">iOS · 기록</a><a href="#topic-14">iOS · 구독</a><a href="#topic-15">iOS · 지원</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>카메라에 손가락 끝을</h2>
+      <h2 id="topic-1">카메라에 손가락 끝을</h2>
       <p>플래시와 가장 가까운 후면 카메라 렌즈를 손가락 끝으로 플래시와 함께 가볍게 덮으세요. 너무 뜨거우면 손가락을 떼고 잠시 쉬세요.</p>
       <p>카메라가 작동하지 않으면 Android 설정에서 Simmer Down의 카메라 권한을 확인하세요. 핸즈프리 모드에서는 카메라 없이 호흡을 연습할 수 있습니다.</p>
     </section>
     <section class="topic">
-      <h2>맥박 찾는 중</h2>
+      <h2 id="topic-2">맥박 찾는 중</h2>
       <p>빛이 조금 새어 들어와요. 손가락으로 카메라를 완전히 덮어 주세요.</p>
       <p>안정된 박동이 부족해서 이번 세션은 점수를 매기지 못했어요. 손가락을 더 가볍게 대면 도움이 되는 경우가 많아요.</p>
     </section>
     <section class="topic">
-      <h2>핸즈프리</h2>
+      <h2 id="topic-3">핸즈프리</h2>
       <p>손가락이 필요 없어요. 휴대전화를 내려놓고, 원하면 눈을 감고, 부드러운 진동을 따라가세요. 들숨이 시작될 때 한 번, 내쉴 때 한 번이에요.</p>
     </section>
     <section class="topic">
-      <h2>새 세션</h2>
+      <h2 id="topic-4">새 세션</h2>
       <p>모든 세션이 이 속도와 길이로 시작돼요. 시작하기 전에 둘 다 바꿀 수 있어요.</p>
     </section>
     <section class="topic">
-      <h2>기록</h2>
+      <h2 id="topic-5">기록</h2>
       <p>1분 미만의 세션은 기록에 저장되지 않아요.</p>
     </section>
     <section class="topic plain">
@@ -168,18 +182,18 @@
       <p>Simmer Down은 휴식과 호흡 연습을 위한 앱이며, 의료기기가 아닙니다.</p>
     </section>
     <section class="topic">
-      <h2>구매를 복원하려면 어떻게 하나요?</h2>
+      <h2 id="topic-6">구매를 복원하려면 어떻게 하나요?</h2>
       <p>Google Play에서 구매할 때 사용한 Google 계정을 선택하세요. 앱으로 돌아가 다음 순서대로 누르세요.</p>
       <p>설정 › 구입 항목 복원</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ko">Google Play 환불 요청 방법</a></p>
     </section>
     <section class="topic">
-      <h2>정기 결제 관리 또는 취소</h2>
+      <h2 id="topic-7">정기 결제 관리 또는 취소</h2>
       <p>설정 › 구독 관리</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ko">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>지원</h2>
+      <h2 id="topic-8">지원</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -188,30 +202,30 @@
     <summary>iPhone 및 iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>카메라에 손가락 끝을</h2>
+      <h2 id="topic-9">카메라에 손가락 끝을</h2>
       <p>검지 끝 볼록한 부분을 플래시 옆 위쪽 카메라에 올려 두세요.</p>
       <p>가볍게 대세요. 세게 누르면 맥박이 눌려서 잘 잡히지 않아요.</p>
       <p>가볍게 대는 게 가장 좋아요. 손은 편한 곳에 두세요.</p>
     </section>
     <section class="topic">
-      <h2>맥박 찾는 중</h2>
+      <h2 id="topic-10">맥박 찾는 중</h2>
       <p>빛이 조금 새어 들어와요. 손가락으로 카메라를 완전히 덮어 주세요.</p>
       <p>안정된 박동이 부족해서 이번 세션은 점수를 매기지 못했어요. 손가락을 더 가볍게 대면 도움이 되는 경우가 많아요.</p>
     </section>
     <section class="topic">
-      <h2>핸즈프리</h2>
+      <h2 id="topic-11">핸즈프리</h2>
       <p>손가락이 필요 없어요. 휴대전화를 내려놓고, 원하면 눈을 감고, 부드러운 진동을 따라가세요. 들숨이 시작될 때 한 번, 내쉴 때 한 번이에요.</p>
     </section>
     <section class="topic">
-      <h2>새 세션</h2>
+      <h2 id="topic-12">새 세션</h2>
       <p>모든 세션이 이 속도와 길이로 시작돼요. 시작하기 전에 둘 다 바꿀 수 있어요.</p>
     </section>
     <section class="topic">
-      <h2>기록</h2>
+      <h2 id="topic-13">기록</h2>
       <p>1분 미만의 세션은 기록에 저장되지 않아요.</p>
     </section>
     <section class="topic">
-      <h2>구독</h2>
+      <h2 id="topic-14">구독</h2>
       <p>설정 앱에서 이름을 탭한 다음 구독으로 들어가 언제든지 취소할 수 있어요.</p>
     </section>
     <section class="topic plain">
@@ -221,7 +235,7 @@
       <p>Simmer Down은 휴식과 호흡 연습을 위한 앱이며, 의료기기가 아닙니다.</p>
     </section>
     <section class="topic">
-      <h2>지원</h2>
+      <h2 id="topic-15">지원</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

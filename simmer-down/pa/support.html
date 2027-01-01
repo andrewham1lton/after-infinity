@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>ਸਹਾਇਤਾ</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ਆਪਣੇ ਡਿਵਾਈਸ, ਐਪ ਦੇ ਵਰਜ਼ਨ ਅਤੇ ਕੀ ਹੋਇਆ ਬਾਰੇ ਦੱਸੋ। ਨਿੱਜੀ ਜਾਣਕਾਰੀ, ਪਾਸਵਰਡ ਜਾਂ ਕਾਰਡ ਨੰਬਰ ਨਾ ਭੇਜੋ।</p></div><details class="help-jumps"><summary>ਸਹਾਇਤਾ (15)</summary><a href="#topic-1">Android · ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</a><a href="#topic-2">Android · ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</a><a href="#topic-3">Android · ਹੈਂਡਸ-ਫ੍ਰੀ</a><a href="#topic-4">Android · ਨਵੇਂ ਸੈਸ਼ਨ</a><a href="#topic-5">Android · ਇਤਿਹਾਸ</a><a href="#topic-6">Android · ਮੈਂ ਆਪਣੀ ਖਰੀਦ ਨੂੰ ਕਿਵੇਂ ਬਹਾਲ ਕਰਾਂ?</a><a href="#topic-7">Android · ਗਾਹਕੀਆਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ ਜਾਂ ਰੱਦ ਕਰੋ</a><a href="#topic-8">Android · ਸਹਾਇਤਾ</a><a href="#topic-9">iOS · ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</a><a href="#topic-10">iOS · ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</a><a href="#topic-11">iOS · ਹੈਂਡਸ-ਫ੍ਰੀ</a><a href="#topic-12">iOS · ਨਵੇਂ ਸੈਸ਼ਨ</a><a href="#topic-13">iOS · ਇਤਿਹਾਸ</a><a href="#topic-14">iOS · ਸਬਸਕ੍ਰਿਪਸ਼ਨ</a><a href="#topic-15">iOS · ਸਹਾਇਤਾ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</h2>
+      <h2 id="topic-1">ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</h2>
       <p>ਲਾਈਟ ਦੇ ਕੋਲ, ਪਿਛਲੇ ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ ਟਿਕਾਓ।</p>
       <p>ਹਲਕਾ ਜਿਹਾ ਛੋਹੋ। ਜ਼ੋਰ ਨਾਲ ਦਬਾਉਣ ਨਾਲ ਨਬਜ਼ ਦੱਬ ਜਾਂਦੀ ਹੈ।</p>
       <p>ਜੇਕਰ ਕੈਮਰਾ ਬਲੌਕ ਹੈ, ਤਾਂ Android ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕੈਮਰੇ ਦੀ ਇਜਾਜ਼ਤ ਦੀ ਜਾਂਚ ਕਰੋ। ਤੁਸੀਂ ਕੈਮਰੇ ਦੀ ਵਰਤੋਂ ਕੀਤੇ ਬਿਨਾਂ ਹੈਂਡਸ-ਫ੍ਰੀ ਅਭਿਆਸ ਵੀ ਕਰ ਸਕਦੇ ਹੋ।</p>
     </section>
     <section class="topic">
-      <h2>ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</h2>
+      <h2 id="topic-2">ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</h2>
       <p>ਥੋੜ੍ਹੀ ਰੌਸ਼ਨੀ ਅੰਦਰ ਆ ਰਹੀ ਹੈ। ਉਂਗਲ ਨਾਲ ਕੈਮਰੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਢੱਕੋ।</p>
       <p>ਇਸਨੂੰ ਸਕੋਰ ਕਰਨ ਲਈ ਕਾਫ਼ੀ ਸਥਿਰ ਧੜਕਣਾਂ ਨਹੀਂ ਸਨ। ਉਂਗਲ ਨੂੰ ਹਲਕਾ ਰੱਖਣ ਨਾਲ ਅਕਸਰ ਮਦਦ ਮਿਲਦੀ ਹੈ।</p>
     </section>
     <section class="topic">
-      <h2>ਹੈਂਡਸ-ਫ੍ਰੀ</h2>
+      <h2 id="topic-3">ਹੈਂਡਸ-ਫ੍ਰੀ</h2>
       <p>ਉਂਗਲ ਰੱਖਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਆਪਣਾ ਫ਼ੋਨ ਹੇਠਾਂ ਰੱਖੋ, ਚਾਹੋ ਤਾਂ ਅੱਖਾਂ ਬੰਦ ਕਰ ਲਓ, ਅਤੇ ਹਲਕੀਆਂ ਥਪਕੀਆਂ ਦੇ ਨਾਲ ਚੱਲੋ: ਇੱਕ ਜਦੋਂ ਹਰ ਸਾਹ ਅੰਦਰ ਲੈਣਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਇੱਕ ਜਦੋਂ ਤੁਸੀਂ ਸਾਹ ਛੱਡਦੇ ਹੋ।</p>
     </section>
     <section class="topic">
-      <h2>ਨਵੇਂ ਸੈਸ਼ਨ</h2>
+      <h2 id="topic-4">ਨਵੇਂ ਸੈਸ਼ਨ</h2>
       <p>ਹਰ ਸੈਸ਼ਨ ਇਸੇ ਰਫ਼ਤਾਰ ਅਤੇ ਲੰਬਾਈ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਫਿਰ ਵੀ ਕਿਸੇ ਨੂੰ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।</p>
     </section>
     <section class="topic">
-      <h2>ਇਤਿਹਾਸ</h2>
+      <h2 id="topic-5">ਇਤਿਹਾਸ</h2>
       <p>ਇੱਕ ਮਿੰਟ ਤੋਂ ਛੋਟੇ ਸੈਸ਼ਨ ਇਤਿਹਾਸ ਵਿੱਚ ਨਹੀਂ ਰੱਖੇ ਜਾਂਦੇ।</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down ਆਰਾਮ ਅਤੇ ਸਾਹ ਦੇ ਅਭਿਆਸ ਲਈ ਹੈ। ਇਹ ਡਾਕਟਰੀ ਉਪਕਰਣ ਨਹੀਂ ਹੈ।</p>
     </section>
     <section class="topic">
-      <h2>ਮੈਂ ਆਪਣੀ ਖਰੀਦ ਨੂੰ ਕਿਵੇਂ ਬਹਾਲ ਕਰਾਂ?</h2>
+      <h2 id="topic-6">ਮੈਂ ਆਪਣੀ ਖਰੀਦ ਨੂੰ ਕਿਵੇਂ ਬਹਾਲ ਕਰਾਂ?</h2>
       <p>Google Play ਵਿੱਚ ਖਰੀਦਦਾਰੀ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ Google ਖਾਤਾ ਚੁਣੋ। ਐਪ 'ਤੇ ਵਾਪਸ ਜਾਓ ਅਤੇ ਇਹਨਾਂ ਕਦਮਾਂ ਦੀ ਪਾਲਣਾ ਕਰੋ।</p>
       <p>ਸੈਟਿੰਗਾਂ › ਖਰੀਦਾਂ ਰੀਸਟੋਰ ਕਰੋ</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pa">Google Play 'ਤੇ ਭੁਗਤਾਨ-ਵਾਪਸੀ ਦੀ ਬੇਨਤੀ ਕਰੋ</a></p>
     </section>
     <section class="topic">
-      <h2>ਗਾਹਕੀਆਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ ਜਾਂ ਰੱਦ ਕਰੋ</h2>
+      <h2 id="topic-7">ਗਾਹਕੀਆਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ ਜਾਂ ਰੱਦ ਕਰੋ</h2>
       <p>ਸੈਟਿੰਗਾਂ › ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pa">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ਸਹਾਇਤਾ</h2>
+      <h2 id="topic-8">ਸਹਾਇਤਾ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</h2>
+      <h2 id="topic-9">ਕੈਮਰੇ 'ਤੇ ਉਂਗਲ ਦਾ ਪੋਟਾ</h2>
       <p>ਤਰਜਨੀ ਉਂਗਲ ਦਾ ਪੋਟਾ ਲਾਈਟ ਦੇ ਕੋਲ ਵਾਲੇ ਉੱਪਰਲੇ ਕੈਮਰੇ 'ਤੇ ਟਿਕਾਓ।</p>
       <p>ਹਲਕਾ ਜਿਹਾ ਛੋਹੋ। ਜ਼ੋਰ ਨਾਲ ਦਬਾਉਣ ਨਾਲ ਨਬਜ਼ ਦੱਬ ਜਾਂਦੀ ਹੈ।</p>
       <p>ਹਲਕਾ ਜਿਹਾ ਛੋਹਣਾ ਸਭ ਤੋਂ ਵਧੀਆ ਹੈ। ਆਪਣਾ ਹੱਥ ਜਿੱਥੇ ਆਰਾਮਦਾਇਕ ਲੱਗੇ, ਉੱਥੇ ਟਿਕਾਓ।</p>
     </section>
     <section class="topic">
-      <h2>ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</h2>
+      <h2 id="topic-10">ਤੁਹਾਡੀ ਨਬਜ਼ ਲੱਭ ਰਹੇ ਹਾਂ</h2>
       <p>ਥੋੜ੍ਹੀ ਰੌਸ਼ਨੀ ਅੰਦਰ ਆ ਰਹੀ ਹੈ। ਉਂਗਲ ਨਾਲ ਕੈਮਰੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਢੱਕੋ।</p>
       <p>ਇਸਨੂੰ ਸਕੋਰ ਕਰਨ ਲਈ ਕਾਫ਼ੀ ਸਥਿਰ ਧੜਕਣਾਂ ਨਹੀਂ ਸਨ। ਉਂਗਲ ਨੂੰ ਹਲਕਾ ਰੱਖਣ ਨਾਲ ਅਕਸਰ ਮਦਦ ਮਿਲਦੀ ਹੈ।</p>
     </section>
     <section class="topic">
-      <h2>ਹੈਂਡਸ-ਫ੍ਰੀ</h2>
+      <h2 id="topic-11">ਹੈਂਡਸ-ਫ੍ਰੀ</h2>
       <p>ਉਂਗਲ ਰੱਖਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਆਪਣਾ ਫ਼ੋਨ ਹੇਠਾਂ ਰੱਖੋ, ਚਾਹੋ ਤਾਂ ਅੱਖਾਂ ਬੰਦ ਕਰ ਲਓ, ਅਤੇ ਹਲਕੀਆਂ ਥਪਕੀਆਂ ਦੇ ਨਾਲ ਚੱਲੋ: ਇੱਕ ਜਦੋਂ ਹਰ ਸਾਹ ਅੰਦਰ ਲੈਣਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਇੱਕ ਜਦੋਂ ਤੁਸੀਂ ਸਾਹ ਛੱਡਦੇ ਹੋ।</p>
     </section>
     <section class="topic">
-      <h2>ਨਵੇਂ ਸੈਸ਼ਨ</h2>
+      <h2 id="topic-12">ਨਵੇਂ ਸੈਸ਼ਨ</h2>
       <p>ਹਰ ਸੈਸ਼ਨ ਇਸੇ ਰਫ਼ਤਾਰ ਅਤੇ ਲੰਬਾਈ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਫਿਰ ਵੀ ਕਿਸੇ ਨੂੰ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।</p>
     </section>
     <section class="topic">
-      <h2>ਇਤਿਹਾਸ</h2>
+      <h2 id="topic-13">ਇਤਿਹਾਸ</h2>
       <p>ਇੱਕ ਮਿੰਟ ਤੋਂ ਛੋਟੇ ਸੈਸ਼ਨ ਇਤਿਹਾਸ ਵਿੱਚ ਨਹੀਂ ਰੱਖੇ ਜਾਂਦੇ।</p>
     </section>
     <section class="topic">
-      <h2>ਸਬਸਕ੍ਰਿਪਸ਼ਨ</h2>
+      <h2 id="topic-14">ਸਬਸਕ੍ਰਿਪਸ਼ਨ</h2>
       <p>ਸੈਟਿੰਗਾਂ ਐਪ ਵਿੱਚ, ਆਪਣੇ ਨਾਮ ਹੇਠਾਂ, ਫਿਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨਾਂ ਵਿੱਚ ਜਾ ਕੇ ਕਦੇ ਵੀ ਰੱਦ ਕਰੋ।</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down ਆਰਾਮ ਅਤੇ ਸਾਹ ਦੇ ਅਭਿਆਸ ਲਈ ਹੈ। ਇਹ ਡਾਕਟਰੀ ਉਪਕਰਣ ਨਹੀਂ ਹੈ।</p>
     </section>
     <section class="topic">
-      <h2>ਸਹਾਇਤਾ</h2>
+      <h2 id="topic-15">ਸਹਾਇਤਾ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

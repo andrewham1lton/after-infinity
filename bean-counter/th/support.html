@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,39 +103,40 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Bean Counter</a>
     <h1>ความช่วยเหลือและการสนับสนุน</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ระบุอุปกรณ์ เวอร์ชันแอป และสิ่งที่เกิดขึ้น อย่าส่งข้อมูลส่วนตัว รหัสผ่าน หรือหมายเลขบัตร</p></div><details class="help-jumps"><summary>ความช่วยเหลือและการสนับสนุน (14)</summary><a href="#topic-1">Android · ย้ายตัวนับไปยังเครื่องใหม่</a><a href="#topic-2">Android · นับจากหน้าจอหลัก</a><a href="#topic-3">Android · ลด</a><a href="#topic-4">Android · ที่ลบล่าสุด</a><a href="#topic-5">Android · Bean Counter Pro</a><a href="#topic-6">Android · วิธีกู้คืนการซื้อ</a><a href="#topic-7">Android · ความช่วยเหลือ</a><a href="#topic-8">iOS · ลด</a><a href="#topic-9">iOS · ที่ลบล่าสุด</a><a href="#topic-10">iOS · กู้คืนจากข้อมูลสำรอง</a><a href="#topic-11">iOS · ซิงค์กับ iCloud</a><a href="#topic-12">iOS · แอป Apple Watch</a><a href="#topic-13">iOS · Bean Counter Pro</a><a href="#topic-14">iOS · ความช่วยเหลือ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ย้ายตัวนับไปยังเครื่องใหม่</h2>
+      <h2 id="topic-1">ย้ายตัวนับไปยังเครื่องใหม่</h2>
       <p>Android ไม่ซิงค์ตัวนับระหว่างเครื่องโดยอัตโนมัติ แอปเก็บข้อมูลสำรองรายวันไว้ในเครื่องย้อนหลัง 14 วัน หากต้องการแยกเก็บเป็นไฟล์ ให้เลือก การตั้งค่า › บันทึกไฟล์ข้อมูลสำรอง</p>
       <p>ในเครื่องใหม่ เลือก การตั้งค่า › กู้คืนจากข้อมูลสำรอง › เลือกไฟล์… ไฟล์นี้ใช้ย้ายข้อมูลระหว่าง Android กับ iPhone ได้ ตรวจสอบยอดนับก่อนลบข้อมูลในเครื่องเดิม</p>
     </section>
     <section class="topic">
-      <h2>นับจากหน้าจอหลัก</h2>
+      <h2 id="topic-2">นับจากหน้าจอหลัก</h2>
       <p>เลือก “เพิ่มลงในหน้าจอหลัก” ในเมนูตัวนับ หรือเพิ่มวิดเจ็ต Bean Counter ลงในหน้าจอหลัก หรือเพิ่มไทล์นับในการตั้งค่าด่วน</p>
     </section>
     <section class="topic">
-      <h2>ลด</h2>
+      <h2 id="topic-3">ลด</h2>
       <p>นับหนึ่งขั้นในทิศทางตรงกันข้าม</p>
     </section>
     <section class="topic">
-      <h2>ที่ลบล่าสุด</h2>
+      <h2 id="topic-4">ที่ลบล่าสุด</h2>
       <p>ตัวนับที่ลบจะอยู่ใน การตั้งค่า › ที่ลบล่าสุด เป็นเวลา 30 วัน</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-5">Bean Counter Pro</h2>
       <p>ซื้อครั้ง⁠เดียว ไม่มีการสมัครสมาชิก</p>
     </section>
     <section class="topic">
-      <h2>วิธีกู้คืนการซื้อ</h2>
+      <h2 id="topic-6">วิธีกู้คืนการซื้อ</h2>
       <p>ใน Google Play ให้เลือกบัญชี Google ที่ใช้ซื้อ แล้วกลับไปที่แอปและแตะตามลำดับนี้</p>
       <p>การตั้งค่า › กู้คืนการซื้อ</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=th">วิธีขอเงินคืนจาก Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ความช่วยเหลือ</h2>
+      <h2 id="topic-7">ความช่วยเหลือ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -131,23 +145,23 @@
     <summary>iPhone และ iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ลด</h2>
+      <h2 id="topic-8">ลด</h2>
       <p>นับหนึ่งขั้นในทิศทางตรงกันข้าม</p>
     </section>
     <section class="topic">
-      <h2>ที่ลบล่าสุด</h2>
+      <h2 id="topic-9">ที่ลบล่าสุด</h2>
       <p>ตัวนับที่ลบจะอยู่ใน การตั้งค่า › ที่ลบล่าสุด เป็นเวลา 30 วัน</p>
     </section>
     <section class="topic">
-      <h2>กู้คืนจากข้อมูลสำรอง</h2>
+      <h2 id="topic-10">กู้คืนจากข้อมูลสำรอง</h2>
       <p>Bean Counter ยังบันทึกข้อมูลสำรองทุกวันในแอปไฟล์ ที่ Bean Counter › Backups การกู้คืนจะเพิ่มสิ่งที่ขาดไปและจะไม่ลบอะไรเลย</p>
     </section>
     <section class="topic">
-      <h2>ซิงค์กับ iCloud</h2>
+      <h2 id="topic-11">ซิงค์กับ iCloud</h2>
       <p>ลงชื่อเข้า iCloud ในแอปการตั้งค่าเพื่อซิงค์</p>
     </section>
     <section class="topic">
-      <h2>แอป Apple Watch</h2>
+      <h2 id="topic-12">แอป Apple Watch</h2>
       <p>นับจากข้อมือ ตรงกับโทรศัพท์ของคุณผ่าน iCloud</p>
       <p>ลงชื่อเข้า iCloud บน Apple Watch ของคุณ และเปิด “ซิงค์กับ iCloud” ในการตั้งค่าของ Bean Counter บนโทรศัพท์ของคุณ</p>
     </section>
@@ -156,11 +170,11 @@
       <p>เพิ่มหนึ่งให้ตัวนับจากศูนย์ควบคุมหรือปุ่มการทำงาน</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-13">Bean Counter Pro</h2>
       <p>ซื้อครั้ง⁠เดียว ไม่มีการสมัครสมาชิก</p>
     </section>
     <section class="topic">
-      <h2>ความช่วยเหลือ</h2>
+      <h2 id="topic-14">ความช่วยเหลือ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

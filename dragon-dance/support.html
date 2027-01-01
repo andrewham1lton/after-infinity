@@ -8,6 +8,19 @@
 
 <link rel="canonical" href="https://afterinfinityapps.com/dragon-dance/support.html">
 <link rel="stylesheet" href="style.css">
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <header>
@@ -17,22 +30,26 @@
 <main>
   <p class="title">Dragon Dance</p>
   <h1>Game support</h1>
-  <p>For help on iPhone, iPad or Android, email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>. Include your device model, the level number and what happened.</p>
-  <h2>Which dragon should I tap first?</h2>
+  <div data-contact><p>Email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>.</p>
+  <p>Include your device model, operating system, app version, the level number and what happened. Leave out passwords, card details and personal information.</p></div><div class="help-route"><a href="#pricing">Pricing</a></div><details class="help-jumps"><summary>Jump to a question (6)</summary><a href="#topic-1">Which dragon should I tap first?</a><a href="#topic-2">Which way will a dragon go?</a><a href="#topic-3">What if I’m stuck?</a><a href="#pricing">Do coins cost money?</a><a href="#topic-5">Where is my game?</a><a href="#topic-6">How do I change the sound or sharing?</a></details>
+
+  <h2 id="topic-1">Which dragon should I tap first?</h2>
   <p>In Dragon Dance you can play the Journey puzzles offline on Android. If a dragon faces right and another crosses its path, check whether the second dragon has a clear exit. Tap it first if it does, then check the path to the right again.</p>
-  <h2>Which way will a dragon go?</h2>
+  <h2 id="topic-2">Which way will a dragon go?</h2>
   <p>Look at its head. If another dragon blocks the way to the edge, send that dragon out first. Hold a dragon to turn its head gold and highlight its body. Lift your finger to cancel without spending a heart or a coin.</p>
   <p>Pinch to zoom in, drag to move around and double-tap empty paper to see the whole puzzle again.</p>
-  <h2>What if I’m stuck?</h2>
+  <h2 id="topic-3">What if I’m stuck?</h2>
   <p>Tap <strong>Hint</strong> to see a safe path. Hints are free in the Prelude. After that, the first three are free and each additional hint costs five coins. A hint rules out Perfect for that attempt. Holding a dragon keeps Perfect in play.</p>
   <p>A blocked move costs a heart. If you run out, choose <strong>Restart for free</strong> to try the puzzle again with three hearts.</p>
   <h2 id="pricing">Do coins cost money?</h2>
-  <p>On Google Play, buying coins is optional. Check the purchase confirmation before buying. Older versions marked “Practice only” show examples and cannot charge you. Coins are used for hints and heart refills on this device. You can always restart for free.</p>
-  <p data-us-offer><strong>US prices on Google Play (Android)</strong> (December 31, 2026). Optional Dragon Dance coin packs cost $0.99 for 40 coins, $1.99 for 100, $4.99 for 300, $9.99 for 700 or $19.99 for 1,600. Check your store’s purchase screen for the price and terms that apply to you.</p><h2>Where is my game?</h2>
+  <p data-billing="play"><strong>Google Play (Android)</strong></p>
+  <p>Buying coins is optional. Check the purchase confirmation before buying. Older versions marked “Practice only” show examples and cannot charge you. Coins are used for hints and heart refills on this device. You can always restart for free.</p>
+  <p data-us-offer><strong>US prices on Google Play (Android)</strong> (December 31, 2026). Optional Dragon Dance coin packs cost $0.99 for 40 coins, $1.99 for 100, $4.99 for 300, $9.99 for 700 or $19.99 for 1,600. Check your store’s purchase screen for the price and terms that apply to you.</p><p>For a missing coin pack, email us with the pack size and what happened. Keep your payment details private.</p>
+  <h2 id="topic-5">Where is my game?</h2>
   <p>Choose <strong>Continue</strong> on the home screen for your journey. Choose <strong>Daily Puzzle</strong> for today’s separate attempt. The daily puzzle changes at midnight UTC.</p>
   <p>Finish your current puzzle before replaying the Prelude. On Android, choosing <strong>Play the prelude</strong> in How to play replaces your unfinished Journey attempt. Your completed levels and Daily Puzzle stay separate.</p>
   <p>Progress lives on this device. Deleting the app or clearing its storage on Android can erase your game. We can’t restore it from our servers.</p>
-  <h2>How do I change the sound or sharing?</h2>
+  <h2 id="topic-6">How do I change the sound or sharing?</h2>
   <p>Tap the gear to open <strong>Settings</strong>. You can switch music and sound effects on or off separately. On iPhone, check Silent Mode and the media volume if the game is quiet.</p>
   <p>Play statistics are optional. To turn them off, open <strong>Settings → Play statistics</strong> and choose <strong>Stop sharing</strong>. Your progress stays intact. Read the <a href="privacy.html">privacy policy</a>.</p>
 </main>

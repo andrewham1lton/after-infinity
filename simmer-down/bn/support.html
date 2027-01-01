@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>সহায়তা</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ডিভাইসের মডেল, অ্যাপের সংস্করণ ও কী ঘটেছে তা জানান। ব্যক্তিগত তথ্য, পাসওয়ার্ড বা কার্ড নম্বর পাঠাবেন না।</p></div><details class="help-jumps"><summary>সহায়তা (15)</summary><a href="#topic-1">Android · ক্যামেরায় একটি আঙুলের ডগা</a><a href="#topic-2">Android · আপনার পালস খোঁজা হচ্ছে</a><a href="#topic-3">Android · হ্যান্ডস-ফ্রি</a><a href="#topic-4">Android · নতুন সেশন</a><a href="#topic-5">Android · ইতিহাস</a><a href="#topic-6">Android · আমি কিভাবে আমার ক্রয় পুনরুদ্ধার করব?</a><a href="#topic-7">Android · সাবস্ক্রিপশন পরিচালনা বা বাতিল করুন</a><a href="#topic-8">Android · সহায়তা</a><a href="#topic-9">iOS · ক্যামেরায় একটি আঙুলের ডগা</a><a href="#topic-10">iOS · আপনার পালস খোঁজা হচ্ছে</a><a href="#topic-11">iOS · হ্যান্ডস-ফ্রি</a><a href="#topic-12">iOS · নতুন সেশন</a><a href="#topic-13">iOS · ইতিহাস</a><a href="#topic-14">iOS · সাবস্ক্রিপশন</a><a href="#topic-15">iOS · সহায়তা</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ক্যামেরায় একটি আঙুলের ডগা</h2>
+      <h2 id="topic-1">ক্যামেরায় একটি আঙুলের ডগা</h2>
       <p>রিয়ার ক্যামেরার ওপর, আলোর পাশে, আঙুলের ডগা রাখুন।</p>
       <p>হালকা করে ছুঁয়ে রাখুন। জোরে চাপলে পালস চাপা পড়ে যায়।</p>
       <p>ক্যামেরা ব্লক করা থাকলে অ্যান্ড্রয়েড সেটিংসে ক্যামেরার অনুমতি চেক করুন। আপনি ক্যামেরা ব্যবহার না করে হ্যান্ডস-ফ্রি অনুশীলন করতে পারেন।</p>
     </section>
     <section class="topic">
-      <h2>আপনার পালস খোঁজা হচ্ছে</h2>
+      <h2 id="topic-2">আপনার পালস খোঁজা হচ্ছে</h2>
       <p>একটু আলো ঢুকছে। আঙুল দিয়ে ক্যামেরা পুরোপুরি ঢেকে দিন।</p>
       <p>এটিকে স্কোর করার মতো যথেষ্ট স্থির স্পন্দন পাওয়া যায়নি। আঙুল একটু আলতো রাখলে প্রায়ই কাজ হয়।</p>
     </section>
     <section class="topic">
-      <h2>হ্যান্ডস-ফ্রি</h2>
+      <h2 id="topic-3">হ্যান্ডস-ফ্রি</h2>
       <p>আঙুল লাগবে না। ফোন নামিয়ে রাখুন, চাইলে চোখ বন্ধ করুন, আর মৃদু ট্যাপগুলো অনুসরণ করুন: প্রতিটি শ্বাস নেওয়ার শুরুতে একটি, শ্বাস ছাড়ার সময় একটি।</p>
     </section>
     <section class="topic">
-      <h2>নতুন সেশন</h2>
+      <h2 id="topic-4">নতুন সেশন</h2>
       <p>প্রতিটি সেশন এই গতি আর দৈর্ঘ্যে শুরু হয়। শুরু করার আগে দুটোই বদলাতে পারবেন।</p>
     </section>
     <section class="topic">
-      <h2>ইতিহাস</h2>
+      <h2 id="topic-5">ইতিহাস</h2>
       <p>এক মিনিটের কম সেশন ইতিহাসে রাখা হয় না।</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down রিল্যাক্সেশন ও শ্বাসের অনুশীলনের জন্য। এটি কোনো চিকিৎসা সরঞ্জাম নয়।</p>
     </section>
     <section class="topic">
-      <h2>আমি কিভাবে আমার ক্রয় পুনরুদ্ধার করব?</h2>
+      <h2 id="topic-6">আমি কিভাবে আমার ক্রয় পুনরুদ্ধার করব?</h2>
       <p>Google Play-তে কেনাকাটার জন্য ব্যবহৃত Google অ্যাকাউন্ট নির্বাচন করুন। অ্যাপে ফিরে যান এবং এই পদক্ষেপগুলি অনুসরণ করুন।</p>
       <p>সেটিংস › কেনাকাটা পুনরুদ্ধার করুন</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=bn">Google Play-এ ফেরতের অনুরোধ করুন</a></p>
     </section>
     <section class="topic">
-      <h2>সাবস্ক্রিপশন পরিচালনা বা বাতিল করুন</h2>
+      <h2 id="topic-7">সাবস্ক্রিপশন পরিচালনা বা বাতিল করুন</h2>
       <p>সেটিংস › সাবস্ক্রিপশন পরিচালনা করুন</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=bn">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>সহায়তা</h2>
+      <h2 id="topic-8">সহায়তা</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ক্যামেরায় একটি আঙুলের ডগা</h2>
+      <h2 id="topic-9">ক্যামেরায় একটি আঙুলের ডগা</h2>
       <p>তর্জনীর ডগা ওপরের ক্যামেরার ওপর, আলোর পাশে রাখুন।</p>
       <p>হালকা করে ছুঁয়ে রাখুন। জোরে চাপলে পালস চাপা পড়ে যায়।</p>
       <p>হালকা স্পর্শই সবচেয়ে ভালো। যেখানে আরাম লাগে সেখানে হাত রাখুন।</p>
     </section>
     <section class="topic">
-      <h2>আপনার পালস খোঁজা হচ্ছে</h2>
+      <h2 id="topic-10">আপনার পালস খোঁজা হচ্ছে</h2>
       <p>একটু আলো ঢুকছে। আঙুল দিয়ে ক্যামেরা পুরোপুরি ঢেকে দিন।</p>
       <p>এটিকে স্কোর করার মতো যথেষ্ট স্থির স্পন্দন পাওয়া যায়নি। আঙুল একটু আলতো রাখলে প্রায়ই কাজ হয়।</p>
     </section>
     <section class="topic">
-      <h2>হ্যান্ডস-ফ্রি</h2>
+      <h2 id="topic-11">হ্যান্ডস-ফ্রি</h2>
       <p>আঙুল লাগবে না। ফোন নামিয়ে রাখুন, চাইলে চোখ বন্ধ করুন, আর মৃদু ট্যাপগুলো অনুসরণ করুন: প্রতিটি শ্বাস নেওয়ার শুরুতে একটি, শ্বাস ছাড়ার সময় একটি।</p>
     </section>
     <section class="topic">
-      <h2>নতুন সেশন</h2>
+      <h2 id="topic-12">নতুন সেশন</h2>
       <p>প্রতিটি সেশন এই গতি আর দৈর্ঘ্যে শুরু হয়। শুরু করার আগে দুটোই বদলাতে পারবেন।</p>
     </section>
     <section class="topic">
-      <h2>ইতিহাস</h2>
+      <h2 id="topic-13">ইতিহাস</h2>
       <p>এক মিনিটের কম সেশন ইতিহাসে রাখা হয় না।</p>
     </section>
     <section class="topic">
-      <h2>সাবস্ক্রিপশন</h2>
+      <h2 id="topic-14">সাবস্ক্রিপশন</h2>
       <p>সেটিংস অ্যাপে আপনার নামে ট্যাপ করে, তারপর সাবস্ক্রিপশন-এ গিয়ে যেকোনো সময় বাতিল করুন।</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down রিল্যাক্সেশন ও শ্বাসের অনুশীলনের জন্য। এটি কোনো চিকিৎসা সরঞ্জাম নয়।</p>
     </section>
     <section class="topic">
-      <h2>সহায়তা</h2>
+      <h2 id="topic-15">সহায়তা</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

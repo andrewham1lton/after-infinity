@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,39 +103,40 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c1/48/2cc1482e-3a4e-dd2a-c61f-9fd5c5c28580/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Bean Counter</a>
     <h1>المساعدة والدعم</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>اذكر جهازك وإصدار التطبيق وما حدث. لا ترسل معلومات شخصية أو كلمات مرور أو أرقام بطاقات.</p></div><details class="help-jumps"><summary>المساعدة والدعم (14)</summary><a href="#topic-1">Android · نقل العدّادات إلى هاتف آخر</a><a href="#topic-2">Android · العدّ من الشاشة الرئيسية</a><a href="#topic-3">Android · إنقاص</a><a href="#topic-4">Android · المحذوفة مؤخرًا</a><a href="#topic-5">Android · Bean Counter Pro</a><a href="#topic-6">Android · استعادة المشتريات</a><a href="#topic-7">Android · الدعم</a><a href="#topic-8">iOS · إنقاص</a><a href="#topic-9">iOS · المحذوفة مؤخرًا</a><a href="#topic-10">iOS · الاستعادة من نسخة احتياطية</a><a href="#topic-11">iOS · المزامنة مع iCloud</a><a href="#topic-12">iOS · تطبيق Apple Watch</a><a href="#topic-13">iOS · Bean Counter Pro</a><a href="#topic-14">iOS · الدعم</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>نقل العدّادات إلى هاتف آخر</h2>
+      <h2 id="topic-1">نقل العدّادات إلى هاتف آخر</h2>
       <p>لا توجد مزامنة تلقائية بين هواتف Android. يحتفظ التطبيق بنسخة محلية لكل يوم من آخر 14 يومًا. لحفظ ملف منفصل، اختر الإعدادات ‹ حفظ ملف نسخة احتياطية.</p>
       <p>على الهاتف الجديد، اختر الإعدادات ‹ الاستعادة من نسخة احتياطية ثم «اختيار ملف…». يعمل الملف أيضًا عند الانتقال بين Android وiPhone. تحقّق من العدّادات قبل مسح الهاتف القديم.</p>
     </section>
     <section class="topic">
-      <h2>العدّ من الشاشة الرئيسية</h2>
+      <h2 id="topic-2">العدّ من الشاشة الرئيسية</h2>
       <p>اختر «إضافة إلى الشاشة الرئيسية» من قائمة العدّاد، أو أضف أداة Bean Counter إلى الشاشة الرئيسية أو مربّع العدّ إلى الإعدادات السريعة.</p>
     </section>
     <section class="topic">
-      <h2>إنقاص</h2>
+      <h2 id="topic-3">إنقاص</h2>
       <p>يعدّ خطوة واحدة في الاتجاه المعاكس.</p>
     </section>
     <section class="topic">
-      <h2>المحذوفة مؤخرًا</h2>
+      <h2 id="topic-4">المحذوفة مؤخرًا</h2>
       <p>تبقى العدّادات المحذوفة ٣٠ يومًا في الإعدادات › المحذوفة مؤخرًا.</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-5">Bean Counter Pro</h2>
       <p>شراء لمرة واحدة. بلا اشتراك.</p>
     </section>
     <section class="topic">
-      <h2>استعادة المشتريات</h2>
+      <h2 id="topic-6">استعادة المشتريات</h2>
       <p>اختر في Google Play حساب Google الذي استخدمته للشراء، ثم افتح التطبيق واتبع هذا المسار.</p>
       <p>الإعدادات › استعادة المشتريات</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ar">طلب استرداد الأموال من Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>الدعم</h2>
+      <h2 id="topic-7">الدعم</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -131,23 +145,23 @@
     <summary>iPhone وiPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>إنقاص</h2>
+      <h2 id="topic-8">إنقاص</h2>
       <p>يعدّ خطوة واحدة في الاتجاه المعاكس.</p>
     </section>
     <section class="topic">
-      <h2>المحذوفة مؤخرًا</h2>
+      <h2 id="topic-9">المحذوفة مؤخرًا</h2>
       <p>تبقى العدّادات المحذوفة ٣٠ يومًا في الإعدادات › المحذوفة مؤخرًا.</p>
     </section>
     <section class="topic">
-      <h2>الاستعادة من نسخة احتياطية</h2>
+      <h2 id="topic-10">الاستعادة من نسخة احتياطية</h2>
       <p>يحفظ Bean Counter أيضًا نسخة احتياطية كل يوم في تطبيق الملفات، ضمن Bean Counter › Backups. الاستعادة تضيف ما ينقص ولا تحذف أي شيء أبدًا.</p>
     </section>
     <section class="topic">
-      <h2>المزامنة مع iCloud</h2>
+      <h2 id="topic-11">المزامنة مع iCloud</h2>
       <p>سجّل الدخول إلى iCloud في تطبيق الإعدادات للمزامنة.</p>
     </section>
     <section class="topic">
-      <h2>تطبيق Apple Watch</h2>
+      <h2 id="topic-12">تطبيق Apple Watch</h2>
       <p>عُدّ من معصمك، بتناغم مع هاتفك عبر iCloud.</p>
       <p>سجّل الدخول إلى iCloud على Apple Watch، وشغّل «المزامنة مع iCloud» في إعدادات Bean Counter على هاتفك.</p>
     </section>
@@ -156,11 +170,11 @@
       <p>يضيف واحدًا إلى العدّاد من مركز التحكم أو زر الإجراءات.</p>
     </section>
     <section class="topic">
-      <h2>Bean Counter Pro</h2>
+      <h2 id="topic-13">Bean Counter Pro</h2>
       <p>شراء لمرة واحدة. بلا اشتراك.</p>
     </section>
     <section class="topic">
-      <h2>الدعم</h2>
+      <h2 id="topic-14">الدعم</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

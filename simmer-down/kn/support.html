@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,31 +148,32 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>ಬೆಂಬಲ</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>ನಿಮ್ಮ ಸಾಧನ, ಆ್ಯಪ್ ಆವೃತ್ತಿ ಮತ್ತು ಏನಾಯಿತು ಎಂಬುದನ್ನು ತಿಳಿಸಿ. ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ, ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಕಳುಹಿಸಬೇಡಿ.</p></div><details class="help-jumps"><summary>ಬೆಂಬಲ (15)</summary><a href="#topic-1">Android · ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</a><a href="#topic-2">Android · ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</a><a href="#topic-3">Android · ಕೈ ಬಳಸದೆ</a><a href="#topic-4">Android · ಹೊಸ ಸೆಷನ್‌ಗಳು</a><a href="#topic-5">Android · ಇತಿಹಾಸ</a><a href="#topic-6">Android · ನನ್ನ ಖರೀದಿಯನ್ನು ನಾನು ಹೇಗೆ ಮರುಸ್ಥಾಪಿಸುವುದು?</a><a href="#topic-7">Android · ಚಂದಾದಾರಿಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಅಥವಾ ರದ್ದುಗೊಳಿಸಿ</a><a href="#topic-8">Android · ಬೆಂಬಲ</a><a href="#topic-9">iOS · ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</a><a href="#topic-10">iOS · ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</a><a href="#topic-11">iOS · ಕೈ ಬಳಸದೆ</a><a href="#topic-12">iOS · ಹೊಸ ಸೆಷನ್‌ಗಳು</a><a href="#topic-13">iOS · ಇತಿಹಾಸ</a><a href="#topic-14">iOS · ಚಂದಾದಾರಿಕೆ</a><a href="#topic-15">iOS · ಬೆಂಬಲ</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</h2>
+      <h2 id="topic-1">ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</h2>
       <p>ಲೈಟ್ ಪಕ್ಕದಲ್ಲಿ, ಹಿಂಬದಿಯ ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿಯನ್ನು ಇರಿಸಿ.</p>
       <p>ಹಗುರವಾಗಿ ಸ್ಪರ್ಶಿಸಿ. ಗಟ್ಟಿಯಾಗಿ ಒತ್ತಿದರೆ ನಾಡಿ ಮರೆಯಾಗುತ್ತದೆ.</p>
       <p>ಕ್ಯಾಮರಾವನ್ನು ನಿರ್ಬಂಧಿಸಿದರೆ, Android ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕ್ಯಾಮರಾ ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಕ್ಯಾಮರಾವನ್ನು ಬಳಸದೆಯೇ ನೀವು ಹ್ಯಾಂಡ್ಸ್-ಫ್ರೀ ಅಭ್ಯಾಸ ಮಾಡಬಹುದು.</p>
     </section>
     <section class="topic">
-      <h2>ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</h2>
+      <h2 id="topic-2">ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</h2>
       <p>ಸ್ವಲ್ಪ ಬೆಳಕು ಒಳಗೆ ಬರುತ್ತಿದೆ. ನಿಮ್ಮ ಬೆರಳಿನಿಂದ ಕ್ಯಾಮರಾವನ್ನು ಪೂರ್ತಿಯಾಗಿ ಮುಚ್ಚಿ.</p>
       <p>ಇದಕ್ಕೆ ಸ್ಕೋರ್ ನೀಡಲು ಸಾಕಷ್ಟು ಸ್ಥಿರ ಬಡಿತಗಳಿರಲಿಲ್ಲ. ಬೆರಳ ತುದಿಯನ್ನು ಹಗುರವಾಗಿ ಇರಿಸುವುದು ಹೆಚ್ಚಾಗಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ.</p>
     </section>
     <section class="topic">
-      <h2>ಕೈ ಬಳಸದೆ</h2>
+      <h2 id="topic-3">ಕೈ ಬಳಸದೆ</h2>
       <p>ಬೆರಳ ತುದಿ ಬೇಕಿಲ್ಲ. ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಕೆಳಗಿಡಿ, ಬೇಕಿದ್ದರೆ ಕಣ್ಣು ಮುಚ್ಚಿ, ಮೃದುವಾದ ಟ್ಯಾಪ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ: ಪ್ರತಿ ಒಳ ಉಸಿರು ಆರಂಭವಾದಾಗ ಒಂದು, ಹೊರಬಿಡುವಾಗ ಒಂದು.</p>
     </section>
     <section class="topic">
-      <h2>ಹೊಸ ಸೆಷನ್‌ಗಳು</h2>
+      <h2 id="topic-4">ಹೊಸ ಸೆಷನ್‌ಗಳು</h2>
       <p>ಪ್ರತಿ ಸೆಷನ್ ಈ ವೇಗ ಮತ್ತು ಅವಧಿಯಲ್ಲಿ ಆರಂಭವಾಗುತ್ತದೆ. ಆರಂಭಿಸುವ ಮೊದಲು ಯಾವುದನ್ನಾದರೂ ಬದಲಾಯಿಸಬಹುದು.</p>
     </section>
     <section class="topic">
-      <h2>ಇತಿಹಾಸ</h2>
+      <h2 id="topic-5">ಇತಿಹಾಸ</h2>
       <p>ಒಂದು ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ ಸೆಷನ್‌ಗಳನ್ನು ಇತಿಹಾಸದಲ್ಲಿ ಇರಿಸುವುದಿಲ್ಲ.</p>
     </section>
     <section class="topic plain">
@@ -169,18 +183,18 @@
       <p>Simmer Down ವಿಶ್ರಾಂತಿ ಮತ್ತು ಉಸಿರಾಟದ ಅಭ್ಯಾಸಕ್ಕಾಗಿ. ಇದು ವೈದ್ಯಕೀಯ ಸಾಧನವಲ್ಲ.</p>
     </section>
     <section class="topic">
-      <h2>ನನ್ನ ಖರೀದಿಯನ್ನು ನಾನು ಹೇಗೆ ಮರುಸ್ಥಾಪಿಸುವುದು?</h2>
+      <h2 id="topic-6">ನನ್ನ ಖರೀದಿಯನ್ನು ನಾನು ಹೇಗೆ ಮರುಸ್ಥಾಪಿಸುವುದು?</h2>
       <p>Google Play ನಲ್ಲಿ ಖರೀದಿಗಾಗಿ ಬಳಸಿದ Google ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಈ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ.</p>
       <p>ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=kn">Google Play ನಲ್ಲಿ ಮರುಪಾವತಿಗೆ ವಿನಂತಿಸಿ</a></p>
     </section>
     <section class="topic">
-      <h2>ಚಂದಾದಾರಿಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಅಥವಾ ರದ್ದುಗೊಳಿಸಿ</h2>
+      <h2 id="topic-7">ಚಂದಾದಾರಿಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಅಥವಾ ರದ್ದುಗೊಳಿಸಿ</h2>
       <p>ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಚಂದಾದಾರಿಕೆ ನಿರ್ವಹಿಸಿ</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=kn">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>ಬೆಂಬಲ</h2>
+      <h2 id="topic-8">ಬೆಂಬಲ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -189,30 +203,30 @@
     <summary>iPhone</summary>
     <div class="topics">
     <section class="topic">
-      <h2>ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</h2>
+      <h2 id="topic-9">ಕ್ಯಾಮರಾದ ಮೇಲೆ ಒಂದು ಬೆರಳ ತುದಿ</h2>
       <p>ನಿಮ್ಮ ತೋರುಬೆರಳಿನ ತುದಿಯನ್ನು ಲೈಟ್ ಪಕ್ಕದ ಮೇಲಿನ ಕ್ಯಾಮರಾದ ಮೇಲೆ ಇರಿಸಿ.</p>
       <p>ಹಗುರವಾಗಿ ಸ್ಪರ್ಶಿಸಿ. ಗಟ್ಟಿಯಾಗಿ ಒತ್ತಿದರೆ ನಾಡಿ ಮರೆಯಾಗುತ್ತದೆ.</p>
       <p>ಹಗುರವಾದ ಸ್ಪರ್ಶ ಸಾಕು. ನಿಮ್ಮ ಕೈಯನ್ನು ಆರಾಮವಾದ ಕಡೆ ಇರಿಸಿ.</p>
     </section>
     <section class="topic">
-      <h2>ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</h2>
+      <h2 id="topic-10">ನಿಮ್ಮ ನಾಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತಿದೆ</h2>
       <p>ಸ್ವಲ್ಪ ಬೆಳಕು ಒಳಗೆ ಬರುತ್ತಿದೆ. ನಿಮ್ಮ ಬೆರಳಿನಿಂದ ಕ್ಯಾಮರಾವನ್ನು ಪೂರ್ತಿಯಾಗಿ ಮುಚ್ಚಿ.</p>
       <p>ಇದಕ್ಕೆ ಸ್ಕೋರ್ ನೀಡಲು ಸಾಕಷ್ಟು ಸ್ಥಿರ ಬಡಿತಗಳಿರಲಿಲ್ಲ. ಬೆರಳ ತುದಿಯನ್ನು ಹಗುರವಾಗಿ ಇರಿಸುವುದು ಹೆಚ್ಚಾಗಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ.</p>
     </section>
     <section class="topic">
-      <h2>ಕೈ ಬಳಸದೆ</h2>
+      <h2 id="topic-11">ಕೈ ಬಳಸದೆ</h2>
       <p>ಬೆರಳ ತುದಿ ಬೇಕಿಲ್ಲ. ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಕೆಳಗಿಡಿ, ಬೇಕಿದ್ದರೆ ಕಣ್ಣು ಮುಚ್ಚಿ, ಮೃದುವಾದ ಟ್ಯಾಪ್‌ಗಳನ್ನು ಅನುಸರಿಸಿ: ಪ್ರತಿ ಒಳ ಉಸಿರು ಆರಂಭವಾದಾಗ ಒಂದು, ಹೊರಬಿಡುವಾಗ ಒಂದು.</p>
     </section>
     <section class="topic">
-      <h2>ಹೊಸ ಸೆಷನ್‌ಗಳು</h2>
+      <h2 id="topic-12">ಹೊಸ ಸೆಷನ್‌ಗಳು</h2>
       <p>ಪ್ರತಿ ಸೆಷನ್ ಈ ವೇಗ ಮತ್ತು ಅವಧಿಯಲ್ಲಿ ಆರಂಭವಾಗುತ್ತದೆ. ಆರಂಭಿಸುವ ಮೊದಲು ಯಾವುದನ್ನಾದರೂ ಬದಲಾಯಿಸಬಹುದು.</p>
     </section>
     <section class="topic">
-      <h2>ಇತಿಹಾಸ</h2>
+      <h2 id="topic-13">ಇತಿಹಾಸ</h2>
       <p>ಒಂದು ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ ಸೆಷನ್‌ಗಳನ್ನು ಇತಿಹಾಸದಲ್ಲಿ ಇರಿಸುವುದಿಲ್ಲ.</p>
     </section>
     <section class="topic">
-      <h2>ಚಂದಾದಾರಿಕೆ</h2>
+      <h2 id="topic-14">ಚಂದಾದಾರಿಕೆ</h2>
       <p>ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಆ್ಯಪ್‌ನಲ್ಲಿ, ನಿಮ್ಮ ಹೆಸರು, ನಂತರ ಚಂದಾದಾರಿಕೆಗಳು ಅಡಿಯಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದುಮಾಡಿ.</p>
     </section>
     <section class="topic plain">
@@ -222,7 +236,7 @@
       <p>Simmer Down ವಿಶ್ರಾಂತಿ ಮತ್ತು ಉಸಿರಾಟದ ಅಭ್ಯಾಸಕ್ಕಾಗಿ. ಇದು ವೈದ್ಯಕೀಯ ಸಾಧನವಲ್ಲ.</p>
     </section>
     <section class="topic">
-      <h2>ಬೆಂಬಲ</h2>
+      <h2 id="topic-15">ಬೆಂಬಲ</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

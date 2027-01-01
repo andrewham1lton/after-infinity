@@ -124,6 +124,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -135,30 +148,31 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/26/49/07264980-1816-8ebd-0442-db80d8732d05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Simmer Down</a>
     <h1>Aide et assistance</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Indiquez votre appareil, la version de l’application et ce qui s’est passé. N’envoyez ni données personnelles, ni mots de passe, ni numéros de carte.</p></div><details class="help-jumps"><summary>Aide et assistance (15)</summary><a href="#topic-1">Android · Où placer le doigt ?</a><a href="#topic-2">Android · Recherche du pouls</a><a href="#topic-3">Android · Mains libres</a><a href="#topic-4">Android · Nouvelles séances</a><a href="#topic-5">Android · Historique</a><a href="#topic-6">Android · Comment restaurer un achat ?</a><a href="#topic-7">Android · Gérer ou résilier les abonnements</a><a href="#topic-8">Android · Assistance</a><a href="#topic-9">iOS · Le bout du doigt sur l’appareil photo</a><a href="#topic-10">iOS · Recherche du pouls</a><a href="#topic-11">iOS · Mains libres</a><a href="#topic-12">iOS · Nouvelles séances</a><a href="#topic-13">iOS · Historique</a><a href="#topic-14">iOS · Abonnement</a><a href="#topic-15">iOS · Assistance</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Où placer le doigt ?</h2>
+      <h2 id="topic-1">Où placer le doigt ?</h2>
       <p>Couvrez doucement l’objectif de la caméra arrière et le flash avec le bout du doigt. Faites une pause si vous sentez trop de chaleur.</p>
       <p>Si la caméra est bloquée, vérifiez les autorisations de Simmer Down dans les paramètres Android. Vous pouvez aussi faire l’exercice les mains libres sans caméra.</p>
     </section>
     <section class="topic">
-      <h2>Recherche du pouls</h2>
+      <h2 id="topic-2">Recherche du pouls</h2>
       <p>Un peu de lumière passe. Couvrez entièrement l’objectif avec le doigt.</p>
       <p>Pas assez de battements réguliers pour donner un score à cette séance. Un doigt posé plus légèrement aide souvent.</p>
     </section>
     <section class="topic">
-      <h2>Mains libres</h2>
+      <h2 id="topic-3">Mains libres</h2>
       <p>Pas besoin de poser le doigt. Posez votre téléphone, fermez les yeux si vous voulez, et suivez les légères vibrations : une au début de chaque inspiration, une à l’expiration.</p>
     </section>
     <section class="topic">
-      <h2>Nouvelles séances</h2>
+      <h2 id="topic-4">Nouvelles séances</h2>
       <p>Chaque séance démarre à ce rythme et avec cette durée. Vous pouvez toujours modifier l’un ou l’autre avant de commencer.</p>
     </section>
     <section class="topic">
-      <h2>Historique</h2>
+      <h2 id="topic-5">Historique</h2>
       <p>Les séances de moins d’une minute ne sont pas conservées dans l’historique.</p>
     </section>
     <section class="topic plain">
@@ -168,18 +182,18 @@
       <p>Simmer Down est conçu pour la relaxation et la pratique de la respiration. Ce n’est pas un dispositif médical.</p>
     </section>
     <section class="topic">
-      <h2>Comment restaurer un achat ?</h2>
+      <h2 id="topic-6">Comment restaurer un achat ?</h2>
       <p>Dans Google Play, sélectionnez le compte Google utilisé pour l’achat. Revenez dans l’application et suivez ce chemin.</p>
       <p>Réglages › Restaurer les achats</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=fr">Demander un remboursement sur Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Gérer ou résilier les abonnements</h2>
+      <h2 id="topic-7">Gérer ou résilier les abonnements</h2>
       <p>Réglages › Gérer l’abonnement</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=fr">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Assistance</h2>
+      <h2 id="topic-8">Assistance</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -188,30 +202,30 @@
     <summary>iPhone et iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Le bout du doigt sur l’appareil photo</h2>
+      <h2 id="topic-9">Le bout du doigt sur l’appareil photo</h2>
       <p>Posez la pulpe de l’index sur l’objectif du haut, à côté du flash.</p>
       <p>Touchez légèrement. Appuyer fort efface le pouls.</p>
       <p>Un contact léger fonctionne mieux. Posez la main là où vous êtes à l’aise.</p>
     </section>
     <section class="topic">
-      <h2>Recherche du pouls</h2>
+      <h2 id="topic-10">Recherche du pouls</h2>
       <p>Un peu de lumière passe. Couvrez entièrement l’objectif avec le doigt.</p>
       <p>Pas assez de battements réguliers pour donner un score à cette séance. Un doigt posé plus légèrement aide souvent.</p>
     </section>
     <section class="topic">
-      <h2>Mains libres</h2>
+      <h2 id="topic-11">Mains libres</h2>
       <p>Pas besoin de poser le doigt. Posez votre téléphone, fermez les yeux si vous voulez, et suivez les légères vibrations : une au début de chaque inspiration, une à l’expiration.</p>
     </section>
     <section class="topic">
-      <h2>Nouvelles séances</h2>
+      <h2 id="topic-12">Nouvelles séances</h2>
       <p>Chaque séance démarre à ce rythme et avec cette durée. Vous pouvez toujours modifier l’un ou l’autre avant de commencer.</p>
     </section>
     <section class="topic">
-      <h2>Historique</h2>
+      <h2 id="topic-13">Historique</h2>
       <p>Les séances de moins d’une minute ne sont pas conservées dans l’historique.</p>
     </section>
     <section class="topic">
-      <h2>Abonnement</h2>
+      <h2 id="topic-14">Abonnement</h2>
       <p>Annulez à tout moment dans l’app Réglages, sous votre nom, puis Abonnements.</p>
     </section>
     <section class="topic plain">
@@ -221,7 +235,7 @@
       <p>Simmer Down est conçu pour la relaxation et la pratique de la respiration. Ce n’est pas un dispositif médical.</p>
     </section>
     <section class="topic">
-      <h2>Assistance</h2>
+      <h2 id="topic-15">Assistance</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

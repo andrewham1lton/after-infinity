@@ -78,6 +78,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -89,52 +102,53 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/d7/40/03d7401a-662f-d3b0-77b8-5f07c823b84d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Quiet Hours</a>
     <h1>도움말 및 지원</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>기기 모델, 앱 버전과 발생한 문제를 알려 주세요. 개인정보, 비밀번호, 카드 번호는 보내지 마세요.</p></div><details class="help-jumps"><summary>도움말 및 지원 (17)</summary><a href="#topic-1">Android · 다운로드</a><a href="#topic-2">Android · 바이노럴</a><a href="#topic-3">Android · 헤드폰 연결 해제됨</a><a href="#topic-4">Android · 다른 오디오와 함께 재생</a><a href="#topic-5">Android · 저장 공간 부족</a><a href="#topic-6">Android · 듣기 전에</a><a href="#topic-7">Android · 구매를 복원하려면 어떻게 하나요?</a><a href="#topic-8">Android · 정기 결제 관리 또는 취소</a><a href="#topic-9">Android · 문의</a><a href="#topic-10">iOS · 바이노럴</a><a href="#topic-11">iOS · 헤드폰 연결 해제됨</a><a href="#topic-12">iOS · 다른 오디오와 함께 재생</a><a href="#topic-13">iOS · 저장 공간 부족</a><a href="#topic-14">iOS · 구매 복원</a><a href="#topic-15">iOS · 구독 관리</a><a href="#topic-16">iOS · 듣기 전에</a><a href="#topic-17">iOS · 문의</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>다운로드</h2>
+      <h2 id="topic-1">다운로드</h2>
       <p>프리미엄 사운드를 처음 선택하면 Google Play에서 다운로드하므로 인터넷 연결이 필요합니다. 다운로드한 뒤에는 오프라인에서 들을 수 있습니다. 다운로드가 멈추면 인터넷 연결과 저장 공간을 확인하고 사운드를 다시 선택하세요.</p>
     </section>
     <section class="topic">
-      <h2>바이노럴</h2>
+      <h2 id="topic-2">바이노럴</h2>
       <p>바이노럴 비트는 헤드폰으로 듣는 것을 권장합니다.</p>
       <p>스피커 버전을 재생 중입니다. 바이노럴 비트는 헤드폰으로 들을 수 있습니다.</p>
       <p>모노 오디오가 켜져 있어 바이노럴 비트가 작동하지 않습니다. 대신 아이소크로닉 버전을 재생합니다.</p>
     </section>
     <section class="topic">
-      <h2>헤드폰 연결 해제됨</h2>
+      <h2 id="topic-3">헤드폰 연결 해제됨</h2>
       <p>소리가 밖으로 나가지 않도록 일시 정지했습니다.</p>
     </section>
     <section class="topic">
-      <h2>다른 오디오와 함께 재생</h2>
+      <h2 id="topic-4">다른 오디오와 함께 재생</h2>
       <p>팟캐스트나 음악은 계속 재생되지만 잠금 화면 컨트롤은 숨겨집니다.</p>
     </section>
     <section class="topic">
-      <h2>저장 공간 부족</h2>
+      <h2 id="topic-5">저장 공간 부족</h2>
       <p>저장 공간을 확보한 다음 다시 시도하세요.</p>
     </section>
     <section class="topic">
-      <h2>듣기 전에</h2>
+      <h2 id="topic-6">듣기 전에</h2>
       <p>운전 중이거나 기계를 조작하는 중에는 듣지 마세요.</p>
       <p>뇌전증이 있거나 발작 병력이 있거나 심박 조율기를 사용 중이라면 먼저 의사와 상담하세요.</p>
       <p>어지럽거나 불편하면 중단하세요.</p>
       <p>볼륨은 적당하게 유지하세요.</p>
     </section>
     <section class="topic">
-      <h2>구매를 복원하려면 어떻게 하나요?</h2>
+      <h2 id="topic-7">구매를 복원하려면 어떻게 하나요?</h2>
       <p>Google Play에서 구매할 때 사용한 Google 계정을 선택하세요. 앱으로 돌아가 다음 순서대로 누르세요.</p>
       <p>설정 › 프리미엄 › 구매 복원</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=ko">Google Play 환불 요청 방법</a></p>
     </section>
     <section class="topic">
-      <h2>정기 결제 관리 또는 취소</h2>
+      <h2 id="topic-8">정기 결제 관리 또는 취소</h2>
       <p>설정 › 구독 관리</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=ko">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>문의</h2>
+      <h2 id="topic-9">문의</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -143,40 +157,40 @@
     <summary>iPhone 및 iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>바이노럴</h2>
+      <h2 id="topic-10">바이노럴</h2>
       <p>바이노럴 비트는 헤드폰으로 듣는 것을 권장합니다.</p>
       <p>스피커 버전을 재생 중입니다. 바이노럴 비트는 헤드폰으로 들을 수 있습니다.</p>
       <p>모노 오디오가 켜져 있어 바이노럴 비트가 작동하지 않습니다. 대신 아이소크로닉 버전을 재생합니다.</p>
     </section>
     <section class="topic">
-      <h2>헤드폰 연결 해제됨</h2>
+      <h2 id="topic-11">헤드폰 연결 해제됨</h2>
       <p>소리가 밖으로 나가지 않도록 일시 정지했습니다.</p>
     </section>
     <section class="topic">
-      <h2>다른 오디오와 함께 재생</h2>
+      <h2 id="topic-12">다른 오디오와 함께 재생</h2>
       <p>팟캐스트나 음악은 계속 재생되지만 잠금 화면 컨트롤은 숨겨집니다.</p>
     </section>
     <section class="topic">
-      <h2>저장 공간 부족</h2>
+      <h2 id="topic-13">저장 공간 부족</h2>
       <p>저장 공간을 확보한 다음 다시 시도하세요.</p>
     </section>
     <section class="topic">
-      <h2>구매 복원</h2>
+      <h2 id="topic-14">구매 복원</h2>
       <p>연결 상태를 확인하고 구독할 때 사용한 Apple 계정으로 로그인되어 있는지 확인한 다음 다시 시도하세요.</p>
     </section>
     <section class="topic">
-      <h2>구독 관리</h2>
+      <h2 id="topic-15">구독 관리</h2>
       <p>자동으로 갱신됩니다. 설정에서 언제든지 해지할 수 있습니다.</p>
     </section>
     <section class="topic">
-      <h2>듣기 전에</h2>
+      <h2 id="topic-16">듣기 전에</h2>
       <p>운전 중이거나 기계를 조작하는 중에는 듣지 마세요.</p>
       <p>뇌전증이 있거나 발작 병력이 있거나 심박 조율기를 사용 중이라면 먼저 의사와 상담하세요.</p>
       <p>어지럽거나 불편하면 중단하세요.</p>
       <p>볼륨은 적당하게 유지하세요.</p>
     </section>
     <section class="topic">
-      <h2>문의</h2>
+      <h2 id="topic-17">문의</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>

@@ -18,52 +18,75 @@
 <link rel="alternate" hreflang="pl" href="https://afterinfinityapps.com/lowlight/pl/support.html">
 <link rel="alternate" hreflang="x-default" href="https://afterinfinityapps.com/lowlight/support.html">
 <link rel="canonical" href="https://afterinfinityapps.com/lowlight/support.html">
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
-<main>
+<main><div class="help-route"><a href="/">After Infinity</a></div>
   <header><a href="./">LowLight</a></header>
   <nav><a href="./#guides">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>Support</h1>
+  <div data-contact><p>Email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>. We reply within one business day.</p>
+  <p>Include your device model, operating system, app version (Settings) and what happened. Leave out passwords, card details and diary entries or health information.</p></div><div class="help-route"><a href="#pricing">Pricing</a> · <a href="#purchase-help">Purchase help</a></div><details class="help-jumps"><summary>Jump to a question (11)</summary><a href="#topic-1">Do I need to type in the air pressure?</a><a href="#pricing">What does LowLight cost?</a><a href="#topic-3">Logging an attack</a><a href="#topic-4">An entry says "Weather unavailable"</a><a href="#topic-5">Pressure forecast</a><a href="#topic-6">Pressure alerts</a><a href="#topic-7">Finding earlier entries</a><a href="#topic-8">My summary</a><a href="#topic-9">LowLight Pro and refunds</a><a href="#topic-10">Privacy</a><a href="#topic-11">About your health</a></details>
 
-  <h2>Contact us</h2>
-  <p>Email <a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a>. We reply within one business day.</p>
-  <p>It helps to include what you were doing when the problem happened, and the version, build and iOS or Android version shown in Settings. Please never send card details or passwords.</p>
 
-  <h2 data-product-help>Do I need to type in the air pressure?</h2>
+
+  <h2 data-product-help id="topic-1">Do I need to type in the air pressure?</h2>
   <p>In LowLight 1.3 or later, tap Start now when a headache begins. With weather access, LowLight looks up local barometric pressure and its change over the past 24 hours. If weather is unavailable, the start time still saves. The diary records conditions alongside symptoms and cannot determine what caused a headache.</p>
   <h2 id="pricing">What does LowLight cost?</h2>
   <p data-us-offer><strong>US prices on Google Play (Android) and the App Store (iPhone)</strong> (December 31, 2026). LowLight Pro costs $0.99 per month, $7.99 per year or $12.99 once. Check your store’s purchase screen for the price and terms that apply to you.</p>
 
-  <h2>Logging an attack</h2>
+  <h2 id="topic-3">Logging an attack</h2>
   <p>From version 1.3, tap Start now to save the time straight away. No score is required. To choose a start time and score together, tap Log Migraine, choose a number from 1 to 10 and tap Save &amp; Rest. Open Details during an attack or History afterwards to add a score, a timed note, triggers or what helped.</p>
 
-  <h2>An entry says "Weather unavailable"</h2>
+  <h2 id="topic-4">An entry says "Weather unavailable"</h2>
   <p>The entry was saved, and LowLight could not get the weather for it. This happens when location is off for LowLight, or when the device was offline. To turn location on, open iOS Settings › Privacy &amp; Security › Location Services › LowLight, or on Android, Settings › Apps › LowLight › Permissions › Location.</p>
 
-  <h2>Pressure forecast</h2>
+  <h2 id="topic-5">Pressure forecast</h2>
   <p>Starting in 1.3, tap Show air pressure on Home or in Settings and allow approximate location. On Android, first choose whether to share that location with MET Norway. Tap the pressure reading on Home or Forecast next to Weather in Settings. The forecast opens at 72 hours. Choose 7 days to see the rest of the week for free. Each dot is a six-hour forecast point. A blank space means no forecast was available for that time. The forecast works for free with alerts off.</p>
-  <h2>Pressure alerts</h2>
+  <h2 id="topic-6">Pressure alerts</h2>
   <p>In version 1.3, open Settings and turn on Pressure alert. Allow notifications and location for the forecast. Choose a drop of 3, 6 or 9 hPa over 6, 12 or 24 hours. If you use inHg, the same choices appear in that unit. The alert shows the forecast drop and the local times it covers.</p>
   <p>Under Forecast in Settings, compare the alert’s exact times and drop with the pressure line used to send it. The current readings underneath can change as the forecast updates.</p>
   <p>LowLight schedules at most one alert per day between 8 am and 5 pm local time. It pauses during an attack and for an hour afterwards. Delivery depends on the forecast, your device’s notification settings and when it allows background checks.</p>
   <p>If you turned on alerts before 1.3 on iPhone or iPad, LowLight removes their saved location when Pro ends. On Android, version 1.3 turns older alerts off and deletes their saved location on first use because weather sharing now needs your consent. In Settings, tap Show air pressure to choose whether to share your location, then turn alerts back on for free. You can stop sharing your location at any time in Settings › Privacy › Weather on Android.</p>
 
-  <h2>Finding earlier entries</h2>
+  <h2 id="topic-7">Finding earlier entries</h2>
   <p>Logging is free and unlimited. In version 1.3 you can read or delete any entry for free. Open History and tap Earlier entries near the top, or under the chart on a wide tablet. Choose a date to see your saved details. To remove it, tap Delete this entry and confirm. Tap Keep it to leave it unchanged.</p>
   <p>You can search and edit the last 30 days for free, including today. Try a medication, a symptom or a few words from a note. LowLight Pro adds search and editing across the whole diary and lets you browse by month. If a subscription ends, all your entries stay on your device.</p>
 
-  <h2>My summary</h2>
+  <h2 id="topic-8">My summary</h2>
   <p>Open Patterns, then My summary. Choose Share PDF for a printable page or Share CSV for a spreadsheet. In version 1.3 the last 30 days are free. LowLight Pro also covers 90 or 365 days. Choose Share all entries as CSV to export every entry for free, including older entries and any attack in progress. Your diary only goes where you choose to share it.</p>
 
-  <h2>LowLight Pro and refunds</h2>
-  <p>To cancel a subscription, open iOS Settings, tap your name, then Subscriptions. On Android, tap Manage beside LowLight Pro in LowLight Settings, or in the Google Play app tap your profile picture, then Payments &amp; subscriptions, then <a href="https://play.google.com/store/account/subscriptions">Subscriptions</a>.</p>
-  <p>If Pro is not showing after you bought it, open LowLight Settings › Restore Purchases, signed in with the Apple Account you bought with. On Android, Restore Purchases asks Google Play again: use the Google account you bought with.</p>
-  <p>Purchases are made through Apple, so Apple handles refunds. Visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and choose "Request a refund". On Android, purchases are made through Google Play, so Google handles refunds: see <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund page</a>.</p>
+  <h2 id="topic-9">LowLight Pro and refunds</h2>
+  <div id="purchase-help"><p>In the app, open Settings and choose <strong>Manage beside LowLight Pro</strong> to manage a subscription.</p><div data-billing="play">
+  <h3>Google Play · Android</h3>
+  <p>Use the Google account you bought with. In the app, choose <strong>Settings → Restore purchases</strong> to check your Google Play purchase.</p>
+  <p>To cancel a subscription, open <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> and select the app.</p>
+  <p><a href="https://support.google.com/googleplay/answer/2479637">Request a refund through Google Play</a></p>
+</div><div data-billing="apple">
+  <h3>App Store · Apple devices</h3>
+  <p>Sign in with the Apple Account you bought with. In the app, choose <strong>Settings → Restore Purchases</strong>.</p>
+  <p>To cancel a subscription, open Settings on your device, tap your name, then Subscriptions and select the app.</p>
+  <p><a href="https://reportaproblem.apple.com">Request a refund through Apple</a></p>
+</div></div>
 
-  <h2>Privacy</h2>
+
+
+  <h2 id="topic-10">Privacy</h2>
   <p>Your diary stays on your device. LowLight uses a rough location to get the weather. Usage reporting is off by default. You can turn it on or off in the app. Read the <a href="privacy.html">privacy policy</a>.</p>
 
-  <h2>About your health</h2>
+  <h2 id="topic-11">About your health</h2>
   <p>LowLight is a personal diary. It is not a substitute for professional advice. Check with your doctor about your care.</p>
 <nav class="langs" style="display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:2.5em;font-size:0.9em" aria-label="Language"><span lang="en" aria-current="page">English</span><a href="https://afterinfinityapps.com/lowlight/ja/support.html" lang="ja" hreflang="ja">日本語</a><a href="https://afterinfinityapps.com/lowlight/de/support.html" lang="de" hreflang="de">Deutsch</a><a href="https://afterinfinityapps.com/lowlight/it/support.html" lang="it" hreflang="it">Italiano</a><a href="https://afterinfinityapps.com/lowlight/pt-br/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="https://afterinfinityapps.com/lowlight/pl/support.html" lang="pl" hreflang="pl">Polski</a></nav>
 </main>

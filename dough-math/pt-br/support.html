@@ -79,6 +79,19 @@
     .topics { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+<style data-help-style>
+  main { overflow-wrap:anywhere }
+  .help-jumps, .help-route, [data-contact], [data-billing] { font:normal 1rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+  .help-route { margin:12px 0 }
+  .page main > :is(.help-jumps,.help-route) { margin-inline:20px }
+  .help-jumps { margin:18px 0; padding:12px 0; border-block:1px solid currentColor }
+  .help-jumps summary { cursor:pointer; font-weight:600 }
+  .help-jumps a { display:block; padding:9px 0; text-decoration:underline; text-underline-offset:3px }
+  [data-contact] p, [data-billing] p { font-size:1rem; line-height:1.5; margin:.55em 0 }
+  [data-billing] { margin-block:1.2em; padding-inline-start:1em; border-inline-start:3px solid currentColor }
+  [data-billing] h3 { margin:0; font-size:1.1rem }
+  main :target { scroll-margin-top:24px }
+</style>
 </head>
 <body>
 <main>
@@ -90,66 +103,67 @@
     <a class="app-link" href="./"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/f6/d9/1df6d997-b43b-80f6-e4c3-f9407d789d15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="" width="52" height="52">Dough Math</a>
     <h1>Ajuda e suporte</h1>
   </section>
+<div data-contact><p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p><p>Informe o dispositivo, a versão do aplicativo e o que aconteceu. Não envie dados pessoais, senhas nem números de cartão.</p></div><details class="help-jumps"><summary>Ajuda e suporte (25)</summary><a href="#topic-1">Android · Backup e restauração</a><a href="#topic-2">Android · Despensa</a><a href="#topic-3">Android · Gramas por xícara</a><a href="#topic-4">Android · Valor por hora</a><a href="#topic-5">Android · Custos indiretos</a><a href="#topic-6">Android · Margem desejada</a><a href="#topic-7">Android · Escanear cupom fiscal</a><a href="#topic-8">Android · Colar preços</a><a href="#topic-9">Android · Compartilhar orçamento</a><a href="#topic-10">Android · Enviar diagnóstico</a><a href="#topic-11">Android · Como restaurar uma compra?</a><a href="#topic-12">Android · Gerenciar ou cancelar assinaturas</a><a href="#topic-13">Android · Contato</a><a href="#topic-14">iOS · Despensa</a><a href="#topic-15">iOS · Gramas por xícara</a><a href="#topic-16">iOS · Valor por hora</a><a href="#topic-17">iOS · Custos indiretos</a><a href="#topic-18">iOS · Margem desejada</a><a href="#topic-19">iOS · Escanear cupom fiscal</a><a href="#topic-20">iOS · Colar preços</a><a href="#topic-21">iOS · Compartilhar orçamento</a><a href="#topic-22">iOS · Restaurar compras</a><a href="#topic-23">iOS · Gerenciar assinatura</a><a href="#topic-24">iOS · Enviar diagnóstico</a><a href="#topic-25">iOS · Contato</a></details>
 
   <details id="android" name="platform">
     <summary>Android</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Backup e restauração</h2>
+      <h2 id="topic-1">Backup e restauração</h2>
       <p>Com a versão 1.6 ou posterior e a mesma moeda nos dois celulares, abra Ajustes › Backup e restauração › Salvar backup. Guarde o arquivo em um local privado.</p>
       <p>No celular de destino, faça uma cópia dos dados atuais antes de continuar. A restauração substitui os dados locais. Toque em “Restaurar backup” e confira a data e as quantidades antes de confirmar. O arquivo não transfere compras.</p>
     </section>
     <section class="topic">
-      <h2>Despensa</h2>
+      <h2 id="topic-2">Despensa</h2>
       <p>Adicione algo que você usa para assar, do jeito que você compra. Todas as receitas são calculadas com estes preços.</p>
     </section>
     <section class="topic">
-      <h2>Gramas por xícara</h2>
+      <h2 id="topic-3">Gramas por xícara</h2>
       <p>Só é preciso quando uma receita mede isto em xícaras ou colheres.</p>
       <p>Não há valor padrão para este nome. Digite os gramas por xícara, ou deixe em branco e meça pelo peso.</p>
     </section>
     <section class="topic">
-      <h2>Valor por hora</h2>
+      <h2 id="topic-4">Valor por hora</h2>
       <p>O custo de mão de obra de cada receita usa este valor.</p>
     </section>
     <section class="topic">
-      <h2>Custos indiretos</h2>
+      <h2 id="topic-5">Custos indiretos</h2>
       <p>Somado a cada receita, como uma porcentagem dos ingredientes e da mão de obra.</p>
     </section>
     <section class="topic">
-      <h2>Margem desejada</h2>
+      <h2 id="topic-6">Margem desejada</h2>
       <p>Receitas novas começam com esta margem. Cada receita pode ter a sua.</p>
     </section>
     <section class="topic">
-      <h2>Escanear cupom fiscal</h2>
+      <h2 id="topic-7">Escanear cupom fiscal</h2>
       <p>Dough Math lê o cupom fiscal com a câmera para atualizar os preços da sua despensa. A foto é lida neste dispositivo e não fica salva.</p>
       <p>Atualizar preços pelo cupom fiscal faz parte do Dough Math Pro.</p>
     </section>
     <section class="topic">
-      <h2>Colar preços</h2>
+      <h2 id="topic-8">Colar preços</h2>
       <p>Linhas com nome, tamanho, unidade e preço.</p>
     </section>
     <section class="topic">
-      <h2>Compartilhar orçamento</h2>
+      <h2 id="topic-9">Compartilhar orçamento</h2>
       <p>Adicione um pedido para calcular o preço com suas receitas e enviar um orçamento ao cliente.</p>
     </section>
     <section class="topic">
-      <h2>Enviar diagnóstico</h2>
+      <h2 id="topic-10">Enviar diagnóstico</h2>
       <p>Só erros, com a data e a versão do app. Nada de clientes, pedidos ou receitas.</p>
     </section>
     <section class="topic">
-      <h2>Como restaurar uma compra?</h2>
+      <h2 id="topic-11">Como restaurar uma compra?</h2>
       <p>No Google Play, selecione a Conta do Google usada na compra. Volte ao app e siga este caminho.</p>
       <p>Ajustes › Ver planos Pro › Restaurar compras</p>
       <p><a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR">Como pedir um reembolso no Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Gerenciar ou cancelar assinaturas</h2>
+      <h2 id="topic-12">Gerenciar ou cancelar assinaturas</h2>
       <p>Ajustes › Gerenciar assinatura</p>
       <p><a href="https://play.google.com/store/account/subscriptions?hl=pt-BR">Google Play</a></p>
     </section>
     <section class="topic">
-      <h2>Contato</h2>
+      <h2 id="topic-13">Contato</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
@@ -158,53 +172,53 @@
     <summary>iPhone e iPad</summary>
     <div class="topics">
     <section class="topic">
-      <h2>Despensa</h2>
+      <h2 id="topic-14">Despensa</h2>
       <p>Adicione algo que você usa para assar, do jeito que você compra. Todas as receitas são calculadas com estes preços.</p>
     </section>
     <section class="topic">
-      <h2>Gramas por xícara</h2>
+      <h2 id="topic-15">Gramas por xícara</h2>
       <p>Só é preciso quando uma receita mede isto em xícaras ou colheres.</p>
       <p>Não há valor padrão para este nome. Digite os gramas por xícara, ou deixe em branco e meça pelo peso.</p>
     </section>
     <section class="topic">
-      <h2>Valor por hora</h2>
+      <h2 id="topic-16">Valor por hora</h2>
       <p>O custo de mão de obra de cada receita usa este valor.</p>
     </section>
     <section class="topic">
-      <h2>Custos indiretos</h2>
+      <h2 id="topic-17">Custos indiretos</h2>
       <p>Somado a cada receita, como uma porcentagem dos ingredientes e da mão de obra.</p>
     </section>
     <section class="topic">
-      <h2>Margem desejada</h2>
+      <h2 id="topic-18">Margem desejada</h2>
       <p>Receitas novas começam com esta margem. Cada receita pode ter a sua.</p>
     </section>
     <section class="topic">
-      <h2>Escanear cupom fiscal</h2>
+      <h2 id="topic-19">Escanear cupom fiscal</h2>
       <p>Dough Math lê o cupom fiscal com a câmera para atualizar os preços da sua despensa. A foto é lida neste dispositivo e não fica salva.</p>
       <p>Atualizar preços pelo cupom fiscal faz parte do Dough Math Pro.</p>
     </section>
     <section class="topic">
-      <h2>Colar preços</h2>
+      <h2 id="topic-20">Colar preços</h2>
       <p>Linhas com nome, tamanho, unidade e preço.</p>
     </section>
     <section class="topic">
-      <h2>Compartilhar orçamento</h2>
+      <h2 id="topic-21">Compartilhar orçamento</h2>
       <p>Adicione um pedido para calcular o preço com suas receitas e enviar um orçamento ao cliente.</p>
     </section>
     <section class="topic">
-      <h2>Restaurar compras</h2>
+      <h2 id="topic-22">Restaurar compras</h2>
       <p>Esta Conta Apple não comprou o Dough Math Pro. Se você comprou com outra conta, entre com ela e restaure de novo.</p>
     </section>
     <section class="topic">
-      <h2>Gerenciar assinatura</h2>
+      <h2 id="topic-23">Gerenciar assinatura</h2>
       <p>Renova automaticamente, a menos que você cancele pelo menos 24 horas antes de uma data de renovação, em Ajustes › seu nome › Assinaturas.</p>
     </section>
     <section class="topic">
-      <h2>Enviar diagnóstico</h2>
+      <h2 id="topic-24">Enviar diagnóstico</h2>
       <p>Só erros, com a data e a versão do app. Nada de clientes, pedidos ou receitas.</p>
     </section>
     <section class="topic">
-      <h2>Contato</h2>
+      <h2 id="topic-25">Contato</h2>
       <p><a href="mailto:support@afterinfinityapps.com">support@afterinfinityapps.com</a></p>
     </section>
   </div>
